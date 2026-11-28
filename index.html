@@ -9,7 +9,7 @@
        ========================================================================== -->
   <title>DUNESDAY — December 18, 2026 | Dune: Part Three × Avengers: Doomsday Commemorative Merch Store</title>
   <meta name="description" content="Dunesday.ca is the official commemorative merchandise store celebrating the historic December 18, 2026 dual box-office release of Dune: Part Three and Marvel Studios' Avengers: Doomsday. Exclusive limited drops of luxury 300 GSM graphic streetwear.">
-  <meta name="keywords" content="dunesday, dunesday.ca, dunesday merch, dune part 3, dune messiah, avengers doomsday, december 18 2026, two worlds collide, box office clash, luxury graphic tees, limited drops, movie merchandise, 300 gsm combed cotton, shai-hulud, doctor doom arrakis, paul atreides avengers">
+  <meta name="keywords" content="dunesday, dunesday.ca, dunesday merch, dune part 3, dune messiah, avengers doomsday, december 18 2026, two worlds collide, box office clash, luxury graphic tees, limited drops, movie merchandise, 300 gsm combed cotton, doctor doom throne room, castle doom, arrakis multiverse">
   <meta name="author" content="Shinobi Media, Bokhari & Co., Dunesday">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://dunesday.ca/">
@@ -233,11 +233,18 @@
        DUNESDAY DESIGN SYSTEM: DUNE PART 3 × AVENGERS DOOMSDAY
        ========================================================================== */
     :root {
-      /* Obsidian Deep Space & Dune Sand Palette */
+      /* Obsidian Citadel & Castle Doom Palette */
       --bg-black: #040508;
       --bg-charcoal: #080b11;
-      --bg-slate: #0e131d;
+      --bg-slate: #0d121c;
       --bg-card: rgba(11, 15, 23, 0.94);
+
+      /* Latverian Emerald & Doomsday Mystic Fire */
+      --doom-emerald: #10b981;
+      --doom-bright: #34d399;
+      --doom-deep: #064e3b;
+      --doom-glow: rgba(16, 185, 129, 0.45);
+      --doom-violet: #8b5cf6;
 
       /* Arrakis Desert Spice & Twin Suns Amber */
       --spice-amber: #e59837;
@@ -247,14 +254,7 @@
       --spice-blue: #00e5ff;
       --spice-blue-glow: rgba(0, 229, 255, 0.4);
 
-      /* Avengers Doomsday: Latverian Emerald & Cosmic Rift */
-      --doom-emerald: #10b981;
-      --doom-bright: #34d399;
-      --doom-deep: #064e3b;
-      --doom-glow: rgba(16, 185, 129, 0.45);
-      --doom-violet: #8b5cf6;
-
-      /* Gold & Dual Gradient */
+      /* Gold & Clash Gradient */
       --gold-primary: #d4af37;
       --gold-bright: #f5d77f;
       --gold-dim: #907020;
@@ -268,7 +268,6 @@
 
       --border-gold: 1px solid rgba(212, 175, 55, 0.35);
       --border-emerald: 1px solid rgba(16, 185, 129, 0.4);
-      --border-bright: 1px solid rgba(245, 215, 127, 0.7);
 
       --font-display: 'Cinzel Decorative', serif;
       --font-serif: 'Cinzel', Georgia, serif;
@@ -295,7 +294,7 @@
     }
 
     body {
-      background: radial-gradient(circle at 50% 0%, #1c1106 0%, #06110d 40%, var(--bg-black) 75%);
+      background: radial-gradient(circle at 50% 0%, #061710 0%, #0d121c 45%, var(--bg-black) 80%);
       position: relative;
       min-height: 100vh;
       min-height: 100dvh;
@@ -325,7 +324,7 @@
       z-index: 999999;
       opacity: 0;
       will-change: transform, opacity;
-      filter: drop-shadow(0 0 8px rgba(229, 152, 55, 0.7)) drop-shadow(0 0 6px rgba(16, 185, 129, 0.7));
+      filter: drop-shadow(0 0 8px rgba(16, 185, 129, 0.7)) drop-shadow(0 0 6px rgba(229, 152, 55, 0.7));
       transition: opacity 0.25s ease;
     }
     .mouse-follower svg {
@@ -384,8 +383,8 @@
       background: rgba(6, 9, 14, 0.95);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--spice-amber);
-      box-shadow: 0 4px 25px rgba(0, 0, 0, 0.92), 0 0 15px rgba(16, 185, 129, 0.25);
+      border-bottom: 1px solid var(--doom-emerald);
+      box-shadow: 0 4px 25px rgba(0, 0, 0, 0.92), 0 0 18px rgba(16, 185, 129, 0.35);
       padding: 0.55rem 1rem;
       text-align: center;
       transform: translateY(-100%);
@@ -420,7 +419,7 @@
     }
 
     /* ==========================================================================
-       1. HERO SECTION (Dynamic 3D Sandworm, Searchlights & Rift)
+       1. HERO SECTION: HIGHLY REALISTIC 3D DOOMSDAY THRONE ROOM
        ========================================================================== */
     .hero-section {
       position: relative;
@@ -449,8 +448,8 @@
       inset: 0;
       z-index: 2;
       pointer-events: none;
-      background: radial-gradient(circle at 50% 40%, rgba(4, 5, 8, 0.0) 0%, rgba(4, 5, 8, 0.5) 65%, var(--bg-black) 100%),
-                  linear-gradient(180deg, rgba(229, 152, 55, 0.12) 0%, transparent 40%, rgba(6, 78, 59, 0.22) 75%, var(--bg-black) 100%);
+      background: radial-gradient(circle at 50% 45%, rgba(4, 5, 8, 0.0) 0%, rgba(4, 5, 8, 0.45) 60%, var(--bg-black) 98%),
+                  linear-gradient(180deg, rgba(16, 185, 129, 0.12) 0%, transparent 40%, rgba(4, 5, 8, 0.85) 90%, var(--bg-black) 100%);
     }
 
     .hero-top-bar {
@@ -465,10 +464,10 @@
     .hero-logo-patch {
       width: 96px;
       height: 96px;
-      margin: 0 auto 1rem;
-      border: 2px solid var(--spice-amber);
+      margin: 0 auto 0.9rem;
+      border: 2px solid var(--doom-emerald);
       border-radius: 50%;
-      box-shadow: 0 0 35px var(--spice-glow), 0 0 55px var(--doom-glow);
+      box-shadow: 0 0 35px var(--doom-glow), 0 0 50px var(--spice-glow);
       overflow: hidden;
       background: #000;
       transition: transform var(--transition), box-shadow var(--transition);
@@ -476,7 +475,7 @@
     }
     .hero-logo-patch:hover {
       transform: scale(1.08) rotate(5deg);
-      box-shadow: 0 0 45px var(--gold-bright), 0 0 65px var(--doom-bright);
+      box-shadow: 0 0 45px var(--doom-bright), 0 0 65px var(--gold-bright);
     }
     .hero-logo-patch img {
       width: 100%;
@@ -492,7 +491,7 @@
       text-transform: uppercase;
       line-height: 1.05;
       margin-bottom: 0.4rem;
-      text-shadow: 0 4px 30px rgba(0,0,0,0.9), 0 0 40px var(--spice-glow);
+      text-shadow: 0 4px 30px rgba(0,0,0,0.9), 0 0 40px var(--doom-glow);
     }
 
     .hero-tagline-box {
@@ -500,10 +499,10 @@
       align-items: center;
       gap: 0.75rem;
       padding: 0.4rem 1.4rem;
-      border: 1px solid rgba(229, 152, 55, 0.45);
+      border: 1px solid rgba(16, 185, 129, 0.45);
       background: rgba(8, 11, 17, 0.85);
-      box-shadow: 0 0 25px rgba(229, 152, 55, 0.25);
-      margin-bottom: 1rem;
+      box-shadow: 0 0 25px rgba(16, 185, 129, 0.25);
+      margin-bottom: 0.9rem;
     }
     .hero-tagline {
       font-family: var(--font-mono);
@@ -522,7 +521,6 @@
       letter-spacing: 0.15em;
     }
 
-    /* Narrative Explanation */
     .hero-narrative-card {
       position: relative;
       z-index: 3;
@@ -530,8 +528,8 @@
       margin: 0 auto;
       text-align: center;
       padding: 1.1rem 1.75rem;
-      background: rgba(7, 10, 16, 0.78);
-      border: 1px solid rgba(212, 175, 55, 0.25);
+      background: rgba(7, 10, 16, 0.8);
+      border: 1px solid rgba(16, 185, 129, 0.3);
       box-shadow: 0 10px 40px rgba(0,0,0,0.85);
     }
     .hero-narrative-text {
@@ -551,7 +549,7 @@
       font-weight: 600;
     }
 
-    /* Live 3D Status Badges (Inspired by Black Luminosity) */
+    /* Telemetry Radar Bar */
     .hero-radar-bar {
       display: inline-flex;
       align-items: center;
@@ -586,7 +584,7 @@
       50% { opacity: 0.3; transform: scale(0.7); }
     }
 
-    /* Bottom CTA */
+    /* Bottom Navigation CTA */
     .hero-bottom-bar {
       position: relative;
       z-index: 3;
@@ -595,41 +593,8 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 1rem;
+      gap: 0.8rem;
       width: 100%;
-    }
-
-    .hero-cta-group {
-      display: flex;
-      align-items: center;
-      gap: 1.2rem;
-      flex-wrap: wrap;
-      justify-content: center;
-      width: 100%;
-    }
-
-    .hero-summon-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.7rem;
-      padding: 0.75rem 1.6rem;
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--spice-amber);
-      background: rgba(120, 62, 12, 0.35);
-      border: 1px solid var(--spice-amber);
-      cursor: pointer;
-      transition: all var(--transition);
-      box-shadow: 0 0 20px var(--spice-glow);
-      min-height: 44px;
-    }
-    .hero-summon-btn:hover {
-      background: rgba(229, 152, 55, 0.25);
-      box-shadow: 0 0 32px var(--spice-glow);
-      transform: translateY(-2px);
-      color: var(--gold-bright);
     }
 
     .hero-scroll-btn {
@@ -642,8 +607,8 @@
       font-size: 0.74rem;
       letter-spacing: 0.25em;
       text-transform: uppercase;
-      padding: 0.75rem 1.6rem;
-      background: rgba(10, 14, 22, 0.85);
+      padding: 0.75rem 1.8rem;
+      background: rgba(10, 14, 22, 0.88);
       border: 1px solid var(--gold-primary);
       transition: all var(--transition);
       box-shadow: 0 0 20px rgba(212, 175, 55, 0.25);
@@ -657,7 +622,7 @@
     }
     .scroll-arrow {
       animation: bounceArrow 2s infinite;
-      color: var(--spice-amber);
+      color: var(--doom-bright);
     }
     @keyframes bounceArrow {
       0%, 100% { transform: translateY(0); }
@@ -782,7 +747,7 @@
     .drop-card:hover {
       transform: translateY(-5px);
       border-color: var(--gold-bright);
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.9), 0 0 35px var(--spice-glow);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.9), 0 0 35px var(--doom-glow);
     }
 
     .art-stage-wrap {
@@ -1254,7 +1219,7 @@
       transform: translateY(120%);
       opacity: 0;
       transition: all var(--transition);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.9), 0 0 20px var(--spice-glow);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.9), 0 0 20px var(--doom-glow);
     }
     .toast-popup.show {
       transform: translateY(0);
@@ -1266,7 +1231,7 @@
       .container { padding: 0 1.25rem; }
       .drops-grid { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; gap: 3rem; }
       .hero-section {
-        min-height: 600px;
+        min-height: 620px;
         padding: 1.5rem 1rem 1.2rem;
       }
       .hero-logo-patch {
@@ -1276,8 +1241,8 @@
       }
       .hero-main-title { font-size: 2.5rem; letter-spacing: 0.12em; }
       .hero-narrative-card { padding: 0.9rem 1.2rem; }
-      .hero-cta-group { flex-direction: column; width: 100%; gap: 0.75rem; }
-      .hero-summon-btn, .hero-scroll-btn { width: 100%; justify-content: center; }
+      .hero-bottom-bar { gap: 0.6rem; }
+      .hero-scroll-btn { width: 100%; justify-content: center; }
       .floating-cart-btn { bottom: 1.25rem; right: 1.25rem; }
       .cart-drawer { max-width: 100%; }
       .drop-card { padding: 1.5rem; }
@@ -1308,13 +1273,13 @@
   </aside>
 
   <!-- ==========================================================================
-       1. HERO SECTION (Dynamic 3D Sandworm, Searchlights & Rift)
+       1. HERO SECTION: 3D DOOMSDAY THRONE ROOM (MAIN FEATURE)
        ========================================================================== -->
   <section class="hero-section" id="hero">
     <canvas id="hero-canvas"></canvas>
     <div class="hero-vignette" aria-hidden="true"></div>
 
-    <!-- Top: Official Logo, Title & Dynamic Radar Status -->
+    <!-- Top: Official Logo, Title & Telemetry -->
     <div class="hero-top-bar">
       <div class="hero-logo-patch deco-frame" title="DUNESDAY.CA Official Emblem">
         <picture>
@@ -1337,31 +1302,24 @@
         </p>
       </div>
 
-      <!-- Real-time Atmospheric Telemetry (Inspired by Black Luminosity) -->
       <div class="hero-radar-bar">
         <div class="radar-item">
           <span class="radar-dot"></span>
-          <span>DOOMSDAY ACCRETION: ACTIVE</span>
+          <span>CITADEL SANCTUM: ONLINE</span>
         </div>
         <div class="radar-item">
           <span class="radar-dot gold"></span>
-          <span>WORM SIGN: BREACHING ARRAKIS</span>
+          <span>MULTIVERSAL CONVERGENCE: DEC 18</span>
         </div>
       </div>
     </div>
 
-    <!-- Bottom: Interactive Summon Shai-Hulud & Scroll CTA -->
+    <!-- Bottom: Scroll CTA -->
     <div class="hero-bottom-bar">
-      <div class="hero-cta-group">
-        <button type="button" class="hero-summon-btn deco-frame" id="summon-worm-btn" aria-label="Summon Shai-Hulud Sandworm">
-          <span>✦ SUMMON SHAI-HULUD</span>
-          <span style="font-size:0.65rem; color:var(--gold-bright);">[WORM BREACH PULSE]</span>
-        </button>
-        <a href="#drops" class="hero-scroll-btn deco-frame" aria-label="Scroll to Commemorative Drops">
-          <span>ENTER THE MERCH VAULT</span>
-          <span class="scroll-arrow">▼</span>
-        </a>
-      </div>
+      <a href="#drops" class="hero-scroll-btn deco-frame" aria-label="Scroll to Commemorative Drops">
+        <span>ENTER THE MERCH VAULT</span>
+        <span class="scroll-arrow">▼</span>
+      </a>
     </div>
   </section>
 
@@ -1667,13 +1625,16 @@
        3. Dynamic Multi-Currency Toggle (CAD / USD)
        4. Product View Switcher (Tee Mockup / Poster Art / Cinematic Zoom)
        5. Interactive Cart & Pre-Order System
-       6. Dynamic 3D Three.js Hero:
-          - Articulated Shai-Hulud Sandworm traversing & breaching the desert
-          - 4 Sweeping Theatrical Searchlights
-          - High-altitude scout patrol craft with spotlight & beacons
-          - Doomsday Multiversal Cosmic Rift with lightning arcs
-          - Procedural undulating sand dunes & spice dust physics
-          - Full mobile touch & gyroscope camera interaction
+       6. Highly Realistic Three.js Doctor Doom Throne Room (Secret Wars / Doomsday Sanctum)
+          - Towering ribbed obsidian cathedral colonnade
+          - Polished obsidian & gold inlay floor with real-time reflections
+          - Multi-tiered royal dais with imposing monolithic titanium throne
+          - Latverian emerald velvet backrest & glowing Doom mask emblem
+          - Twin ceremonial cauldrons / braziers with dynamic flickering emerald flames
+          - Grand arched window behind the throne gazing into the Multiversal Incursion
+          - Undulating emerald silk banners with gold fringes
+          - Volumetric god rays & ambient floating spice / cosmic dust
+          - Mobile-optimized touch-drag parallax & responsive layout
        7. Dynamic Three.js Merch Showcase Background Canvas
        ========================================================================== -->
   <script>
@@ -1906,24 +1867,29 @@
     }
 
     /* ==========================================================================
-       6. THREE.JS HERO SCENE: 
-          - 3D SHAI-HULUD SANDWORM BURROWING & BREACHING THE DUNES
-          - SWEEPING THEATRICAL SEARCHLIGHTS
-          - SCOUT ORNITHOPTER PATROL
-          - DOOMSDAY COSMIC LIGHTNING & RIFT VORTEX
-          - MOBILE-OPTIMIZED TOUCH CONTROLS
+       6. THREE.JS HERO: HIGHLY REALISTIC DOOMSDAY THRONE ROOM (MAIN FEATURE)
+          - Grand Gothic-Titanium Colonnade with Vaulted Rib Arches
+          - Polished Obsidian Floor with Gold Inlay Reflections
+          - Multi-Tiered Dais leading to Monolithic Titanium Throne
+          - Latverian Emerald Velvet Inlay & Glowing Doom Mask Crest
+          - Twin Mystical Cauldrons / Braziers with Flickering Emerald Flames
+          - Grand Arched Window overlooking the Multiversal Cosmic Incursion
+          - Undulating Emerald Silk Banners
+          - Ambient Floating Cosmic Dust Motes
+          - Full Mobile Touch Parallax
        ========================================================================== */
-    (function initDunesdayHero() {
+    (function initDoomsdayThroneRoom() {
       const canvas = document.getElementById('hero-canvas');
       if (!canvas || typeof THREE === 'undefined') return;
 
       const scene = new THREE.Scene();
-      scene.fog = new THREE.FogExp2(0x040508, 0.022);
+      // Castle Doom Atmospheric Fog: Inky obsidian with emerald undertones
+      scene.fog = new THREE.FogExp2(0x040608, 0.026);
 
-      const camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 160);
+      const camera = new THREE.PerspectiveCamera(46, window.innerWidth / window.innerHeight, 0.1, 120);
       
-      let baseCamY = 3.8;
-      let baseCamZ = 15;
+      let baseCamY = 2.4;
+      let baseCamZ = 12.8;
 
       const renderer = new THREE.WebGLRenderer({
         canvas: canvas,
@@ -1941,363 +1907,433 @@
 
         // Mobile responsive framing
         if (aspect < 0.75) {
-          baseCamZ = 22;
-          baseCamY = 5.0;
+          baseCamZ = 18.2;
+          baseCamY = 3.2;
         } else if (aspect < 1.1) {
-          baseCamZ = 18;
-          baseCamY = 4.2;
+          baseCamZ = 15.0;
+          baseCamY = 2.8;
         } else {
-          baseCamZ = 14.5;
-          baseCamY = 3.6;
+          baseCamZ = 12.2;
+          baseCamY = 2.2;
         }
         camera.position.set(0, baseCamY, baseCamZ);
       }
       updateLayout();
       window.addEventListener('resize', updateLayout);
 
-      // --- LIGHTING ---
-      const ambient = new THREE.AmbientLight(0x181e28, 1.3);
-      scene.add(ambient);
-
-      // Twin Suns of Arrakis
-      const sunAmber = new THREE.DirectionalLight(0xf6c867, 1.9);
-      sunAmber.position.set(16, 22, 12);
-      scene.add(sunAmber);
-
-      const sunGold = new THREE.DirectionalLight(0xe59837, 1.4);
-      sunGold.position.set(-16, 14, -8);
-      scene.add(sunGold);
-
-      // Doctor Doom Cosmic Emerald Core Light
-      const doomLight = new THREE.PointLight(0x10b981, 4.8, 42);
-      doomLight.position.set(0, 7.5, -5);
-      scene.add(doomLight);
-
-      // Intermittent lightning flash light
-      const lightningLight = new THREE.PointLight(0x00e5ff, 0, 50);
-      lightningLight.position.set(0, 9, -4);
-      scene.add(lightningLight);
-
-      // --- 1. PROCEDURAL 3D SAND DUNES OF ARRAKIS ---
-      const duneGeo = new THREE.PlaneGeometry(75, 65, 80, 80);
-      duneGeo.rotateX(-Math.PI / 2);
-
-      const posAttr = duneGeo.attributes.position;
-      const originalY = new Float32Array(posAttr.count);
-
-      for (let i = 0; i < posAttr.count; i++) {
-        const x = posAttr.getX(i);
-        const z = posAttr.getZ(i);
-        const w1 = Math.sin(x * 0.20 + z * 0.14) * 1.6;
-        const w2 = Math.cos(x * 0.10 - z * 0.25) * 1.3;
-        const w3 = Math.sin((x + z) * 0.07) * 2.4;
-        const y = w1 + w2 + w3 - 4.5;
-        posAttr.setY(i, y);
-        originalY[i] = y;
-      }
-      duneGeo.computeVertexNormals();
-
-      const duneMat = new THREE.MeshStandardMaterial({
-        color: 0x1d1309,
-        roughness: 0.88,
-        metalness: 0.22,
-        flatShading: true
+      // --- MATERIALS ---
+      // Polished Obsidian Marble Floor
+      const floorMat = new THREE.MeshStandardMaterial({
+        color: 0x07090e,
+        roughness: 0.12,
+        metalness: 0.88
       });
-      const duneMesh = new THREE.Mesh(duneGeo, duneMat);
-      scene.add(duneMesh);
 
-      const wireMat = new THREE.MeshBasicMaterial({
+      // Dark Slate / Fluted Pillar Stone
+      const pillarMat = new THREE.MeshStandardMaterial({
+        color: 0x0c1017,
+        roughness: 0.7,
+        metalness: 0.35
+      });
+
+      // Titanium Throne Metal
+      const throneMetalMat = new THREE.MeshStandardMaterial({
+        color: 0x141a24,
+        roughness: 0.28,
+        metalness: 0.82
+      });
+
+      // Antique Gold Leaf Accents
+      const goldTrimMat = new THREE.MeshStandardMaterial({
         color: 0xd4af37,
-        wireframe: true,
-        transparent: true,
-        opacity: 0.11
-      });
-      const wireMesh = new THREE.Mesh(duneGeo, wireMat);
-      wireMesh.position.y += 0.02;
-      scene.add(wireMesh);
-
-      // --- 2. 3D SHAI-HULUD SANDWORM (Segmented Articulated Model) ---
-      const wormGroup = new THREE.Group();
-      scene.add(wormGroup);
-
-      const segmentCount = 26;
-      const wormSegments = [];
-
-      // Worm scale / chitin materials
-      const wormBodyMat = new THREE.MeshStandardMaterial({
-        color: 0x24170d,
-        roughness: 0.75,
-        metalness: 0.35,
-        bumpScale: 0.1
-      });
-
-      const wormRimMat = new THREE.MeshStandardMaterial({
-        color: 0xd4af37,
-        roughness: 0.4,
-        metalness: 0.65
-      });
-
-      const mawGlowMat = new THREE.MeshBasicMaterial({
-        color: 0x00e5ff, // Spice blue eyes / inner maw glow
-        wireframe: true
-      });
-
-      const toothMat = new THREE.MeshStandardMaterial({
-        color: 0xf5f3ce,
-        roughness: 0.2,
-        metalness: 0.8
-      });
-
-      for (let i = 0; i < segmentCount; i++) {
-        const segGroup = new THREE.Group();
-
-        // Tapering radius along body (thickest near head, tapering toward tail)
-        const t = i / segmentCount;
-        let radius = 1.35 * Math.sin(Math.pow(1 - t, 0.45) * Math.PI);
-        if (i === 0) radius = 1.25; // head opening
-        radius = Math.max(0.3, radius);
-
-        // Armored ring segment
-        const ringGeo = new THREE.CylinderGeometry(radius * 0.92, radius, 0.9, 16, 1, true);
-        ringGeo.rotateX(Math.PI / 2);
-        const ringMesh = new THREE.Mesh(ringGeo, wormBodyMat);
-        segGroup.add(ringMesh);
-
-        // Ribbed rim plate
-        const ribGeo = new THREE.TorusGeometry(radius, 0.08, 8, 18);
-        const ribMesh = new THREE.Mesh(ribGeo, wormRimMat);
-        segGroup.add(ribMesh);
-
-        // Head Segment Details: Maw, Crystalline Teeth & Blue Spice Glow
-        if (i === 0) {
-          // Circular Inner Glowing Throat
-          const throatGeo = new THREE.ConeGeometry(radius * 0.75, 1.2, 16, 1, true);
-          throatGeo.rotateX(Math.PI / 2);
-          const throatMesh = new THREE.Mesh(throatGeo, mawGlowMat);
-          throatMesh.position.z = -0.3;
-          segGroup.add(throatMesh);
-
-          // Ring of sharp crystalline teeth
-          const toothCount = 14;
-          const toothGeo = new THREE.ConeGeometry(0.08, 0.35, 6);
-          toothGeo.rotateX(-Math.PI / 2);
-          for (let j = 0; j < toothCount; j++) {
-            const angle = (j / toothCount) * Math.PI * 2;
-            const tooth = new THREE.Mesh(toothGeo, toothMat);
-            tooth.position.set(Math.cos(angle) * (radius * 0.78), Math.sin(angle) * (radius * 0.78), 0.35);
-            tooth.lookAt(0, 0, 1.2);
-            segGroup.add(tooth);
-          }
-        }
-
-        wormGroup.add(segGroup);
-        wormSegments.push(segGroup);
-      }
-
-      // History buffer for follow-the-leader worm snaking
-      const historyLength = 400;
-      const headHistory = [];
-      for (let h = 0; h < historyLength; h++) {
-        headHistory.push({ pos: new THREE.Vector3(0, -6, 0), rot: new THREE.Euler() });
-      }
-
-      // Sand splash particles when worm breaches / dives
-      const splashCount = 120;
-      const splashGeo = new THREE.BufferGeometry();
-      const splashPositions = new Float32Array(splashCount * 3);
-      const splashVelocities = [];
-
-      for (let s = 0; s < splashCount; s++) {
-        splashPositions[s * 3] = 0;
-        splashPositions[s * 3 + 1] = -10;
-        splashPositions[s * 3 + 2] = 0;
-        splashVelocities.push(new THREE.Vector3(0, 0, 0));
-      }
-      splashGeo.setAttribute('position', new THREE.BufferAttribute(splashPositions, 3));
-
-      const splashMat = new THREE.PointsMaterial({
-        color: 0xf6c867,
-        size: 0.28,
-        transparent: true,
-        opacity: 0.8
-      });
-      const splashSystem = new THREE.Points(splashGeo, splashMat);
-      scene.add(splashSystem);
-
-      function triggerSandSplash(pos) {
-        for (let s = 0; s < splashCount; s++) {
-          splashPositions[s * 3] = pos.x + (Math.random() - 0.5) * 1.5;
-          splashPositions[s * 3 + 1] = pos.y + 0.2;
-          splashPositions[s * 3 + 2] = pos.z + (Math.random() - 0.5) * 1.5;
-
-          splashVelocities[s].set(
-            (Math.random() - 0.5) * 0.45,
-            Math.random() * 0.55 + 0.15,
-            (Math.random() - 0.5) * 0.45
-          );
-        }
-        splashGeo.attributes.position.needsUpdate = true;
-      }
-
-      // --- 3. SWEEPING THEATRICAL SEARCHLIGHTS (Inspired by Black Luminosity) ---
-      const searchlightsGroup = new THREE.Group();
-      scene.add(searchlightsGroup);
-
-      function createSearchlight(colorHex, x, y, z) {
-        const beamGeo = new THREE.ConeGeometry(2.8, 38, 20, 1, true);
-        beamGeo.translate(0, 19, 0);
-        const beamMat = new THREE.MeshBasicMaterial({
-          color: colorHex,
-          transparent: true,
-          opacity: 0.24,
-          blending: THREE.AdditiveBlending,
-          side: THREE.DoubleSide,
-          depthWrite: false
-        });
-        const mesh = new THREE.Mesh(beamGeo, beamMat);
-        mesh.position.set(x, y, z);
-        searchlightsGroup.add(mesh);
-        return mesh;
-      }
-
-      const sl1 = createSearchlight(0xf5d77f, -12, -4.5, -4); // Dune Amber Light
-      const sl2 = createSearchlight(0x10b981, 12, -4.5, -4);  // Latverian Emerald Beam
-      const sl3 = createSearchlight(0x00e5ff, -4, -4.5, -9);  // Spice Blue Sky Beam
-      const sl4 = createSearchlight(0xe59837, 6, -4.5, -10);  // Gold Sky Searchlight
-
-      // --- 4. HIGH-ALTITUDE SCOUT PATROL CRAFT ---
-      const scoutGroup = new THREE.Group();
-      scene.add(scoutGroup);
-      scoutGroup.position.set(-18, 13, -16);
-
-      const scoutHullGeo = new THREE.ConeGeometry(0.7, 3.2, 5);
-      scoutHullGeo.rotateX(Math.PI / 2);
-      const scoutMat = new THREE.MeshStandardMaterial({ color: 0x090c12, roughness: 0.5, metalness: 0.7 });
-      const scoutMesh = new THREE.Mesh(scoutHullGeo, scoutMat);
-      scoutGroup.add(scoutMesh);
-
-      // Scout wings
-      const wingGeo = new THREE.BoxGeometry(4.2, 0.06, 0.6);
-      const wingMesh = new THREE.Mesh(wingGeo, scoutMat);
-      wingMesh.position.set(0, 0, -0.4);
-      scoutGroup.add(wingMesh);
-
-      // Scout downward spotlight
-      const scoutSpotGeo = new THREE.ConeGeometry(2.4, 22, 16, 1, true);
-      scoutSpotGeo.translate(0, -11, 0);
-      const scoutSpotMat = new THREE.MeshBasicMaterial({
-        color: 0xf5d77f,
-        transparent: true,
-        opacity: 0.25,
-        blending: THREE.AdditiveBlending,
-        side: THREE.DoubleSide,
-        depthWrite: false
-      });
-      const scoutSpot = new THREE.Mesh(scoutSpotGeo, scoutSpotMat);
-      scoutGroup.add(scoutSpot);
-
-      // --- 5. MULTIVERSAL DOOMSDAY EMERALD RIFT VORTEX ---
-      const riftGroup = new THREE.Group();
-      riftGroup.position.set(0, 7.5, -7);
-      scene.add(riftGroup);
-
-      const ringGeo1 = new THREE.TorusGeometry(3.8, 0.15, 16, 64);
-      const ringMat1 = new THREE.MeshBasicMaterial({
-        color: 0x10b981,
-        wireframe: true,
-        transparent: true,
-        opacity: 0.85
-      });
-      const ringMesh1 = new THREE.Mesh(ringGeo1, ringMat1);
-      riftGroup.add(ringMesh1);
-
-      const ringGeo2 = new THREE.TorusGeometry(4.6, 0.08, 16, 64);
-      const ringMat2 = new THREE.MeshBasicMaterial({
-        color: 0xf5d77f,
-        wireframe: true,
-        transparent: true,
-        opacity: 0.65
-      });
-      const ringMesh2 = new THREE.Mesh(ringGeo2, ringMat2);
-      ringMesh2.rotation.x = Math.PI / 3;
-      riftGroup.add(ringMesh2);
-
-      const ringGeo3 = new THREE.TorusGeometry(5.4, 0.06, 16, 64);
-      const ringMat3 = new THREE.MeshBasicMaterial({
-        color: 0x00e5ff,
-        wireframe: true,
-        transparent: true,
-        opacity: 0.45
-      });
-      const ringMesh3 = new THREE.Mesh(ringGeo3, ringMat3);
-      ringMesh3.rotation.y = Math.PI / 4;
-      riftGroup.add(ringMesh3);
-
-      const coreGeo = new THREE.OctahedronGeometry(1.3, 0);
-      const coreMat = new THREE.MeshStandardMaterial({
-        color: 0x052e16,
-        emissive: 0x10b981,
-        emissiveIntensity: 0.85,
-        roughness: 0.2,
+        roughness: 0.25,
         metalness: 0.9,
-        wireframe: true
+        emissive: 0x3d2b06,
+        emissiveIntensity: 0.3
       });
-      const coreMesh = new THREE.Mesh(coreGeo, coreMat);
-      riftGroup.add(coreMesh);
 
-      // --- 6. SWIRLING SPICE MELANGE DUST FIELD ---
-      const particleCount = 1300;
-      const particleGeo = new THREE.BufferGeometry();
-      const pPositions = new Float32Array(particleCount * 3);
-      const pColors = new Float32Array(particleCount * 3);
-      const pSpeeds = new Float32Array(particleCount);
+      // Latverian Emerald Velvet / Energy Inlay
+      const emeraldVelvetMat = new THREE.MeshStandardMaterial({
+        color: 0x064e3b,
+        roughness: 0.45,
+        metalness: 0.3,
+        emissive: 0x042f24,
+        emissiveIntensity: 0.4
+      });
 
-      const cAmber = new THREE.Color(0xf6c867);
-      const cEmerald = new THREE.Color(0x10b981);
-      const cBlue = new THREE.Color(0x00e5ff);
+      // Glowing Doom Mask Core
+      const doomGlowMat = new THREE.MeshBasicMaterial({
+        color: 0x10b981
+      });
 
-      for (let i = 0; i < particleCount; i++) {
-        pPositions[i * 3] = (Math.random() - 0.5) * 40;
-        pPositions[i * 3 + 1] = Math.random() * 18 - 3;
-        pPositions[i * 3 + 2] = (Math.random() - 0.5) * 32;
+      const spiceBlueGlowMat = new THREE.MeshBasicMaterial({
+        color: 0x00e5ff
+      });
 
-        const randChoice = Math.random();
-        let c = cAmber;
-        if (randChoice > 0.65) c = cEmerald;
-        else if (randChoice > 0.48) c = cBlue;
+      // --- 1. POLISHED OBSIDIAN FLOOR WITH GOLD RUNIC INLAYS ---
+      const floorGeo = new THREE.PlaneGeometry(36, 45, 32, 32);
+      floorGeo.rotateX(-Math.PI / 2);
+      const floorMesh = new THREE.Mesh(floorGeo, floorMat);
+      floorMesh.position.y = -2.8;
+      scene.add(floorMesh);
 
-        pColors[i * 3] = c.r;
-        pColors[i * 3 + 1] = c.g;
-        pColors[i * 3 + 2] = c.b;
+      // Central aisle runner with gold borders
+      const aisleGeo = new THREE.PlaneGeometry(5.2, 45);
+      aisleGeo.rotateX(-Math.PI / 2);
+      const aisleMat = new THREE.MeshStandardMaterial({
+        color: 0x03251d, // Deep emerald carpet
+        roughness: 0.85,
+        metalness: 0.1
+      });
+      const aisleMesh = new THREE.Mesh(aisleGeo, aisleMat);
+      aisleMesh.position.set(0, -2.78, 0);
+      scene.add(aisleMesh);
 
-        pSpeeds[i] = 0.02 + Math.random() * 0.04;
+      // Gold inlay borders on aisle
+      const borderGeo = new THREE.BoxGeometry(0.12, 0.04, 45);
+      const borderL = new THREE.Mesh(borderGeo, goldTrimMat);
+      borderL.position.set(-2.6, -2.77, 0);
+      scene.add(borderL);
+      const borderR = new THREE.Mesh(borderGeo, goldTrimMat);
+      borderR.position.set(2.6, -2.77, 0);
+      scene.add(borderR);
+
+      // --- 2. COLONNADE: TOWERING FLUTED OBSIDIAN PILLARS & VAULTED ARCHES ---
+      const colonnadeGroup = new THREE.Group();
+      scene.add(colonnadeGroup);
+
+      const pillarHeight = 16;
+      const pillarRadius = 0.55;
+      const pillarCountPerSide = 5;
+      const pillarSpacing = 4.2;
+      const sideDistance = 5.2;
+
+      function createPillar(x, z) {
+        const pGroup = new THREE.Group();
+        pGroup.position.set(x, -2.8, z);
+
+        // Base plinth
+        const baseGeo = new THREE.BoxGeometry(1.5, 0.6, 1.5);
+        const baseMesh = new THREE.Mesh(baseGeo, pillarMat);
+        baseMesh.position.y = 0.3;
+        pGroup.add(baseMesh);
+
+        // Gold base collar
+        const collarGeo = new THREE.BoxGeometry(1.3, 0.15, 1.3);
+        const collarMesh = new THREE.Mesh(collarGeo, goldTrimMat);
+        collarMesh.position.y = 0.65;
+        pGroup.add(collarMesh);
+
+        // Fluted column shaft
+        const shaftGeo = new THREE.CylinderGeometry(pillarRadius * 0.9, pillarRadius, pillarHeight, 16);
+        const shaftMesh = new THREE.Mesh(shaftGeo, pillarMat);
+        shaftMesh.position.y = pillarHeight / 2 + 0.6;
+        pGroup.add(shaftMesh);
+
+        // Capital header block
+        const capGeo = new THREE.BoxGeometry(1.6, 0.8, 1.6);
+        const capMesh = new THREE.Mesh(capGeo, pillarMat);
+        capMesh.position.y = pillarHeight + 0.6;
+        pGroup.add(capMesh);
+
+        const capTrimGeo = new THREE.BoxGeometry(1.7, 0.15, 1.7);
+        const capTrimMesh = new THREE.Mesh(capTrimGeo, goldTrimMat);
+        capTrimMesh.position.y = pillarHeight + 0.2;
+        pGroup.add(capTrimMesh);
+
+        return pGroup;
       }
 
-      particleGeo.setAttribute('position', new THREE.BufferAttribute(pPositions, 3));
-      particleGeo.setAttribute('color', new THREE.BufferAttribute(pColors, 3));
+      for (let i = 0; i < pillarCountPerSide; i++) {
+        const zPos = -i * pillarSpacing + 4;
+        colonnadeGroup.add(createPillar(-sideDistance, zPos));
+        colonnadeGroup.add(createPillar(sideDistance, zPos));
 
-      const particleMat = new THREE.PointsMaterial({
-        size: 0.16,
+        // Ribbed Gothic Arch spanning across the ceiling between left & right pillars
+        const archGeo = new THREE.TorusGeometry(sideDistance, 0.18, 8, 24, Math.PI);
+        const archMesh = new THREE.Mesh(archGeo, pillarMat);
+        archMesh.position.set(0, 11.2, zPos);
+        colonnadeGroup.add(archMesh);
+      }
+
+      // --- 3. DOCTOR DOOM'S MONOLITHIC TITANIUM & EMERALD THRONE ---
+      const throneGroup = new THREE.Group();
+      throneGroup.position.set(0, -2.8, -10.5);
+      scene.add(throneGroup);
+
+      // Multi-Tiered Elevated Royal Dais (3 Stepped Levels)
+      const step1 = new THREE.Mesh(new THREE.BoxGeometry(7.2, 0.35, 5.5), pillarMat);
+      step1.position.set(0, 0.175, 0.6);
+      throneGroup.add(step1);
+
+      const step2 = new THREE.Mesh(new THREE.BoxGeometry(5.8, 0.35, 4.4), pillarMat);
+      step2.position.set(0, 0.525, 0.2);
+      throneGroup.add(step2);
+
+      const step3 = new THREE.Mesh(new THREE.BoxGeometry(4.4, 0.35, 3.4), throneMetalMat);
+      step3.position.set(0, 0.875, -0.2);
+      throneGroup.add(step3);
+
+      // Gold step edges
+      const stepTrim = new THREE.Mesh(new THREE.BoxGeometry(4.45, 0.08, 0.1), goldTrimMat);
+      stepTrim.position.set(0, 1.05, 1.5);
+      throneGroup.add(stepTrim);
+
+      // Throne Base Seat Structure
+      const seatBase = new THREE.Mesh(new THREE.BoxGeometry(2.4, 0.9, 1.8), throneMetalMat);
+      seatBase.position.set(0, 1.5, -0.4);
+      throneGroup.add(seatBase);
+
+      // Emerald Velvet Cushion
+      const cushion = new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.2, 1.5), emeraldVelvetMat);
+      cushion.position.set(0, 1.95, -0.4);
+      throneGroup.add(cushion);
+
+      // Armrests (Titanium with Gold Trim & Gargoyle Terminals)
+      const armL = new THREE.Mesh(new THREE.BoxGeometry(0.35, 0.6, 1.8), throneMetalMat);
+      armL.position.set(-1.25, 2.1, -0.4);
+      throneGroup.add(armL);
+      const armR = new THREE.Mesh(new THREE.BoxGeometry(0.35, 0.6, 1.8), throneMetalMat);
+      armR.position.set(1.25, 2.1, -0.4);
+      throneGroup.add(armR);
+
+      // Arm terminal gold caps
+      const armCapL = new THREE.Mesh(new THREE.BoxGeometry(0.4, 0.15, 0.4), goldTrimMat);
+      armCapL.position.set(-1.25, 2.45, 0.4);
+      throneGroup.add(armCapL);
+      const armCapR = new THREE.Mesh(new THREE.BoxGeometry(0.4, 0.15, 0.4), goldTrimMat);
+      armCapR.position.set(1.25, 2.45, 0.4);
+      throneGroup.add(armCapR);
+
+      // Massive High Backrest (Towering Monolithic Spire)
+      const backrest = new THREE.Mesh(new THREE.BoxGeometry(2.3, 4.6, 0.35), throneMetalMat);
+      backrest.position.set(0, 4.1, -1.2);
+      throneGroup.add(backrest);
+
+      // Inner Emerald Velvet Backing
+      const backCushion = new THREE.Mesh(new THREE.BoxGeometry(1.8, 3.8, 0.15), emeraldVelvetMat);
+      backCushion.position.set(0, 4.0, -1.0);
+      throneGroup.add(backCushion);
+
+      // Crown Crest of the Throne (Faceted Stepped Spires)
+      const crestCenter = new THREE.Mesh(new THREE.ConeGeometry(0.6, 1.6, 4), goldTrimMat);
+      crestCenter.position.set(0, 6.9, -1.2);
+      crestCenter.rotation.y = Math.PI / 4;
+      throneGroup.add(crestCenter);
+
+      const crestL = new THREE.Mesh(new THREE.ConeGeometry(0.4, 1.1, 4), goldTrimMat);
+      crestL.position.set(-0.85, 6.6, -1.2);
+      crestL.rotation.y = Math.PI / 4;
+      throneGroup.add(crestL);
+
+      const crestR = new THREE.Mesh(new THREE.ConeGeometry(0.4, 1.1, 4), goldTrimMat);
+      crestR.position.set(0.85, 6.6, -1.2);
+      crestR.rotation.y = Math.PI / 4;
+      throneGroup.add(crestR);
+
+      // Iconic Glowing Doctor Doom Mask Insignia on Backrest
+      const maskGroup = new THREE.Group();
+      maskGroup.position.set(0, 4.6, -0.9);
+      throneGroup.add(maskGroup);
+
+      const maskFace = new THREE.Mesh(new THREE.OctahedronGeometry(0.45, 1), throneMetalMat);
+      maskFace.scale.set(1.0, 1.3, 0.4);
+      maskGroup.add(maskFace);
+
+      // Glowing Eyes of Doom (Latverian Emerald Luminescence)
+      const eyeL = new THREE.Mesh(new THREE.PlaneGeometry(0.12, 0.05), doomGlowMat);
+      eyeL.position.set(-0.16, 0.08, 0.22);
+      maskGroup.add(eyeL);
+      const eyeR = new THREE.Mesh(new THREE.PlaneGeometry(0.12, 0.05), doomGlowMat);
+      eyeR.position.set(0.16, 0.08, 0.22);
+      maskGroup.add(eyeR);
+
+      // --- 4. TWIN CEREMONIAL BRAZIERS (Volumetric Flickering Emerald Fire) ---
+      const brazierLeft = new THREE.Group();
+      brazierLeft.position.set(-3.2, -1.8, -8.5);
+      scene.add(brazierLeft);
+
+      const brazierRight = new THREE.Group();
+      brazierRight.position.set(3.2, -1.8, -8.5);
+      scene.add(brazierRight);
+
+      function buildBrazier(group) {
+        // Pedestal
+        const ped = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.48, 1.2, 8), pillarMat);
+        group.add(ped);
+
+        // Bronze Basin
+        const basin = new THREE.Mesh(new THREE.CylinderGeometry(0.85, 0.4, 0.55, 12), goldTrimMat);
+        basin.position.y = 0.7;
+        group.add(basin);
+
+        // Glowing Embers
+        const fireCore = new THREE.Mesh(new THREE.SphereGeometry(0.35, 8, 8), doomGlowMat);
+        fireCore.position.y = 1.0;
+        group.add(fireCore);
+
+        return fireCore;
+      }
+
+      const fireCoreL = buildBrazier(brazierLeft);
+      const fireCoreR = buildBrazier(brazierRight);
+
+      // Dynamic Point Lights emanating from braziers
+      const fireLightL = new THREE.PointLight(0x10b981, 4.5, 18);
+      fireLightL.position.set(-3.2, -0.6, -8.5);
+      scene.add(fireLightL);
+
+      const fireLightR = new THREE.PointLight(0x10b981, 4.5, 18);
+      fireLightR.position.set(3.2, -0.6, -8.5);
+      scene.add(fireLightR);
+
+      // Secondary spice amber accent light on throne
+      const throneAmberLight = new THREE.PointLight(0xf6c867, 2.5, 14);
+      throneAmberLight.position.set(0, 2.5, -9.0);
+      scene.add(throneAmberLight);
+
+      // --- 5. COLOSSAL GOTHIC ARCH WINDOW & MULTIVERSAL HORIZON BEHIND THRONE ---
+      const windowGroup = new THREE.Group();
+      windowGroup.position.set(0, 4.5, -14.5);
+      scene.add(windowGroup);
+
+      // Giant Arch Frame
+      const winOuterGeo = new THREE.TorusGeometry(5.8, 0.45, 12, 32, Math.PI);
+      const winArch = new THREE.Mesh(winOuterGeo, pillarMat);
+      windowGroup.add(winArch);
+
+      // Outer Cosmic Sky Canvas / Nebula Disc behind the arch
+      const cosmosDisc = new THREE.Mesh(
+        new THREE.CircleGeometry(8.5, 32),
+        new THREE.MeshBasicMaterial({
+          color: 0x051b14,
+          transparent: true,
+          opacity: 0.85
+        })
+      );
+      cosmosDisc.position.z = -1.2;
+      windowGroup.add(cosmosDisc);
+
+      // Multiversal Incursion Rings spinning beyond Castle Doom
+      const riftRing1 = new THREE.Mesh(
+        new THREE.TorusGeometry(4.2, 0.1, 16, 48),
+        new THREE.MeshBasicMaterial({ color: 0x10b981, wireframe: true, transparent: true, opacity: 0.8 })
+      );
+      riftRing1.position.z = -0.8;
+      windowGroup.add(riftRing1);
+
+      const riftRing2 = new THREE.Mesh(
+        new THREE.TorusGeometry(3.2, 0.06, 16, 48),
+        new THREE.MeshBasicMaterial({ color: 0xf6c867, wireframe: true, transparent: true, opacity: 0.65 })
+      );
+      riftRing2.position.z = -0.7;
+      riftRing2.rotation.x = Math.PI / 4;
+      windowGroup.add(riftRing2);
+
+      const riftCore = new THREE.Mesh(
+        new THREE.OctahedronGeometry(0.9, 0),
+        new THREE.MeshBasicMaterial({ color: 0x00e5ff, wireframe: true })
+      );
+      riftCore.position.z = -0.6;
+      windowGroup.add(riftCore);
+
+      // Twin Arrakis Suns glowing in the cosmic distance
+      const sunFarAmber = new THREE.Mesh(
+        new THREE.SphereGeometry(1.2, 16, 16),
+        new THREE.MeshBasicMaterial({ color: 0xf59e0b })
+      );
+      sunFarAmber.position.set(3.4, 2.2, -1.8);
+      windowGroup.add(sunFarAmber);
+
+      const sunFarGold = new THREE.Mesh(
+        new THREE.SphereGeometry(0.75, 16, 16),
+        new THREE.MeshBasicMaterial({ color: 0xfef08a })
+      );
+      sunFarGold.position.set(-3.2, 1.8, -1.9);
+      windowGroup.add(sunFarGold);
+
+      // --- 6. UNDULATING EMERALD SILK BANNERS ALONG THE WALLS ---
+      const bannerCount = 4;
+      const bannerMeshes = [];
+      const bannerGeo = new THREE.PlaneGeometry(1.4, 6.5, 8, 24);
+
+      const bannerMat = new THREE.MeshStandardMaterial({
+        color: 0x064e3b,
+        roughness: 0.55,
+        metalness: 0.25,
+        side: THREE.DoubleSide
+      });
+
+      for (let b = 0; b < bannerCount; b++) {
+        const side = b % 2 === 0 ? -1 : 1;
+        const zIdx = Math.floor(b / 2);
+        const zPos = -zIdx * 5.0 - 1.5;
+
+        const banner = new THREE.Mesh(bannerGeo.clone(), bannerMat);
+        banner.position.set(side * 5.0, 4.0, zPos);
+        banner.rotation.y = side * 0.15;
+        scene.add(banner);
+        bannerMeshes.push(banner);
+
+        // Gold crossbar mounting
+        const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 1.6), goldTrimMat);
+        bar.rotation.z = Math.PI / 2;
+        bar.position.set(side * 5.0, 7.3, zPos);
+        scene.add(bar);
+      }
+
+      // --- 7. AMBIENT DRIFTING SPICE & EMERALD PARTICLES ---
+      const dustCount = 850;
+      const dustGeo = new THREE.BufferGeometry();
+      const dPositions = new Float32Array(dustCount * 3);
+      const dColors = new Float32Array(dustCount * 3);
+      const dSpeeds = new Float32Array(dustCount);
+
+      const colEmerald = new THREE.Color(0x10b981);
+      const colGold = new THREE.Color(0xf6c867);
+      const colSpice = new THREE.Color(0x00e5ff);
+
+      for (let i = 0; i < dustCount; i++) {
+        dPositions[i * 3] = (Math.random() - 0.5) * 16;
+        dPositions[i * 3 + 1] = Math.random() * 12 - 2.5;
+        dPositions[i * 3 + 2] = (Math.random() - 0.5) * 26;
+
+        const rand = Math.random();
+        let c = colEmerald;
+        if (rand > 0.6) c = colGold;
+        else if (rand > 0.45) c = colSpice;
+
+        dColors[i * 3] = c.r;
+        dColors[i * 3 + 1] = c.g;
+        dColors[i * 3 + 2] = c.b;
+
+        dSpeeds[i] = 0.008 + Math.random() * 0.015;
+      }
+
+      dustGeo.setAttribute('position', new THREE.BufferAttribute(dPositions, 3));
+      dustGeo.setAttribute('color', new THREE.BufferAttribute(dColors, 3));
+
+      const dustMat = new THREE.PointsMaterial({
+        size: 0.14,
         vertexColors: true,
         transparent: true,
-        opacity: 0.85,
+        opacity: 0.8,
         blending: THREE.AdditiveBlending
       });
-      const particleSystem = new THREE.Points(particleGeo, particleMat);
-      scene.add(particleSystem);
+      const dustSystem = new THREE.Points(dustGeo, dustMat);
+      scene.add(dustSystem);
 
-      // --- 7. INTERACTION & MOBILE TOUCH CONTROLS ---
+      // --- 8. INTERACTIVE PARALLAX & MOBILE CONTROLS ---
       let mouseX = 0, mouseY = 0;
       let targetCamX = 0, targetCamY = baseCamY;
-      let wormPulse = 0;
 
       window.addEventListener('mousemove', (e) => {
         const normX = (e.clientX / window.innerWidth) * 2 - 1;
         const normY = -(e.clientY / window.innerHeight) * 2 + 1;
         mouseX = normX;
         mouseY = normY;
-        targetCamX = normX * 3.2;
-        targetCamY = baseCamY + normY * 1.6;
+        targetCamX = normX * 1.8;
+        targetCamY = baseCamY + normY * 0.9;
       }, { passive: true });
 
       // Mobile Touch Drag Support
@@ -2313,167 +2349,67 @@
         if (e.touches.length > 0) {
           const deltaX = (e.touches[0].clientX - touchStartX) / window.innerWidth;
           const deltaY = (e.touches[0].clientY - touchStartY) / window.innerHeight;
-          targetCamX = deltaX * 5.0;
-          targetCamY = baseCamY - deltaY * 3.0;
+          targetCamX = deltaX * 3.2;
+          targetCamY = baseCamY - deltaY * 1.8;
         }
       }, { passive: true });
 
-      // Summon Sandworm Button
-      const summonBtn = document.getElementById('summon-worm-btn');
-      if (summonBtn) {
-        summonBtn.addEventListener('click', () => {
-          wormPulse = 1.0;
-          showToast('WORM SIGN DETECTED: SHAI-HULUD BREACHING DUNE CREST!');
-        });
-      }
-
       let clock = new THREE.Clock();
-      let lastBreached = false;
 
-      // --- MAIN RENDER & ANIMATION LOOP ---
+      // --- MAIN ANIMATION LOOP ---
       function animate() {
         requestAnimationFrame(animate);
         const elapsedTime = clock.getElapsedTime();
 
-        // Camera smoothing
+        // Smooth camera dampening with subtle breathing float
+        const subtleFloatY = Math.sin(elapsedTime * 0.6) * 0.08;
         camera.position.x += (targetCamX - camera.position.x) * 0.05;
-        camera.position.y += (targetCamY - camera.position.y) * 0.05;
-        camera.lookAt(0, 3.2, 0);
+        camera.position.y += ((targetCamY + subtleFloatY) - camera.position.y) * 0.05;
+        camera.lookAt(0, 2.2, -10.5);
 
-        // Undulating Sand Dunes
-        const positions = duneGeo.attributes.position;
-        const pulseBonus = wormPulse * 1.5;
-        for (let i = 0; i < positions.count; i++) {
-          const x = positions.getX(i);
-          const z = positions.getZ(i);
-          const wave = Math.sin(elapsedTime * 1.2 + x * 0.28 + z * 0.18) * (0.35 + pulseBonus);
-          positions.setY(i, originalY[i] + wave);
-        }
-        positions.needsUpdate = true;
+        // Flickering Braziers
+        const flameNoiseL = Math.sin(elapsedTime * 9.0) * 0.6 + Math.cos(elapsedTime * 14.0) * 0.3;
+        const flameNoiseR = Math.cos(elapsedTime * 8.5) * 0.6 + Math.sin(elapsedTime * 13.0) * 0.3;
 
-        // --- SHAI-HULUD 3D TRAJECTORY & ARTICULATION ---
-        // Head trajectory looping gracefully through desert dunes
-        const wormSpeed = 0.55 + wormPulse * 0.6;
-        const tVal = elapsedTime * wormSpeed;
-        
-        // Figure-8 / orbital path across the dunes
-        const headX = Math.sin(tVal) * 15;
-        const headZ = Math.cos(tVal * 0.7) * 9 - 3;
-        
-        // Vertical breach: dives deep below sand, then majestically breaches high into the sky!
-        const breachWave = Math.sin(tVal * 1.4);
-        const headY = -3.2 + breachWave * 4.6 + (wormPulse * 2.0);
+        fireLightL.intensity = 4.2 + flameNoiseL;
+        fireLightR.intensity = 4.2 + flameNoiseR;
 
-        const currentHeadPos = new THREE.Vector3(headX, headY, headZ);
+        fireCoreL.scale.setScalar(1.0 + flameNoiseL * 0.15);
+        fireCoreR.scale.setScalar(1.0 + flameNoiseR * 0.15);
 
-        // Detect breaching point for sand splash
-        if (headY > -1.5 && !lastBreached) {
-          triggerSandSplash(currentHeadPos);
-          lastBreached = true;
-        } else if (headY < -2.2) {
-          lastBreached = false;
-        }
-
-        // Calculate heading direction
-        const nextT = tVal + 0.05;
-        const nextX = Math.sin(nextT) * 15;
-        const nextZ = Math.cos(nextT * 0.7) * 9 - 3;
-        const nextY = -3.2 + Math.sin(nextT * 1.4) * 4.6 + (wormPulse * 2.0);
-        const targetHeading = new THREE.Vector3(nextX, nextY, nextZ);
-
-        // Record head position into history
-        headHistory.unshift({
-          pos: currentHeadPos.clone(),
-          target: targetHeading.clone()
+        // Undulating Silk Banners
+        bannerMeshes.forEach((mesh, idx) => {
+          const pos = mesh.geometry.attributes.position;
+          for (let p = 0; p < pos.count; p++) {
+            const y = pos.getY(p);
+            // Lower hem waves more strongly than top fixed rod
+            const influence = Math.max(0, (3.25 - y) / 6.5);
+            const wave = Math.sin(elapsedTime * 2.5 + y * 1.2 + idx) * 0.18 * influence;
+            pos.setZ(p, wave);
+          }
+          pos.needsUpdate = true;
         });
-        if (headHistory.length > historyLength) {
-          headHistory.pop();
-        }
 
-        // Animate each segment following the leader in snaking formation
-        const stepDelay = 6;
-        for (let i = 0; i < segmentCount; i++) {
-          const histIdx = Math.min(i * stepDelay, headHistory.length - 1);
-          const record = headHistory[histIdx];
-          const seg = wormSegments[i];
+        // Multiversal Rift Rings Spinning in Window
+        riftRing1.rotation.z += 0.008;
+        riftRing2.rotation.x += 0.012;
+        riftCore.rotation.x += 0.02;
+        riftCore.rotation.y += 0.025;
+        riftCore.scale.setScalar(1.0 + Math.sin(elapsedTime * 2.5) * 0.12);
 
-          seg.position.copy(record.pos);
-          seg.lookAt(record.target);
+        // Drifting Ambient Dust Motes
+        const dArray = dustGeo.attributes.position.array;
+        for (let i = 0; i < dustCount; i++) {
+          dArray[i * 3 + 1] += Math.sin(elapsedTime + i) * 0.004;
+          dArray[i * 3 + 2] += dSpeeds[i];
 
-          // Subtle breathing expansion / contraction of scales
-          const breathe = 1.0 + Math.sin(elapsedTime * 4.0 - i * 0.3) * 0.06;
-          seg.scale.set(breathe, breathe, 1.0);
-        }
-
-        // Update sand splash particles physics
-        const sArray = splashGeo.attributes.position.array;
-        for (let s = 0; s < splashCount; s++) {
-          if (sArray[s * 3 + 1] > -9) {
-            sArray[s * 3] += splashVelocities[s].x;
-            sArray[s * 3 + 1] += splashVelocities[s].y;
-            sArray[s * 3 + 2] += splashVelocities[s].z;
-            splashVelocities[s].y -= 0.015; // Gravity
+          if (dArray[i * 3 + 2] > 12) {
+            dArray[i * 3 + 2] = -14;
+            dArray[i * 3] = (Math.random() - 0.5) * 16;
+            dArray[i * 3 + 1] = Math.random() * 12 - 2.5;
           }
         }
-        splashGeo.attributes.position.needsUpdate = true;
-
-        // --- SWEEPING SEARCHLIGHTS ANIMATION ---
-        sl1.rotation.z = Math.sin(elapsedTime * 0.75) * 0.45 + 0.2;
-        sl1.rotation.x = Math.cos(elapsedTime * 0.6) * 0.3 - 0.2;
-
-        sl2.rotation.z = -Math.sin(elapsedTime * 0.85) * 0.5 - 0.2;
-        sl2.rotation.x = Math.sin(elapsedTime * 0.55) * 0.3 - 0.15;
-
-        sl3.rotation.z = Math.sin(elapsedTime * 0.95 + 1.2) * 0.4;
-        sl3.rotation.x = Math.cos(elapsedTime * 0.7 + 0.8) * 0.35 - 0.3;
-
-        sl4.rotation.z = -Math.cos(elapsedTime * 0.7 + 0.5) * 0.45;
-        sl4.rotation.x = Math.sin(elapsedTime * 0.85) * 0.3 - 0.25;
-
-        // --- SCOUT PATROL CRAFT CRUISING ---
-        scoutGroup.position.x = Math.sin(elapsedTime * 0.25) * 22;
-        scoutGroup.position.z = -14 + Math.cos(elapsedTime * 0.25) * 6;
-        scoutGroup.position.y = 12.5 + Math.sin(elapsedTime * 0.8) * 0.8;
-        scoutGroup.rotation.y = elapsedTime * 0.25 + Math.PI / 2;
-        scoutSpot.rotation.z = Math.sin(elapsedTime * 1.5) * 0.2;
-
-        // --- DOOMSDAY RIFT & LIGHTNING FLASHES ---
-        ringMesh1.rotation.z += 0.012 + wormPulse * 0.05;
-        ringMesh2.rotation.x += 0.009 + wormPulse * 0.04;
-        ringMesh3.rotation.y += 0.016 + wormPulse * 0.04;
-
-        coreMesh.rotation.x += 0.02;
-        coreMesh.rotation.y += 0.025;
-        coreMesh.scale.setScalar(1.0 + Math.sin(elapsedTime * 3) * 0.12 + wormPulse * 0.4);
-
-        // Random multiversal lightning flash
-        if (Math.random() < 0.025 || wormPulse > 0.5) {
-          lightningLight.intensity = 4.0;
-        } else {
-          lightningLight.intensity *= 0.82;
-        }
-
-        // Drifting spice dust particles
-        const pArray = particleGeo.attributes.position.array;
-        for (let i = 0; i < particleCount; i++) {
-          pArray[i * 3] += Math.sin(elapsedTime + i) * 0.015 + (mouseX * 0.025);
-          pArray[i * 3 + 1] += Math.cos(elapsedTime * 0.8 + i) * 0.01;
-          pArray[i * 3 + 2] += pSpeeds[i] * (1.0 + wormPulse * 3.5);
-
-          if (pArray[i * 3 + 2] > 18) {
-            pArray[i * 3 + 2] = -22;
-            pArray[i * 3] = (Math.random() - 0.5) * 40;
-            pArray[i * 3 + 1] = Math.random() * 18 - 3;
-          }
-        }
-        particleGeo.attributes.position.needsUpdate = true;
-
-        // Pulse decay
-        if (wormPulse > 0.005) {
-          wormPulse *= 0.94;
-        } else {
-          wormPulse = 0;
-        }
+        dustGeo.attributes.position.needsUpdate = true;
 
         renderer.render(scene, camera);
       }
