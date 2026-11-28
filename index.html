@@ -372,47 +372,12 @@
       display: inline-block;
     }
 
-    /* ==========================================================================
-       TOP GLOBAL STICKY ANNOUNCEMENT BAR
-       ========================================================================== */
-    .global-announcement-bar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      z-index: 10000;
-      background: rgba(4, 7, 10, 0.96);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border-bottom: 1px solid rgba(16, 185, 129, 0.35);
-      padding: 0.38rem 1rem;
-      text-align: center;
-      box-shadow: 0 2px 20px rgba(0,0,0,0.8), 0 0 15px rgba(16, 185, 129, 0.15);
-    }
-    .global-announcement-bar .banner-inner {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.75rem;
-    }
-    .global-announcement-bar .banner-diamond {
-      color: var(--doom-bright);
-      font-size: 0.65rem;
-      text-shadow: 0 0 8px var(--doom-glow);
-    }
-    .global-announcement-bar .banner-text {
-      font-family: var(--font-mono);
-      font-size: clamp(0.62rem, 1.25vw, 0.74rem);
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--gold-bright);
-      font-weight: 600;
-    }
+
 
     /* Product Sticky Banner */
     .product-sticky-banner {
       position: fixed;
-      top: 28px;
+      top: 0;
       left: 0;
       width: 100%;
       z-index: 9998;
@@ -466,7 +431,7 @@
       align-items: center;
       justify-content: space-between;
       overflow: hidden;
-      padding: 3.2rem 1.25rem 2rem;
+      padding: 2.2rem 1.25rem 1.8rem;
       touch-action: pan-y;
     }
 
@@ -1100,14 +1065,6 @@
   <!-- Film Grain Overlay -->
   <div class="film-grain" aria-hidden="true"></div>
 
-  <!-- Global Announcement Bar -->
-  <header class="global-announcement-bar" role="banner">
-    <div class="banner-inner">
-      <span class="banner-diamond" aria-hidden="true">✦</span>
-      <span class="banner-text">DUNESDAY • DECEMBER 18, 2026 • 2 WORLDS COLLIDE • COMPLIMENTARY SHIPPING OVER $50</span>
-      <span class="banner-diamond" aria-hidden="true">✦</span>
-    </div>
-  </header>
 
   <!-- Product Sticky Banner (appears on scroll into drops) -->
   <aside class="product-sticky-banner" id="sticky-banner" aria-label="Quick Navigation">
