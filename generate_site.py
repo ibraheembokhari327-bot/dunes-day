@@ -527,6 +527,10 @@ html = """<!DOCTYPE html>
       gap: 0.9rem;
       flex-wrap: nowrap;
     }
+    /* ENFORCE: On Desktop, strictly only the first 4 products are visible (even if 10+ are input) */
+    .hero-mini-drops .mini-drop-card:nth-child(n+5) {
+      display: none !important;
+    }
     .mini-drop-card {
       display: inline-flex;
       align-items: center;
@@ -1168,10 +1172,15 @@ html = """<!DOCTYPE html>
         display: none;
       }
       .hero-mini-drops {
-        justify-content: flex-start;
+        justify-content: center !important;
         gap: 0.7rem;
-        min-width: min-content;
-        padding-right: 0.75rem;
+        flex-wrap: nowrap !important;
+        width: 100%;
+        padding: 0;
+      }
+      /* ENFORCE: On Mobile, strictly only the first 2 products are visible (even if 10+ are input) */
+      .hero-mini-drops .mini-drop-card:nth-child(n+3) {
+        display: none !important;
       }
       .mini-drop-card {
         padding: 0.42rem 0.75rem 0.42rem 0.45rem;
@@ -1686,6 +1695,46 @@ html = """<!DOCTYPE html>
       cart.splice(index, 1);
       updateCartDrawer();
     }
+
+    // Automatic synchronization: even if user adds 10+ products to the page,
+    // ensure top dock has the cards populated and strictly displays 4 on desktop / 2 on mobile.
+    function syncTopDropsFromGrid() {
+      const grid = document.querySelector('.drops-grid');
+      const miniDrops = document.querySelector('.hero-mini-drops');
+      if (!grid || !miniDrops) return;
+
+      const productCards = grid.querySelectorAll('.product-card');
+      if (!productCards.length) return;
+
+      // Ensure every product card in the grid has a corresponding mini card in the dock
+      productCards.forEach((card, idx) => {
+        const id = card.getAttribute('data-id');
+        let miniCard = miniDrops.querySelector('.mini-drop-card[onclick*="' + id + '"]');
+        if (!miniCard) {
+          const cad = parseFloat(card.getAttribute('data-cad')) || 0;
+          const usd = parseFloat(card.getAttribute('data-usd')) || 0;
+          const title = card.querySelector('.card-title') ? card.querySelector('.card-title').textContent.trim() : ('Drop 0' + (idx + 1));
+          const badge = card.querySelector('.card-edition') ? card.querySelector('.card-edition').textContent.trim() : ('DROP 0' + (idx + 1));
+          const imgEl = card.querySelector('.card-img.active') || card.querySelector('.card-img');
+          const imgSrc = imgEl ? imgEl.getAttribute('src') : ('assets/mockup-' + id + '.webp');
+
+          miniCard = document.createElement('div');
+          miniCard.className = 'mini-drop-card deco-frame';
+          miniCard.setAttribute('onclick', 'quickViewDrop("' + id + '")');
+          miniCard.innerHTML = '<div class="mini-drop-thumb">' +
+              '<img src="' + imgSrc + '" alt="' + title + '" loading="lazy">' +
+            '</div>' +
+            '<div class="mini-drop-info">' +
+              '<span class="mini-drop-tag">' + badge.split('•')[0].trim() + '</span>' +
+              '<span class="mini-drop-title">' + title.split(' ').slice(0, 3).join(' ') + '</span>' +
+              '<span class="mini-drop-price" id="mini-' + id + '-price">' + (currentCurrency === 'CAD' ? '$' + cad.toFixed(2) + ' CAD' : '$' + usd.toFixed(2) + ' USD') + '</span>' +
+            '</div>' +
+            '<button class="mini-drop-add" onclick="event.stopPropagation(); addToCart('' + title.replace(/'/g, "\'") + '', '' + id + '')" title="Add to Cart" aria-label="Add to Cart">+</button>';
+          miniDrops.appendChild(miniCard);
+        }
+      });
+    }
+    syncTopDropsFromGrid();
 
     // Sticky Banner on Scroll
     window.addEventListener('scroll', () => {
