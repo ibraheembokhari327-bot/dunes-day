@@ -510,6 +510,124 @@ html = """<!DOCTYPE html>
     }
 
     /* Bottom: Sub-line & Scroll CTA (Center is 100% Unobstructed) */
+    /* ==========================================================================
+       HERO TOP FEATURED PRODUCTS DOCK (Small, Viewable, Non-Intrusive)
+       ========================================================================== */
+    .hero-mini-drops-wrap {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto 0.95rem;
+      position: relative;
+      z-index: 4;
+    }
+    .hero-mini-drops {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: nowrap;
+    }
+    .mini-drop-card {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      background: rgba(7, 10, 16, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(212, 175, 55, 0.32);
+      padding: 0.38rem 0.65rem 0.38rem 0.45rem;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.75);
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+      user-select: none;
+    }
+    .mini-drop-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--doom-bright);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.9), 0 0 16px var(--doom-glow);
+    }
+    .mini-drop-card:hover .mini-drop-thumb img {
+      transform: scale(1.1);
+    }
+    .mini-drop-thumb {
+      width: 44px;
+      height: 44px;
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      overflow: hidden;
+      background: #000;
+      flex-shrink: 0;
+    }
+    .mini-drop-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+    .mini-drop-info {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+    .mini-drop-tag {
+      font-family: var(--font-mono);
+      font-size: 0.56rem;
+      letter-spacing: 0.16em;
+      color: var(--doom-bright);
+      font-weight: 600;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+    .mini-drop-title {
+      font-family: var(--font-serif);
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      color: var(--cream);
+      white-space: nowrap;
+      font-weight: 700;
+      line-height: 1.25;
+      margin: 0.08rem 0;
+    }
+    .mini-drop-price {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      color: var(--gold-bright);
+      font-weight: 700;
+      line-height: 1.1;
+    }
+    .mini-drop-add {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1px solid var(--doom-emerald);
+      background: rgba(16, 185, 129, 0.2);
+      color: var(--doom-bright);
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      margin-left: 0.25rem;
+      padding: 0;
+    }
+    .mini-drop-add:hover {
+      background: var(--doom-bright);
+      color: #000;
+      box-shadow: 0 0 10px var(--doom-bright);
+      transform: scale(1.15);
+    }
+    @keyframes highlightPulse {
+      0% { box-shadow: 0 0 0 rgba(16, 185, 129, 0); transform: scale(1); }
+      50% { box-shadow: 0 0 45px var(--doom-bright); transform: scale(1.025); border-color: var(--gold-bright); }
+      100% { box-shadow: 0 0 0 rgba(16, 185, 129, 0); transform: scale(1); }
+    }
+    .product-card.highlight-pulse {
+      animation: highlightPulse 1.6s ease-out;
+    }
+
     .hero-bottom-bar {
       position: relative;
       z-index: 3;
@@ -1037,6 +1155,52 @@ html = """<!DOCTYPE html>
 
     /* Responsive adjustments */
     @media (max-width: 900px) {
+      .hero-mini-drops-wrap {
+        max-width: 100vw;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding: 0.25rem 0.6rem;
+      }
+      .hero-mini-drops-wrap::-webkit-scrollbar {
+        display: none;
+      }
+      .hero-mini-drops {
+        justify-content: flex-start;
+        gap: 0.55rem;
+        min-width: min-content;
+        padding-right: 0.6rem;
+      }
+      .mini-drop-card {
+        padding: 0.32rem 0.5rem 0.32rem 0.35rem;
+        gap: 0.5rem;
+      }
+      .mini-drop-thumb {
+        width: 38px;
+        height: 38px;
+      }
+      .mini-drop-title {
+        font-size: 0.66rem;
+      }
+      .mini-drop-tag {
+        font-size: 0.52rem;
+      }
+      .mini-drop-price {
+        font-size: 0.62rem;
+      }
+      .mini-drop-add {
+        width: 20px;
+        height: 20px;
+        font-size: 0.78rem;
+      }
+      .hero-sub {
+        font-size: 0.75rem;
+        margin-bottom: 0.65rem;
+      }
+      .hero-scroll-btn {
+        padding: 0.5rem 1.4rem;
+        font-size: 0.66rem;
+      }
       .hero-section {
         padding-top: 3.8rem;
         padding-bottom: 1.5rem;
@@ -1101,9 +1265,67 @@ html = """<!DOCTYPE html>
 
     <!-- Center is 100% Unobstructed to showcase the 3D Doomsday Throne Room -->
 
-    <!-- Bottom: Sub-line & Scroll CTA -->
+    <!-- Bottom: Sub-line, Quick Drops Preview & Scroll CTA -->
     <div class="hero-bottom-bar">
       <p class="hero-sub">COMMEMORATIVE DROPS • DEC 18, 2026</p>
+
+      <!-- Featured Mini Drops Dock (Top Section) -->
+      <div class="hero-mini-drops-wrap" aria-label="Featured Commemorative Drops Preview">
+        <div class="hero-mini-drops">
+          <!-- Drop 01 -->
+          <div class="mini-drop-card deco-frame" onclick="quickViewDrop('p1')">
+            <div class="mini-drop-thumb">
+              <img src="assets/mockup-p1.webp" alt="The Dual Clash Four-Panel Heavyweight Tee" loading="eager">
+            </div>
+            <div class="mini-drop-info">
+              <span class="mini-drop-tag">DROP 01</span>
+              <span class="mini-drop-title">Four-Panel Clash</span>
+              <span class="mini-drop-price" id="mini-p1-price">$42.00 CAD</span>
+            </div>
+            <button class="mini-drop-add" onclick="event.stopPropagation(); addToCart('The Dual Clash Four-Panel Heavyweight Tee', 'p1')" title="Add Drop 01 to Cart" aria-label="Add Drop 01 to Cart">+</button>
+          </div>
+
+          <!-- Drop 02 -->
+          <div class="mini-drop-card deco-frame" onclick="quickViewDrop('p2')">
+            <div class="mini-drop-thumb">
+              <img src="assets/mockup-p2.webp" alt="Heroes Across the Sands Collector Tee" loading="eager">
+            </div>
+            <div class="mini-drop-info">
+              <span class="mini-drop-tag">DROP 02</span>
+              <span class="mini-drop-title">Heroes Across Sands</span>
+              <span class="mini-drop-price" id="mini-p2-price">$46.00 CAD</span>
+            </div>
+            <button class="mini-drop-add" onclick="event.stopPropagation(); addToCart('Heroes Across the Sands Collector Tee', 'p2')" title="Add Drop 02 to Cart" aria-label="Add Drop 02 to Cart">+</button>
+          </div>
+
+          <!-- Drop 03 -->
+          <div class="mini-drop-card deco-frame" onclick="quickViewDrop('p3')">
+            <div class="mini-drop-thumb">
+              <img src="assets/mockup-p3.webp" alt="Dunesday Commemorative Duo Graphic Tee" loading="eager">
+            </div>
+            <div class="mini-drop-info">
+              <span class="mini-drop-tag">DROP 03</span>
+              <span class="mini-drop-title">Commemorative Duo</span>
+              <span class="mini-drop-price" id="mini-p3-price">$42.00 CAD</span>
+            </div>
+            <button class="mini-drop-add" onclick="event.stopPropagation(); addToCart('Dunesday Commemorative Duo Graphic Tee', 'p3')" title="Add Drop 03 to Cart" aria-label="Add Drop 03 to Cart">+</button>
+          </div>
+
+          <!-- Drop 04 -->
+          <div class="mini-drop-card deco-frame" onclick="quickViewDrop('p4')">
+            <div class="mini-drop-thumb">
+              <img src="assets/mockup-p4.webp" alt="Avengers × Dune Incursion Oversized Tee" loading="eager">
+            </div>
+            <div class="mini-drop-info">
+              <span class="mini-drop-tag">DROP 04</span>
+              <span class="mini-drop-title">Incursion Oversized</span>
+              <span class="mini-drop-price" id="mini-p4-price">$48.00 CAD</span>
+            </div>
+            <button class="mini-drop-add" onclick="event.stopPropagation(); addToCart('Avengers × Dune Incursion Oversized Tee', 'p4')" title="Add Drop 04 to Cart" aria-label="Add Drop 04 to Cart">+</button>
+          </div>
+        </div>
+      </div>
+
       <a href="#drops" class="hero-scroll-btn deco-frame" aria-label="Scroll to Commemorative Drops">
         <span>ENTER THE MERCH VAULT</span>
         <span class="scroll-arrow">▼</span>
@@ -1366,6 +1588,10 @@ html = """<!DOCTYPE html>
         if (priceEl) {
           priceEl.textContent = curr === 'CAD' ? '$' + cad.toFixed(2) + ' CAD' : '$' + usd.toFixed(2) + ' USD';
         }
+        const miniPriceEl = document.getElementById('mini-' + id + '-price');
+        if (miniPriceEl) {
+          miniPriceEl.textContent = curr === 'CAD' ? '$' + cad.toFixed(2) + ' CAD' : '$' + usd.toFixed(2) + ' USD';
+        }
       });
       updateCartDrawer();
     }
@@ -1386,6 +1612,15 @@ html = """<!DOCTYPE html>
       const activeImg = document.getElementById(productId + '-' + viewName);
       if (activeImg) {
         activeImg.classList.add('active');
+      }
+    }
+
+    function quickViewDrop(id) {
+      const card = document.querySelector('.product-card[data-id="' + id + '"]');
+      if (card) {
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        card.classList.add('highlight-pulse');
+        setTimeout(() => card.classList.remove('highlight-pulse'), 1800);
       }
     }
 
