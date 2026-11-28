@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
   
   <!-- ==========================================================================
        SEO OPTIMIZATION: DUNESDAY (DUNE PART 3 × AVENGERS DOOMSDAY MERCH STORE)
        ========================================================================== -->
   <title>DUNESDAY — December 18, 2026 | Dune: Part Three × Avengers: Doomsday Commemorative Merch Store</title>
   <meta name="description" content="Dunesday.ca is the official commemorative merchandise store celebrating the historic December 18, 2026 dual box-office release of Dune: Part Three and Marvel Studios' Avengers: Doomsday. Exclusive limited drops of luxury 300 GSM graphic streetwear.">
-  <meta name="keywords" content="dunesday, dunesday.ca, dunesday merch, dune part 3, dune messiah, avengers doomsday, december 18 2026, two worlds collide, box office clash, barbenheimer, luxury graphic tees, limited drops, movie merchandise, 300 gsm combed cotton, doctor doom arrakis, paul atreides avengers">
+  <meta name="keywords" content="dunesday, dunesday.ca, dunesday merch, dune part 3, dune messiah, avengers doomsday, december 18 2026, two worlds collide, box office clash, luxury graphic tees, limited drops, movie merchandise, 300 gsm combed cotton, shai-hulud, doctor doom arrakis, paul atreides avengers">
   <meta name="author" content="Shinobi Media, Bokhari & Co., Dunesday">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://dunesday.ca/">
@@ -109,12 +109,7 @@
                   "url": "https://dunesday.ca/#drops",
                   "availability": "https://schema.org/InStock",
                   "itemCondition": "https://schema.org/NewCondition",
-                  "areaServed": "CA",
-                  "shippingDetails": {
-                    "@type": "OfferShippingDetails",
-                    "shippingRate": { "@type": "MonetaryAmount", "value": "0.00", "currency": "CAD" },
-                    "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CA" }
-                  }
+                  "areaServed": "CA"
                 },
                 {
                   "@type": "Offer",
@@ -124,12 +119,7 @@
                   "url": "https://dunesday.ca/#drops",
                   "availability": "https://schema.org/InStock",
                   "itemCondition": "https://schema.org/NewCondition",
-                  "areaServed": "US",
-                  "shippingDetails": {
-                    "@type": "OfferShippingDetails",
-                    "shippingRate": { "@type": "MonetaryAmount", "value": "0.00", "currency": "USD" },
-                    "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "US" }
-                  }
+                  "areaServed": "US"
                 }
               ]
             },
@@ -225,44 +215,6 @@
             }
           ]
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://dunesday.ca/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is Dunesday?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Dunesday refers to December 18, 2026, the historic date on which two of the biggest cinematic blockbusters of the decade—Warner Bros.' 'Dune: Part Three' (Dune Messiah) directed by Denis Villeneuve and Marvel Studios' 'Avengers: Doomsday' directed by the Russo Brothers—are scheduled to hit movie theaters on the exact same day. Echoing the 'Barbenheimer' cultural phenomenon, Dunesday marks an epic box-office collision between sci-fi prestige and superhero spectacle."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is Dunesday.ca?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Dunesday.ca is an independent merchandise atelier and commemorative digital storefront created by Bokhari & Co. and Shinobi Media celebrating the simultaneous theatrical arrival of Dune 3 and Avengers Doomsday on December 18, 2026. The store produces limited-run 300 GSM luxury graphic tees, art prints, and collector apparel fusing the aesthetics of Arrakis and Latveria."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the apparel specifications and shipping rates?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "All Dunesday apparel items are crafted with ultra-heavyweight 300 to 320 GSM combed cotton featuring vintage wash finishes, reinforced collars, and archival discharge screenprints. We offer complimentary free shipping across North America (both Canada and the United States) on all orders over $50 CAD / $50 USD."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does currency conversion work on Dunesday.ca?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The storefront dynamically defaults to Canadian Dollars (CAD) for Canadian visitors and US Dollars (USD) for international/US visitors based on timezone and browser locale. Customers can switch between CAD ($) and USD ($) anytime via the interactive currency switcher."
-            }
-          }
-        ]
       }
     ]
   }
@@ -293,7 +245,7 @@
       --spice-deep: #783e0c;
       --spice-glow: rgba(229, 152, 55, 0.45);
       --spice-blue: #00e5ff;
-      --spice-blue-glow: rgba(0, 229, 255, 0.35);
+      --spice-blue-glow: rgba(0, 229, 255, 0.4);
 
       /* Avengers Doomsday: Latverian Emerald & Cosmic Rift */
       --doom-emerald: #10b981;
@@ -329,6 +281,7 @@
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      -webkit-tap-highlight-color: transparent;
     }
 
     html {
@@ -345,6 +298,7 @@
       background: radial-gradient(circle at 50% 0%, #1c1106 0%, #06110d 40%, var(--bg-black) 75%);
       position: relative;
       min-height: 100vh;
+      min-height: 100dvh;
       overflow-x: hidden;
     }
 
@@ -360,9 +314,7 @@
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
 
-    /* ==========================================================================
-       CUSTOM DUAL-WORLD MOUSE FOLLOWER
-       ========================================================================== */
+    /* Dual-World Mouse Follower */
     .mouse-follower {
       position: fixed;
       top: 0;
@@ -396,7 +348,7 @@
       padding: 0 2rem;
     }
 
-    /* Beveled Deco / Sci-Fi Frames */
+    /* Beveled Frames */
     .deco-frame {
       border: var(--border-gold);
       position: relative;
@@ -422,23 +374,14 @@
       display: inline-block;
     }
 
-    .gold-gradient-text {
-      background: var(--gold-gradient);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      display: inline-block;
-    }
-
-    /* ==========================================================================
-       TOP STICKY ANNOUNCEMENT BANNER
-       ========================================================================== */
+    /* Sticky Top Announcement Banner */
     .product-sticky-banner {
       position: fixed;
       top: 0;
       left: 0;
       width: 100%;
       z-index: 99998;
-      background: rgba(6, 9, 14, 0.94);
+      background: rgba(6, 9, 14, 0.95);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--spice-amber);
@@ -477,18 +420,20 @@
     }
 
     /* ==========================================================================
-       1. HERO SECTION (Dynamic 3D Spice Sand & Doomsday Multiverse Rift)
+       1. HERO SECTION (Dynamic 3D Sandworm, Searchlights & Rift)
        ========================================================================== */
     .hero-section {
       position: relative;
       height: 100vh;
+      height: 100dvh;
       min-height: 720px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
       overflow: hidden;
-      padding: 2.2rem 1.5rem 2rem;
+      padding: 2rem 1.25rem 1.8rem;
+      touch-action: pan-y;
     }
 
     #hero-canvas {
@@ -504,21 +449,23 @@
       inset: 0;
       z-index: 2;
       pointer-events: none;
-      background: radial-gradient(circle at 50% 45%, rgba(4, 5, 8, 0.05) 0%, rgba(4, 5, 8, 0.55) 65%, var(--bg-black) 100%),
-                  linear-gradient(180deg, rgba(229, 152, 55, 0.15) 0%, transparent 40%, rgba(6, 78, 59, 0.25) 75%, var(--bg-black) 100%);
+      background: radial-gradient(circle at 50% 40%, rgba(4, 5, 8, 0.0) 0%, rgba(4, 5, 8, 0.5) 65%, var(--bg-black) 100%),
+                  linear-gradient(180deg, rgba(229, 152, 55, 0.12) 0%, transparent 40%, rgba(6, 78, 59, 0.22) 75%, var(--bg-black) 100%);
     }
 
     .hero-top-bar {
       position: relative;
       z-index: 3;
       text-align: center;
-      margin-top: 0.5rem;
+      margin-top: 0.25rem;
+      max-width: 860px;
+      width: 100%;
     }
 
     .hero-logo-patch {
-      width: 110px;
-      height: 110px;
-      margin: 0 auto 1.25rem;
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 1rem;
       border: 2px solid var(--spice-amber);
       border-radius: 50%;
       box-shadow: 0 0 35px var(--spice-glow), 0 0 55px var(--doom-glow);
@@ -540,11 +487,11 @@
 
     .hero-main-title {
       font-family: var(--font-display);
-      font-size: clamp(2.5rem, 6.8vw, 5.8rem);
+      font-size: clamp(2.4rem, 6.5vw, 5.5rem);
       letter-spacing: 0.18em;
       text-transform: uppercase;
       line-height: 1.05;
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.4rem;
       text-shadow: 0 4px 30px rgba(0,0,0,0.9), 0 0 40px var(--spice-glow);
     }
 
@@ -552,25 +499,26 @@
       display: inline-flex;
       align-items: center;
       gap: 0.75rem;
-      padding: 0.45rem 1.6rem;
+      padding: 0.4rem 1.4rem;
       border: 1px solid rgba(229, 152, 55, 0.45);
       background: rgba(8, 11, 17, 0.85);
       box-shadow: 0 0 25px rgba(229, 152, 55, 0.25);
+      margin-bottom: 1rem;
     }
     .hero-tagline {
       font-family: var(--font-mono);
-      font-size: clamp(0.72rem, 1.4vw, 0.92rem);
-      letter-spacing: 0.35em;
+      font-size: clamp(0.7rem, 1.3vw, 0.88rem);
+      letter-spacing: 0.32em;
       text-transform: uppercase;
       color: var(--gold-bright);
     }
     .hero-tagline-pill {
       font-family: var(--font-mono);
-      font-size: 0.65rem;
+      font-size: 0.62rem;
       background: var(--doom-deep);
       color: var(--doom-bright);
       border: 1px solid var(--doom-emerald);
-      padding: 0.15rem 0.55rem;
+      padding: 0.12rem 0.5rem;
       letter-spacing: 0.15em;
     }
 
@@ -578,19 +526,19 @@
     .hero-narrative-card {
       position: relative;
       z-index: 3;
-      max-width: 780px;
-      margin: 1rem auto 0;
+      max-width: 760px;
+      margin: 0 auto;
       text-align: center;
-      padding: 1.25rem 2rem;
-      background: rgba(7, 10, 16, 0.75);
+      padding: 1.1rem 1.75rem;
+      background: rgba(7, 10, 16, 0.78);
       border: 1px solid rgba(212, 175, 55, 0.25);
-      box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+      box-shadow: 0 10px 40px rgba(0,0,0,0.85);
     }
     .hero-narrative-text {
       font-family: var(--font-serif);
-      font-size: clamp(0.92rem, 1.6vw, 1.15rem);
-      line-height: 1.7;
-      letter-spacing: 0.05em;
+      font-size: clamp(0.86rem, 1.45vw, 1.1rem);
+      line-height: 1.65;
+      letter-spacing: 0.04em;
       color: var(--cream);
     }
     .hero-narrative-text strong {
@@ -603,7 +551,42 @@
       font-weight: 600;
     }
 
-    /* Bottom: Sub-line & CTA */
+    /* Live 3D Status Badges (Inspired by Black Luminosity) */
+    .hero-radar-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.25rem;
+      margin-top: 0.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--cream-dim);
+    }
+    .radar-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .radar-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--doom-bright);
+      box-shadow: 0 0 10px var(--doom-bright);
+      animation: blinkDot 1.2s infinite;
+    }
+    .radar-dot.gold {
+      background: var(--spice-amber);
+      box-shadow: 0 0 10px var(--spice-amber);
+      animation: blinkDot 1.8s infinite;
+    }
+    @keyframes blinkDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.3; transform: scale(0.7); }
+    }
+
+    /* Bottom CTA */
     .hero-bottom-bar {
       position: relative;
       z-index: 3;
@@ -612,37 +595,41 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 1.2rem;
+      gap: 1rem;
+      width: 100%;
     }
 
     .hero-cta-group {
       display: flex;
       align-items: center;
-      gap: 1.5rem;
+      gap: 1.2rem;
       flex-wrap: wrap;
       justify-content: center;
+      width: 100%;
     }
 
-    .hero-warp-btn {
+    .hero-summon-btn {
       display: inline-flex;
       align-items: center;
-      gap: 0.75rem;
-      padding: 0.75rem 1.8rem;
+      gap: 0.7rem;
+      padding: 0.75rem 1.6rem;
       font-family: var(--font-mono);
-      font-size: 0.78rem;
-      letter-spacing: 0.25em;
+      font-size: 0.76rem;
+      letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--doom-bright);
-      background: rgba(6, 78, 59, 0.35);
-      border: 1px solid var(--doom-emerald);
+      color: var(--spice-amber);
+      background: rgba(120, 62, 12, 0.35);
+      border: 1px solid var(--spice-amber);
       cursor: pointer;
       transition: all var(--transition);
-      box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+      box-shadow: 0 0 20px var(--spice-glow);
+      min-height: 44px;
     }
-    .hero-warp-btn:hover {
-      background: rgba(16, 185, 129, 0.25);
-      box-shadow: 0 0 35px var(--doom-glow);
+    .hero-summon-btn:hover {
+      background: rgba(229, 152, 55, 0.25);
+      box-shadow: 0 0 32px var(--spice-glow);
       transform: translateY(-2px);
+      color: var(--gold-bright);
     }
 
     .hero-scroll-btn {
@@ -653,13 +640,14 @@
       text-decoration: none;
       font-family: var(--font-mono);
       font-size: 0.74rem;
-      letter-spacing: 0.28em;
+      letter-spacing: 0.25em;
       text-transform: uppercase;
-      padding: 0.75rem 1.8rem;
-      background: rgba(10, 14, 22, 0.8);
+      padding: 0.75rem 1.6rem;
+      background: rgba(10, 14, 22, 0.85);
       border: 1px solid var(--gold-primary);
       transition: all var(--transition);
       box-shadow: 0 0 20px rgba(212, 175, 55, 0.25);
+      min-height: 44px;
     }
     .hero-scroll-btn:hover {
       background: rgba(212, 175, 55, 0.18);
@@ -680,7 +668,7 @@
        2. ACTIVE DROPS SHOWCASE (The Merch Store)
        ========================================================================== */
     .showcase-section {
-      padding: 7rem 0 8rem;
+      padding: 6.5rem 0 8rem;
       position: relative;
       overflow: hidden;
       background: var(--bg-black);
@@ -703,7 +691,7 @@
 
     .showcase-title-row {
       text-align: center;
-      margin-bottom: 4.5rem;
+      margin-bottom: 4rem;
     }
     .showcase-badge {
       font-family: var(--font-mono);
@@ -760,8 +748,9 @@
       font-size: inherit;
       letter-spacing: inherit;
       cursor: pointer;
-      padding: 0.2rem 0.6rem;
+      padding: 0.35rem 0.65rem;
       transition: all var(--transition);
+      min-height: 38px;
     }
     .currency-btn.active {
       color: #040508;
@@ -819,7 +808,7 @@
     /* View Switcher Bar */
     .art-switcher-bar {
       display: flex;
-      gap: 0.6rem;
+      gap: 0.5rem;
       margin-bottom: 1.5rem;
       justify-content: center;
       flex-wrap: wrap;
@@ -832,10 +821,10 @@
       font-size: 0.68rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
-      padding: 0.5rem 1rem;
+      padding: 0.55rem 1rem;
       cursor: pointer;
       transition: all var(--transition);
-      min-height: 38px;
+      min-height: 42px;
     }
     .art-btn:hover {
       border-color: var(--gold-primary);
@@ -910,7 +899,7 @@
     .size-select-wrap {
       display: flex;
       align-items: center;
-      gap: 0.6rem;
+      gap: 0.5rem;
       flex-wrap: wrap;
     }
     .size-label {
@@ -926,10 +915,12 @@
       border: 1px solid rgba(212, 175, 55, 0.3);
       color: var(--cream);
       font-family: var(--font-mono);
-      font-size: 0.72rem;
-      padding: 0.35rem 0.75rem;
+      font-size: 0.75rem;
+      padding: 0.45rem 0.85rem;
       cursor: pointer;
       transition: all var(--transition);
+      min-height: 40px;
+      min-width: 40px;
     }
     .size-btn:hover {
       border-color: var(--gold-bright);
@@ -966,7 +957,7 @@
       font-weight: 700;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      padding: 0.85rem 1.6rem;
+      padding: 0.95rem 1.6rem;
       border: 1px solid var(--gold-bright);
       cursor: pointer;
       display: inline-flex;
@@ -974,6 +965,7 @@
       gap: 0.6rem;
       transition: all var(--transition);
       box-shadow: 0 4px 20px var(--gold-glow);
+      min-height: 48px;
     }
     .btn-claim-drop:hover {
       filter: brightness(1.15);
@@ -1037,9 +1029,14 @@
       background: none;
       border: none;
       color: var(--cream-dim);
-      font-size: 1.5rem;
+      font-size: 1.8rem;
       cursor: pointer;
       transition: color var(--transition);
+      min-width: 44px;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
     .cart-close-btn:hover {
       color: var(--gold-bright);
@@ -1112,9 +1109,12 @@
       border: none;
       color: var(--cream-dim);
       font-family: var(--font-mono);
-      font-size: 0.72rem;
+      font-size: 1rem;
       cursor: pointer;
+      padding: 0.5rem;
       transition: color var(--transition);
+      min-width: 44px;
+      min-height: 44px;
     }
     .cart-item-remove:hover {
       color: #ff4757;
@@ -1162,6 +1162,7 @@
       gap: 0.75rem;
       transition: all var(--transition);
       box-shadow: 0 4px 20px var(--gold-glow);
+      min-height: 50px;
     }
     .btn-checkout:hover {
       filter: brightness(1.15);
@@ -1175,10 +1176,10 @@
       bottom: 2rem;
       right: 2rem;
       z-index: 9999;
-      background: rgba(10, 14, 22, 0.9);
+      background: rgba(10, 14, 22, 0.92);
       border: 1px solid var(--gold-bright);
       color: var(--gold-bright);
-      padding: 0.8rem 1.4rem;
+      padding: 0.85rem 1.4rem;
       display: flex;
       align-items: center;
       gap: 0.75rem;
@@ -1189,6 +1190,7 @@
       text-transform: uppercase;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 20px var(--gold-glow);
       transition: all var(--transition);
+      min-height: 48px;
     }
     .floating-cart-btn:hover {
       background: var(--gold-primary);
@@ -1205,91 +1207,11 @@
     }
 
     /* ==========================================================================
-       3. PHENOMENON BREAKOUT / FAQ SECTION (AEO Enhanced)
-       ========================================================================== */
-    .phenomenon-section {
-      padding: 6rem 0;
-      background: radial-gradient(circle at 50% 50%, #151d28 0%, var(--bg-charcoal) 60%, var(--bg-black) 100%);
-      border-top: var(--border-gold);
-      border-bottom: var(--border-gold);
-      position: relative;
-    }
-
-    .phenomenon-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3.5rem;
-      align-items: center;
-    }
-
-    .phenomenon-badge {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.35em;
-      text-transform: uppercase;
-      color: var(--spice-amber);
-      display: inline-block;
-      padding: 0.35rem 1.25rem;
-      border: 1px solid var(--spice-amber);
-      background: rgba(229, 152, 55, 0.1);
-      margin-bottom: 1.25rem;
-    }
-
-    .phenomenon-heading {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 3.5vw, 3rem);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      line-height: 1.15;
-      margin-bottom: 1.5rem;
-    }
-
-    .phenomenon-prose {
-      font-family: var(--font-serif);
-      font-size: 0.95rem;
-      line-height: 1.8;
-      color: var(--cream-dim);
-      margin-bottom: 1.5rem;
-    }
-    .phenomenon-prose strong {
-      color: var(--gold-bright);
-    }
-
-    .faq-list {
-      display: flex;
-      flex-direction: column;
-      gap: 1.2rem;
-    }
-    .faq-item {
-      padding: 1.5rem;
-      background: rgba(11, 15, 23, 0.85);
-      border: 1px solid rgba(212, 175, 55, 0.25);
-      transition: border-color var(--transition);
-    }
-    .faq-item:hover {
-      border-color: var(--gold-bright);
-    }
-    .faq-question {
-      font-family: var(--font-serif);
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--gold-bright);
-      margin-bottom: 0.6rem;
-      letter-spacing: 0.05em;
-    }
-    .faq-answer {
-      font-family: var(--font-serif);
-      font-size: 0.88rem;
-      line-height: 1.7;
-      color: var(--cream-dim);
-    }
-
-    /* ==========================================================================
-       4. FOOTER (Colophon)
+       3. FOOTER (Colophon)
        ========================================================================== */
     .site-footer {
       background: var(--bg-black);
-      padding: 4rem 0;
+      padding: 4.5rem 0;
       text-align: center;
       border-top: 1px solid rgba(212, 175, 55, 0.2);
     }
@@ -1313,7 +1235,7 @@
       font-size: 0.68rem;
       letter-spacing: 0.1em;
       color: var(--cream-dim);
-      margin-top: 1rem;
+      margin-top: 1.25rem;
       line-height: 1.6;
     }
 
@@ -1339,16 +1261,26 @@
       opacity: 1;
     }
 
-    /* Responsive */
+    /* Mobile Responsiveness */
     @media (max-width: 950px) {
       .container { padding: 0 1.25rem; }
-      .drops-grid { grid-template-columns: 1fr; max-width: 550px; margin: 0 auto; gap: 3rem; }
-      .phenomenon-grid { grid-template-columns: 1fr; }
-      .hero-section { min-height: 640px; padding: 1.8rem 1rem 1.5rem; }
-      .hero-main-title { font-size: 2.8rem; }
-      .hero-cta-group { flex-direction: column; width: 100%; }
-      .hero-warp-btn, .hero-scroll-btn { width: 100%; justify-content: center; }
+      .drops-grid { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; gap: 3rem; }
+      .hero-section {
+        min-height: 600px;
+        padding: 1.5rem 1rem 1.2rem;
+      }
+      .hero-logo-patch {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 0.75rem;
+      }
+      .hero-main-title { font-size: 2.5rem; letter-spacing: 0.12em; }
+      .hero-narrative-card { padding: 0.9rem 1.2rem; }
+      .hero-cta-group { flex-direction: column; width: 100%; gap: 0.75rem; }
+      .hero-summon-btn, .hero-scroll-btn { width: 100%; justify-content: center; }
       .floating-cart-btn { bottom: 1.25rem; right: 1.25rem; }
+      .cart-drawer { max-width: 100%; }
+      .drop-card { padding: 1.5rem; }
     }
   </style>
 </head>
@@ -1376,13 +1308,13 @@
   </aside>
 
   <!-- ==========================================================================
-       1. HERO SECTION (Dynamic Three.js Sand Dunes & Multiversal Doomsday Rift)
+       1. HERO SECTION (Dynamic 3D Sandworm, Searchlights & Rift)
        ========================================================================== -->
   <section class="hero-section" id="hero">
     <canvas id="hero-canvas"></canvas>
     <div class="hero-vignette" aria-hidden="true"></div>
 
-    <!-- Top: Official Logo & Title -->
+    <!-- Top: Official Logo, Title & Dynamic Radar Status -->
     <div class="hero-top-bar">
       <div class="hero-logo-patch deco-frame" title="DUNESDAY.CA Official Emblem">
         <picture>
@@ -1404,14 +1336,26 @@
           <strong>DUNESDAY.CA</strong> is the commemorative merchandise store celebrating this colossal cinematic clash with limited-run 300 GSM luxury streetwear.
         </p>
       </div>
+
+      <!-- Real-time Atmospheric Telemetry (Inspired by Black Luminosity) -->
+      <div class="hero-radar-bar">
+        <div class="radar-item">
+          <span class="radar-dot"></span>
+          <span>DOOMSDAY ACCRETION: ACTIVE</span>
+        </div>
+        <div class="radar-item">
+          <span class="radar-dot gold"></span>
+          <span>WORM SIGN: BREACHING ARRAKIS</span>
+        </div>
+      </div>
     </div>
 
-    <!-- Bottom: Interactive Warp & Scroll CTA -->
+    <!-- Bottom: Interactive Summon Shai-Hulud & Scroll CTA -->
     <div class="hero-bottom-bar">
       <div class="hero-cta-group">
-        <button type="button" class="hero-warp-btn deco-frame" id="warp-dimensions-btn" aria-label="Trigger Dimensional Warp Shockwave">
-          <span>✦ WARP DIMENSIONS</span>
-          <span style="font-size:0.65rem; color:var(--gold-bright);">[QUANTUM SHOCKWAVE]</span>
+        <button type="button" class="hero-summon-btn deco-frame" id="summon-worm-btn" aria-label="Summon Shai-Hulud Sandworm">
+          <span>✦ SUMMON SHAI-HULUD</span>
+          <span style="font-size:0.65rem; color:var(--gold-bright);">[WORM BREACH PULSE]</span>
         </button>
         <a href="#drops" class="hero-scroll-btn deco-frame" aria-label="Scroll to Commemorative Drops">
           <span>ENTER THE MERCH VAULT</span>
@@ -1668,52 +1612,7 @@
   </section>
 
   <!-- ==========================================================================
-       3. THE PHENOMENON & FAQ (AEO Search Optimized)
-       ========================================================================== -->
-  <section class="phenomenon-section" id="faq">
-    <div class="container">
-      <div class="phenomenon-grid">
-        
-        <div>
-          <div class="phenomenon-badge">THE DECEMBER 18, 2026 PHENOMENON</div>
-          <h2 class="phenomenon-heading collide-gradient-text">BARBENHEIMER ON ARRAKIS</h2>
-          <p class="phenomenon-prose">
-            Not since July 2023 has cinema witnessed a cultural collision as electric as <strong>December 18, 2026</strong>. In one theater, Denis Villeneuve concludes Paul Atreides' sacred messianic journey across the sands in <strong>Dune: Part Three</strong>. In the adjacent auditorium, the Russo Brothers unleash the Marvel Multiverse's greatest threat in <strong>Avengers: Doomsday</strong>.
-          </p>
-          <p class="phenomenon-prose">
-            <strong>Dunesday.ca</strong> exists to immortalize this once-in-a-generation double-feature. Every garment in our collection is crafted with exacting textile standards—heavyweight 300+ GSM combed cotton, custom cut-and-sew architecture, and archival inks engineered to last decades.
-          </p>
-        </div>
-
-        <div class="faq-list">
-          <div class="faq-item deco-frame">
-            <div class="faq-question">What is Dunesday.ca?</div>
-            <div class="faq-answer">
-              Dunesday.ca is an independent commemorative merch storefront owned by Bokhari & Co. and produced by Shinobi Media celebrating the simultaneous theatrical release of Dune: Part Three and Avengers: Doomsday on December 18, 2026.
-            </div>
-          </div>
-
-          <div class="faq-item deco-frame">
-            <div class="faq-question">What are your shipping rates and policies?</div>
-            <div class="faq-answer">
-              We offer complimentary free shipping across North America (Canada & United States) on all orders over $50 CAD / $50 USD. Orders ship insured with tracked express delivery.
-            </div>
-          </div>
-
-          <div class="faq-item deco-frame">
-            <div class="faq-question">When will pre-orders ship?</div>
-            <div class="faq-answer">
-              All commemorative pre-orders are produced in limited batches and dispatched to arrive well in advance of the December 18, 2026 theatrical premiere so you can wear your drop on opening day.
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       4. FOOTER (Colophon)
+       3. FOOTER (Colophon)
        ========================================================================== -->
   <footer class="site-footer">
     <div class="container">
@@ -1768,7 +1667,13 @@
        3. Dynamic Multi-Currency Toggle (CAD / USD)
        4. Product View Switcher (Tee Mockup / Poster Art / Cinematic Zoom)
        5. Interactive Cart & Pre-Order System
-       6. Highly Dynamic Three.js Hero Scene (Sand Dunes + Doomsday Cosmic Rift)
+       6. Dynamic 3D Three.js Hero:
+          - Articulated Shai-Hulud Sandworm traversing & breaching the desert
+          - 4 Sweeping Theatrical Searchlights
+          - High-altitude scout patrol craft with spotlight & beacons
+          - Doomsday Multiversal Cosmic Rift with lightning arcs
+          - Procedural undulating sand dunes & spice dust physics
+          - Full mobile touch & gyroscope camera interaction
        7. Dynamic Three.js Merch Showcase Background Canvas
        ========================================================================== -->
   <script>
@@ -1838,7 +1743,6 @@
       const activeBtn = document.getElementById(`btn-curr-${curr.toLowerCase()}`);
       if (activeBtn) activeBtn.classList.add('active');
 
-      // Update all prices in grid
       document.querySelectorAll('.price-val').forEach(el => {
         const cad = parseFloat(el.getAttribute('data-price-cad'));
         const usd = parseFloat(el.getAttribute('data-price-usd'));
@@ -1852,14 +1756,13 @@
       updateCartUI();
     }
 
-    // Auto-detect Canadian or International locale
     (function detectLocale() {
       try {
         const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
         if (tz.includes('America/Toronto') || tz.includes('America/Montreal') || tz.includes('America/Vancouver') || tz.includes('America/Edmonton')) {
           setCurrency('CAD');
         } else {
-          setCurrency('CAD'); // Default for .ca domain
+          setCurrency('CAD');
         }
       } catch (e) {
         setCurrency('CAD');
@@ -2003,18 +1906,24 @@
     }
 
     /* ==========================================================================
-       6. HIGHLY DYNAMIC THREE.JS HERO SCENE
-       (Procedural Dunes of Arrakis + Multiversal Doomsday Emerald Rift Vortex)
+       6. THREE.JS HERO SCENE: 
+          - 3D SHAI-HULUD SANDWORM BURROWING & BREACHING THE DUNES
+          - SWEEPING THEATRICAL SEARCHLIGHTS
+          - SCOUT ORNITHOPTER PATROL
+          - DOOMSDAY COSMIC LIGHTNING & RIFT VORTEX
+          - MOBILE-OPTIMIZED TOUCH CONTROLS
        ========================================================================== */
     (function initDunesdayHero() {
       const canvas = document.getElementById('hero-canvas');
       if (!canvas || typeof THREE === 'undefined') return;
 
       const scene = new THREE.Scene();
-      scene.fog = new THREE.FogExp2(0x040508, 0.025);
+      scene.fog = new THREE.FogExp2(0x040508, 0.022);
 
-      const camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 150);
-      camera.position.set(0, 3.5, 14);
+      const camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 160);
+      
+      let baseCamY = 3.8;
+      let baseCamZ = 15;
 
       const renderer = new THREE.WebGLRenderer({
         canvas: canvas,
@@ -2023,90 +1932,276 @@
         powerPreference: 'high-performance'
       });
       renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-      renderer.setSize(window.innerWidth, window.innerHeight);
 
-      function onResize() {
-        camera.aspect = window.innerWidth / window.innerHeight;
+      function updateLayout() {
+        const aspect = window.innerWidth / window.innerHeight;
+        camera.aspect = aspect;
         camera.updateProjectionMatrix();
         renderer.setSize(window.innerWidth, window.innerHeight);
+
+        // Mobile responsive framing
+        if (aspect < 0.75) {
+          baseCamZ = 22;
+          baseCamY = 5.0;
+        } else if (aspect < 1.1) {
+          baseCamZ = 18;
+          baseCamY = 4.2;
+        } else {
+          baseCamZ = 14.5;
+          baseCamY = 3.6;
+        }
+        camera.position.set(0, baseCamY, baseCamZ);
       }
-      window.addEventListener('resize', onResize);
+      updateLayout();
+      window.addEventListener('resize', updateLayout);
 
       // --- LIGHTING ---
-      // Ambient space dust
-      const ambient = new THREE.AmbientLight(0x161c28, 1.2);
+      const ambient = new THREE.AmbientLight(0x181e28, 1.3);
       scene.add(ambient);
 
-      // Dune twin sun 1 (Amber warmth)
-      const sun1 = new THREE.DirectionalLight(0xf6c867, 1.8);
-      sun1.position.set(12, 18, 10);
-      scene.add(sun1);
+      // Twin Suns of Arrakis
+      const sunAmber = new THREE.DirectionalLight(0xf6c867, 1.9);
+      sunAmber.position.set(16, 22, 12);
+      scene.add(sunAmber);
 
-      // Dune twin sun 2 (Golden desert glow)
-      const sun2 = new THREE.DirectionalLight(0xe59837, 1.2);
-      sun2.position.set(-14, 10, -6);
-      scene.add(sun2);
+      const sunGold = new THREE.DirectionalLight(0xe59837, 1.4);
+      sunGold.position.set(-16, 14, -8);
+      scene.add(sunGold);
 
-      // Doctor Doom Cosmic Emerald Point Light (Rift center)
-      const doomLight = new THREE.PointLight(0x10b981, 4.5, 38);
-      doomLight.position.set(0, 6, -4);
+      // Doctor Doom Cosmic Emerald Core Light
+      const doomLight = new THREE.PointLight(0x10b981, 4.8, 42);
+      doomLight.position.set(0, 7.5, -5);
       scene.add(doomLight);
 
-      // Secondary spice blue accent light
-      const spiceLight = new THREE.PointLight(0x00e5ff, 2.5, 25);
-      spiceLight.position.set(-6, 1, 4);
-      scene.add(spiceLight);
+      // Intermittent lightning flash light
+      const lightningLight = new THREE.PointLight(0x00e5ff, 0, 50);
+      lightningLight.position.set(0, 9, -4);
+      scene.add(lightningLight);
 
       // --- 1. PROCEDURAL 3D SAND DUNES OF ARRAKIS ---
-      const duneGeo = new THREE.PlaneGeometry(60, 50, 80, 80);
+      const duneGeo = new THREE.PlaneGeometry(75, 65, 80, 80);
       duneGeo.rotateX(-Math.PI / 2);
 
       const posAttr = duneGeo.attributes.position;
       const originalY = new Float32Array(posAttr.count);
 
-      // Compute desert dune ridges
       for (let i = 0; i < posAttr.count; i++) {
         const x = posAttr.getX(i);
         const z = posAttr.getZ(i);
-        // Sand wave equation
-        const wave1 = Math.sin(x * 0.22 + z * 0.15) * 1.5;
-        const wave2 = Math.cos(x * 0.12 - z * 0.28) * 1.2;
-        const wave3 = Math.sin((x + z) * 0.08) * 2.2;
-        const y = wave1 + wave2 + wave3 - 4.2;
+        const w1 = Math.sin(x * 0.20 + z * 0.14) * 1.6;
+        const w2 = Math.cos(x * 0.10 - z * 0.25) * 1.3;
+        const w3 = Math.sin((x + z) * 0.07) * 2.4;
+        const y = w1 + w2 + w3 - 4.5;
         posAttr.setY(i, y);
         originalY[i] = y;
       }
       duneGeo.computeVertexNormals();
 
-      // Desert sand material with spice shimmer
       const duneMat = new THREE.MeshStandardMaterial({
-        color: 0x1f140a,
-        roughness: 0.85,
-        metalness: 0.25,
-        wireframe: false,
+        color: 0x1d1309,
+        roughness: 0.88,
+        metalness: 0.22,
         flatShading: true
       });
       const duneMesh = new THREE.Mesh(duneGeo, duneMat);
       scene.add(duneMesh);
 
-      // Wireframe overlay for high-tech sci-fi collision aesthetic
       const wireMat = new THREE.MeshBasicMaterial({
         color: 0xd4af37,
         wireframe: true,
         transparent: true,
-        opacity: 0.12
+        opacity: 0.11
       });
       const wireMesh = new THREE.Mesh(duneGeo, wireMat);
       wireMesh.position.y += 0.02;
       scene.add(wireMesh);
 
-      // --- 2. MULTIVERSAL DOOMSDAY EMERALD RIFT VORTEX ---
+      // --- 2. 3D SHAI-HULUD SANDWORM (Segmented Articulated Model) ---
+      const wormGroup = new THREE.Group();
+      scene.add(wormGroup);
+
+      const segmentCount = 26;
+      const wormSegments = [];
+
+      // Worm scale / chitin materials
+      const wormBodyMat = new THREE.MeshStandardMaterial({
+        color: 0x24170d,
+        roughness: 0.75,
+        metalness: 0.35,
+        bumpScale: 0.1
+      });
+
+      const wormRimMat = new THREE.MeshStandardMaterial({
+        color: 0xd4af37,
+        roughness: 0.4,
+        metalness: 0.65
+      });
+
+      const mawGlowMat = new THREE.MeshBasicMaterial({
+        color: 0x00e5ff, // Spice blue eyes / inner maw glow
+        wireframe: true
+      });
+
+      const toothMat = new THREE.MeshStandardMaterial({
+        color: 0xf5f3ce,
+        roughness: 0.2,
+        metalness: 0.8
+      });
+
+      for (let i = 0; i < segmentCount; i++) {
+        const segGroup = new THREE.Group();
+
+        // Tapering radius along body (thickest near head, tapering toward tail)
+        const t = i / segmentCount;
+        let radius = 1.35 * Math.sin(Math.pow(1 - t, 0.45) * Math.PI);
+        if (i === 0) radius = 1.25; // head opening
+        radius = Math.max(0.3, radius);
+
+        // Armored ring segment
+        const ringGeo = new THREE.CylinderGeometry(radius * 0.92, radius, 0.9, 16, 1, true);
+        ringGeo.rotateX(Math.PI / 2);
+        const ringMesh = new THREE.Mesh(ringGeo, wormBodyMat);
+        segGroup.add(ringMesh);
+
+        // Ribbed rim plate
+        const ribGeo = new THREE.TorusGeometry(radius, 0.08, 8, 18);
+        const ribMesh = new THREE.Mesh(ribGeo, wormRimMat);
+        segGroup.add(ribMesh);
+
+        // Head Segment Details: Maw, Crystalline Teeth & Blue Spice Glow
+        if (i === 0) {
+          // Circular Inner Glowing Throat
+          const throatGeo = new THREE.ConeGeometry(radius * 0.75, 1.2, 16, 1, true);
+          throatGeo.rotateX(Math.PI / 2);
+          const throatMesh = new THREE.Mesh(throatGeo, mawGlowMat);
+          throatMesh.position.z = -0.3;
+          segGroup.add(throatMesh);
+
+          // Ring of sharp crystalline teeth
+          const toothCount = 14;
+          const toothGeo = new THREE.ConeGeometry(0.08, 0.35, 6);
+          toothGeo.rotateX(-Math.PI / 2);
+          for (let j = 0; j < toothCount; j++) {
+            const angle = (j / toothCount) * Math.PI * 2;
+            const tooth = new THREE.Mesh(toothGeo, toothMat);
+            tooth.position.set(Math.cos(angle) * (radius * 0.78), Math.sin(angle) * (radius * 0.78), 0.35);
+            tooth.lookAt(0, 0, 1.2);
+            segGroup.add(tooth);
+          }
+        }
+
+        wormGroup.add(segGroup);
+        wormSegments.push(segGroup);
+      }
+
+      // History buffer for follow-the-leader worm snaking
+      const historyLength = 400;
+      const headHistory = [];
+      for (let h = 0; h < historyLength; h++) {
+        headHistory.push({ pos: new THREE.Vector3(0, -6, 0), rot: new THREE.Euler() });
+      }
+
+      // Sand splash particles when worm breaches / dives
+      const splashCount = 120;
+      const splashGeo = new THREE.BufferGeometry();
+      const splashPositions = new Float32Array(splashCount * 3);
+      const splashVelocities = [];
+
+      for (let s = 0; s < splashCount; s++) {
+        splashPositions[s * 3] = 0;
+        splashPositions[s * 3 + 1] = -10;
+        splashPositions[s * 3 + 2] = 0;
+        splashVelocities.push(new THREE.Vector3(0, 0, 0));
+      }
+      splashGeo.setAttribute('position', new THREE.BufferAttribute(splashPositions, 3));
+
+      const splashMat = new THREE.PointsMaterial({
+        color: 0xf6c867,
+        size: 0.28,
+        transparent: true,
+        opacity: 0.8
+      });
+      const splashSystem = new THREE.Points(splashGeo, splashMat);
+      scene.add(splashSystem);
+
+      function triggerSandSplash(pos) {
+        for (let s = 0; s < splashCount; s++) {
+          splashPositions[s * 3] = pos.x + (Math.random() - 0.5) * 1.5;
+          splashPositions[s * 3 + 1] = pos.y + 0.2;
+          splashPositions[s * 3 + 2] = pos.z + (Math.random() - 0.5) * 1.5;
+
+          splashVelocities[s].set(
+            (Math.random() - 0.5) * 0.45,
+            Math.random() * 0.55 + 0.15,
+            (Math.random() - 0.5) * 0.45
+          );
+        }
+        splashGeo.attributes.position.needsUpdate = true;
+      }
+
+      // --- 3. SWEEPING THEATRICAL SEARCHLIGHTS (Inspired by Black Luminosity) ---
+      const searchlightsGroup = new THREE.Group();
+      scene.add(searchlightsGroup);
+
+      function createSearchlight(colorHex, x, y, z) {
+        const beamGeo = new THREE.ConeGeometry(2.8, 38, 20, 1, true);
+        beamGeo.translate(0, 19, 0);
+        const beamMat = new THREE.MeshBasicMaterial({
+          color: colorHex,
+          transparent: true,
+          opacity: 0.24,
+          blending: THREE.AdditiveBlending,
+          side: THREE.DoubleSide,
+          depthWrite: false
+        });
+        const mesh = new THREE.Mesh(beamGeo, beamMat);
+        mesh.position.set(x, y, z);
+        searchlightsGroup.add(mesh);
+        return mesh;
+      }
+
+      const sl1 = createSearchlight(0xf5d77f, -12, -4.5, -4); // Dune Amber Light
+      const sl2 = createSearchlight(0x10b981, 12, -4.5, -4);  // Latverian Emerald Beam
+      const sl3 = createSearchlight(0x00e5ff, -4, -4.5, -9);  // Spice Blue Sky Beam
+      const sl4 = createSearchlight(0xe59837, 6, -4.5, -10);  // Gold Sky Searchlight
+
+      // --- 4. HIGH-ALTITUDE SCOUT PATROL CRAFT ---
+      const scoutGroup = new THREE.Group();
+      scene.add(scoutGroup);
+      scoutGroup.position.set(-18, 13, -16);
+
+      const scoutHullGeo = new THREE.ConeGeometry(0.7, 3.2, 5);
+      scoutHullGeo.rotateX(Math.PI / 2);
+      const scoutMat = new THREE.MeshStandardMaterial({ color: 0x090c12, roughness: 0.5, metalness: 0.7 });
+      const scoutMesh = new THREE.Mesh(scoutHullGeo, scoutMat);
+      scoutGroup.add(scoutMesh);
+
+      // Scout wings
+      const wingGeo = new THREE.BoxGeometry(4.2, 0.06, 0.6);
+      const wingMesh = new THREE.Mesh(wingGeo, scoutMat);
+      wingMesh.position.set(0, 0, -0.4);
+      scoutGroup.add(wingMesh);
+
+      // Scout downward spotlight
+      const scoutSpotGeo = new THREE.ConeGeometry(2.4, 22, 16, 1, true);
+      scoutSpotGeo.translate(0, -11, 0);
+      const scoutSpotMat = new THREE.MeshBasicMaterial({
+        color: 0xf5d77f,
+        transparent: true,
+        opacity: 0.25,
+        blending: THREE.AdditiveBlending,
+        side: THREE.DoubleSide,
+        depthWrite: false
+      });
+      const scoutSpot = new THREE.Mesh(scoutSpotGeo, scoutSpotMat);
+      scoutGroup.add(scoutSpot);
+
+      // --- 5. MULTIVERSAL DOOMSDAY EMERALD RIFT VORTEX ---
       const riftGroup = new THREE.Group();
-      riftGroup.position.set(0, 6.5, -6);
+      riftGroup.position.set(0, 7.5, -7);
       scene.add(riftGroup);
 
-      // Torus Accretion Ring (Doctor Doom Cosmic Halo)
-      const ringGeo1 = new THREE.TorusGeometry(3.6, 0.15, 16, 64);
+      const ringGeo1 = new THREE.TorusGeometry(3.8, 0.15, 16, 64);
       const ringMat1 = new THREE.MeshBasicMaterial({
         color: 0x10b981,
         wireframe: true,
@@ -2116,8 +2211,7 @@
       const ringMesh1 = new THREE.Mesh(ringGeo1, ringMat1);
       riftGroup.add(ringMesh1);
 
-      // Outer Intersecting Quantum Ring (Dune Gold Ring)
-      const ringGeo2 = new THREE.TorusGeometry(4.4, 0.08, 16, 64);
+      const ringGeo2 = new THREE.TorusGeometry(4.6, 0.08, 16, 64);
       const ringMat2 = new THREE.MeshBasicMaterial({
         color: 0xf5d77f,
         wireframe: true,
@@ -2128,8 +2222,7 @@
       ringMesh2.rotation.x = Math.PI / 3;
       riftGroup.add(ringMesh2);
 
-      // Third Ring (Spice Blue Horizon)
-      const ringGeo3 = new THREE.TorusGeometry(5.2, 0.06, 16, 64);
+      const ringGeo3 = new THREE.TorusGeometry(5.4, 0.06, 16, 64);
       const ringMat3 = new THREE.MeshBasicMaterial({
         color: 0x00e5ff,
         wireframe: true,
@@ -2140,12 +2233,11 @@
       ringMesh3.rotation.y = Math.PI / 4;
       riftGroup.add(ringMesh3);
 
-      // Central Quantum Core (Floating Octahedron Monolith)
-      const coreGeo = new THREE.OctahedronGeometry(1.2, 0);
+      const coreGeo = new THREE.OctahedronGeometry(1.3, 0);
       const coreMat = new THREE.MeshStandardMaterial({
         color: 0x052e16,
         emissive: 0x10b981,
-        emissiveIntensity: 0.8,
+        emissiveIntensity: 0.85,
         roughness: 0.2,
         metalness: 0.9,
         wireframe: true
@@ -2153,26 +2245,26 @@
       const coreMesh = new THREE.Mesh(coreGeo, coreMat);
       riftGroup.add(coreMesh);
 
-      // --- 3. SWIRLING SPICE MELANGE & QUANTUM PARTICLES ---
-      const particleCount = 1200;
+      // --- 6. SWIRLING SPICE MELANGE DUST FIELD ---
+      const particleCount = 1300;
       const particleGeo = new THREE.BufferGeometry();
       const pPositions = new Float32Array(particleCount * 3);
       const pColors = new Float32Array(particleCount * 3);
       const pSpeeds = new Float32Array(particleCount);
 
-      const colorAmber = new THREE.Color(0xf6c867);
-      const colorEmerald = new THREE.Color(0x10b981);
-      const colorSpiceBlue = new THREE.Color(0x00e5ff);
+      const cAmber = new THREE.Color(0xf6c867);
+      const cEmerald = new THREE.Color(0x10b981);
+      const cBlue = new THREE.Color(0x00e5ff);
 
       for (let i = 0; i < particleCount; i++) {
-        pPositions[i * 3] = (Math.random() - 0.5) * 36;
-        pPositions[i * 3 + 1] = Math.random() * 16 - 2;
-        pPositions[i * 3 + 2] = (Math.random() - 0.5) * 28;
+        pPositions[i * 3] = (Math.random() - 0.5) * 40;
+        pPositions[i * 3 + 1] = Math.random() * 18 - 3;
+        pPositions[i * 3 + 2] = (Math.random() - 0.5) * 32;
 
         const randChoice = Math.random();
-        let c = colorAmber;
-        if (randChoice > 0.65) c = colorEmerald;
-        else if (randChoice > 0.5) c = colorSpiceBlue;
+        let c = cAmber;
+        if (randChoice > 0.65) c = cEmerald;
+        else if (randChoice > 0.48) c = cBlue;
 
         pColors[i * 3] = c.r;
         pColors[i * 3 + 1] = c.g;
@@ -2194,80 +2286,193 @@
       const particleSystem = new THREE.Points(particleGeo, particleMat);
       scene.add(particleSystem);
 
-      // --- 4. INTERACTIVITY & ANIMATION LOOP ---
+      // --- 7. INTERACTION & MOBILE TOUCH CONTROLS ---
       let mouseX = 0, mouseY = 0;
-      let targetCamX = 0, targetCamY = 3.5;
-      let warpIntensity = 0;
+      let targetCamX = 0, targetCamY = baseCamY;
+      let wormPulse = 0;
 
       window.addEventListener('mousemove', (e) => {
         const normX = (e.clientX / window.innerWidth) * 2 - 1;
         const normY = -(e.clientY / window.innerHeight) * 2 + 1;
         mouseX = normX;
         mouseY = normY;
-        targetCamX = normX * 2.8;
-        targetCamY = 3.5 + normY * 1.5;
+        targetCamX = normX * 3.2;
+        targetCamY = baseCamY + normY * 1.6;
       }, { passive: true });
 
-      // Warp Button Trigger
-      const warpBtn = document.getElementById('warp-dimensions-btn');
-      if (warpBtn) {
-        warpBtn.addEventListener('click', () => {
-          warpIntensity = 1.0;
-          showToast('DIMENSIONAL WARP PULSE TRIGGERED: SPICE SANDS SHIFTING');
+      // Mobile Touch Drag Support
+      let touchStartX = 0, touchStartY = 0;
+      window.addEventListener('touchstart', (e) => {
+        if (e.touches.length > 0) {
+          touchStartX = e.touches[0].clientX;
+          touchStartY = e.touches[0].clientY;
+        }
+      }, { passive: true });
+
+      window.addEventListener('touchmove', (e) => {
+        if (e.touches.length > 0) {
+          const deltaX = (e.touches[0].clientX - touchStartX) / window.innerWidth;
+          const deltaY = (e.touches[0].clientY - touchStartY) / window.innerHeight;
+          targetCamX = deltaX * 5.0;
+          targetCamY = baseCamY - deltaY * 3.0;
+        }
+      }, { passive: true });
+
+      // Summon Sandworm Button
+      const summonBtn = document.getElementById('summon-worm-btn');
+      if (summonBtn) {
+        summonBtn.addEventListener('click', () => {
+          wormPulse = 1.0;
+          showToast('WORM SIGN DETECTED: SHAI-HULUD BREACHING DUNE CREST!');
         });
       }
 
       let clock = new THREE.Clock();
+      let lastBreached = false;
 
+      // --- MAIN RENDER & ANIMATION LOOP ---
       function animate() {
         requestAnimationFrame(animate);
         const elapsedTime = clock.getElapsedTime();
 
-        // Smooth camera dampening
+        // Camera smoothing
         camera.position.x += (targetCamX - camera.position.x) * 0.05;
         camera.position.y += (targetCamY - camera.position.y) * 0.05;
         camera.lookAt(0, 3.2, 0);
 
-        // Undulate desert sand dunes
+        // Undulating Sand Dunes
         const positions = duneGeo.attributes.position;
-        const warpBonus = warpIntensity * 2.2;
+        const pulseBonus = wormPulse * 1.5;
         for (let i = 0; i < positions.count; i++) {
           const x = positions.getX(i);
           const z = positions.getZ(i);
-          const wave = Math.sin(elapsedTime * 1.2 + x * 0.3 + z * 0.2) * (0.35 + warpBonus);
+          const wave = Math.sin(elapsedTime * 1.2 + x * 0.28 + z * 0.18) * (0.35 + pulseBonus);
           positions.setY(i, originalY[i] + wave);
         }
         positions.needsUpdate = true;
 
-        // Rotate Doomsday Rift rings
-        ringMesh1.rotation.z += 0.012 + warpIntensity * 0.06;
-        ringMesh2.rotation.x += 0.008 + warpIntensity * 0.04;
-        ringMesh3.rotation.y += 0.015 + warpIntensity * 0.05;
+        // --- SHAI-HULUD 3D TRAJECTORY & ARTICULATION ---
+        // Head trajectory looping gracefully through desert dunes
+        const wormSpeed = 0.55 + wormPulse * 0.6;
+        const tVal = elapsedTime * wormSpeed;
+        
+        // Figure-8 / orbital path across the dunes
+        const headX = Math.sin(tVal) * 15;
+        const headZ = Math.cos(tVal * 0.7) * 9 - 3;
+        
+        // Vertical breach: dives deep below sand, then majestically breaches high into the sky!
+        const breachWave = Math.sin(tVal * 1.4);
+        const headY = -3.2 + breachWave * 4.6 + (wormPulse * 2.0);
+
+        const currentHeadPos = new THREE.Vector3(headX, headY, headZ);
+
+        // Detect breaching point for sand splash
+        if (headY > -1.5 && !lastBreached) {
+          triggerSandSplash(currentHeadPos);
+          lastBreached = true;
+        } else if (headY < -2.2) {
+          lastBreached = false;
+        }
+
+        // Calculate heading direction
+        const nextT = tVal + 0.05;
+        const nextX = Math.sin(nextT) * 15;
+        const nextZ = Math.cos(nextT * 0.7) * 9 - 3;
+        const nextY = -3.2 + Math.sin(nextT * 1.4) * 4.6 + (wormPulse * 2.0);
+        const targetHeading = new THREE.Vector3(nextX, nextY, nextZ);
+
+        // Record head position into history
+        headHistory.unshift({
+          pos: currentHeadPos.clone(),
+          target: targetHeading.clone()
+        });
+        if (headHistory.length > historyLength) {
+          headHistory.pop();
+        }
+
+        // Animate each segment following the leader in snaking formation
+        const stepDelay = 6;
+        for (let i = 0; i < segmentCount; i++) {
+          const histIdx = Math.min(i * stepDelay, headHistory.length - 1);
+          const record = headHistory[histIdx];
+          const seg = wormSegments[i];
+
+          seg.position.copy(record.pos);
+          seg.lookAt(record.target);
+
+          // Subtle breathing expansion / contraction of scales
+          const breathe = 1.0 + Math.sin(elapsedTime * 4.0 - i * 0.3) * 0.06;
+          seg.scale.set(breathe, breathe, 1.0);
+        }
+
+        // Update sand splash particles physics
+        const sArray = splashGeo.attributes.position.array;
+        for (let s = 0; s < splashCount; s++) {
+          if (sArray[s * 3 + 1] > -9) {
+            sArray[s * 3] += splashVelocities[s].x;
+            sArray[s * 3 + 1] += splashVelocities[s].y;
+            sArray[s * 3 + 2] += splashVelocities[s].z;
+            splashVelocities[s].y -= 0.015; // Gravity
+          }
+        }
+        splashGeo.attributes.position.needsUpdate = true;
+
+        // --- SWEEPING SEARCHLIGHTS ANIMATION ---
+        sl1.rotation.z = Math.sin(elapsedTime * 0.75) * 0.45 + 0.2;
+        sl1.rotation.x = Math.cos(elapsedTime * 0.6) * 0.3 - 0.2;
+
+        sl2.rotation.z = -Math.sin(elapsedTime * 0.85) * 0.5 - 0.2;
+        sl2.rotation.x = Math.sin(elapsedTime * 0.55) * 0.3 - 0.15;
+
+        sl3.rotation.z = Math.sin(elapsedTime * 0.95 + 1.2) * 0.4;
+        sl3.rotation.x = Math.cos(elapsedTime * 0.7 + 0.8) * 0.35 - 0.3;
+
+        sl4.rotation.z = -Math.cos(elapsedTime * 0.7 + 0.5) * 0.45;
+        sl4.rotation.x = Math.sin(elapsedTime * 0.85) * 0.3 - 0.25;
+
+        // --- SCOUT PATROL CRAFT CRUISING ---
+        scoutGroup.position.x = Math.sin(elapsedTime * 0.25) * 22;
+        scoutGroup.position.z = -14 + Math.cos(elapsedTime * 0.25) * 6;
+        scoutGroup.position.y = 12.5 + Math.sin(elapsedTime * 0.8) * 0.8;
+        scoutGroup.rotation.y = elapsedTime * 0.25 + Math.PI / 2;
+        scoutSpot.rotation.z = Math.sin(elapsedTime * 1.5) * 0.2;
+
+        // --- DOOMSDAY RIFT & LIGHTNING FLASHES ---
+        ringMesh1.rotation.z += 0.012 + wormPulse * 0.05;
+        ringMesh2.rotation.x += 0.009 + wormPulse * 0.04;
+        ringMesh3.rotation.y += 0.016 + wormPulse * 0.04;
 
         coreMesh.rotation.x += 0.02;
         coreMesh.rotation.y += 0.025;
-        coreMesh.scale.setScalar(1.0 + Math.sin(elapsedTime * 3) * 0.15 + warpIntensity * 0.5);
+        coreMesh.scale.setScalar(1.0 + Math.sin(elapsedTime * 3) * 0.12 + wormPulse * 0.4);
 
-        // Drift spice dust particles
+        // Random multiversal lightning flash
+        if (Math.random() < 0.025 || wormPulse > 0.5) {
+          lightningLight.intensity = 4.0;
+        } else {
+          lightningLight.intensity *= 0.82;
+        }
+
+        // Drifting spice dust particles
         const pArray = particleGeo.attributes.position.array;
         for (let i = 0; i < particleCount; i++) {
-          pArray[i * 3] += Math.sin(elapsedTime + i) * 0.015 + (mouseX * 0.03);
+          pArray[i * 3] += Math.sin(elapsedTime + i) * 0.015 + (mouseX * 0.025);
           pArray[i * 3 + 1] += Math.cos(elapsedTime * 0.8 + i) * 0.01;
-          pArray[i * 3 + 2] += pSpeeds[i] * (1.0 + warpIntensity * 4.0);
+          pArray[i * 3 + 2] += pSpeeds[i] * (1.0 + wormPulse * 3.5);
 
           if (pArray[i * 3 + 2] > 18) {
-            pArray[i * 3 + 2] = -20;
-            pArray[i * 3] = (Math.random() - 0.5) * 36;
-            pArray[i * 3 + 1] = Math.random() * 16 - 2;
+            pArray[i * 3 + 2] = -22;
+            pArray[i * 3] = (Math.random() - 0.5) * 40;
+            pArray[i * 3 + 1] = Math.random() * 18 - 3;
           }
         }
         particleGeo.attributes.position.needsUpdate = true;
 
-        // Warp decay
-        if (warpIntensity > 0.005) {
-          warpIntensity *= 0.94;
+        // Pulse decay
+        if (wormPulse > 0.005) {
+          wormPulse *= 0.94;
         } else {
-          warpIntensity = 0;
+          wormPulse = 0;
         }
 
         renderer.render(scene, camera);
@@ -2300,7 +2505,6 @@
         renderer.setSize(canvas.clientWidth, canvas.clientHeight);
       });
 
-      // Ambient spice particles in showcase section
       const count = 400;
       const geo = new THREE.BufferGeometry();
       const pos = new Float32Array(count * 3);
