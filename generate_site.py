@@ -12,7 +12,7 @@ html = """<!DOCTYPE html>
   <title>DUNESDAY — December 18, 2026 | Dune: Part Three × Avengers: Doomsday Commemorative Merch Store</title>
   <meta name="description" content="Dunesday.ca is the official commemorative merchandise store celebrating the historic December 18, 2026 dual box-office release of Dune: Part Three and Marvel Studios' Avengers: Doomsday. Exclusive limited drops of luxury 300 GSM graphic streetwear.">
   <meta name="keywords" content="dunesday, dunesday.ca, dunesday merch, dune part 3, dune messiah, avengers doomsday, december 18 2026, two worlds collide, box office clash, luxury graphic tees, limited drops, movie merchandise, 300 gsm combed cotton, doctor doom throne room, castle doom, arrakis multiverse">
-  <meta name="author" content="Shinobi Media, Bokhari & Co., Dunesday">
+  <meta name="author" content="Shinobi Media, Black Luminosity, Dunesday">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://dunesday.ca/">
 
@@ -21,7 +21,7 @@ html = """<!DOCTYPE html>
   <meta name="geo.placename" content="North America">
   <meta name="ICBM" content="45.4215, -75.6972">
   <meta name="author" content="Dunesday Atelier">
-  <meta name="publisher" content="Bokhari & Co.">
+  <meta name="publisher" content="Black Luminosity">
 
   <!-- Open Graph / Facebook / Discord -->
   <meta property="og:type" content="website">
@@ -69,7 +69,7 @@ html = """<!DOCTYPE html>
         "description": "Commemorative pop-culture apparel house celebrating the iconic December 18, 2026 box-office convergence of Dune 3 and Avengers Doomsday.",
         "parentOrganization": {
           "@type": "Organization",
-          "name": "Bokhari & Co."
+          "name": "Black Luminosity"
         },
         "creator": {
           "@type": "Organization",
@@ -217,44 +217,6 @@ html = """<!DOCTYPE html>
             }
           ]
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://dunesday.ca/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is Dunesday?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Dunesday refers to December 18, 2026, the historic day when Denis Villeneuve's Dune: Part Three (Dune Messiah) and Marvel Studios' Avengers: Doomsday premiere in cinemas worldwide simultaneously. Dunesday.ca is the official commemorative merchandise store offering limited-run luxury streetwear inspired by both legendary cinematic universes."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What garment quality and materials are used for Dunesday merch?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Every Dunesday piece is crafted from heavyweight 300 GSM combed cotton with reinforced double-needle stitching, enzyme-washed for ultra-soft hand feel, and screenprinted with high-density archival pigments that resist fading."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are Dunesday's shipping policies for Canada and the US?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We provide complimentary free expedited shipping across North America (both Canada and the United States) on all orders over $50 CAD / $50 USD. Orders ship insured with real-time tracking from our North American distribution hubs."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does currency conversion work on Dunesday.ca?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Dunesday.ca features instant multi-currency support (CAD $ and USD $). Canadian customers check out in Canadian Dollars with domestic shipping, while US customers check out in US Dollars with domestic tracking."
-            }
-          }
-        ]
       }
     ]
   }
@@ -527,7 +489,7 @@ html = """<!DOCTYPE html>
                   linear-gradient(180deg, rgba(16, 185, 129, 0.12) 0%, transparent 35%, rgba(4, 5, 8, 0.85) 90%, var(--bg-black) 100%);
     }
 
-    /* Top: Clean Emblem + Title + Tagline Badge */
+    /* Top: Clean Emblem + Tagline Badge */
     .hero-top-bar {
       position: relative;
       z-index: 3;
@@ -933,139 +895,12 @@ html = """<!DOCTYPE html>
     }
 
     /* ==========================================================================
-       3. COMMEMORATIVE STORY & CLASH ARCHIVE (Editorial Dossier)
-       ========================================================================== */
-    .dossier-section {
-      position: relative;
-      padding: 6.5rem 0;
-      background: var(--bg-black);
-      border-top: 1px solid rgba(212, 175, 55, 0.25);
-    }
-    .dossier-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3.5rem;
-      align-items: center;
-    }
-    .dossier-text-col h2 {
-      font-family: var(--font-display);
-      font-size: clamp(1.8rem, 3.6vw, 2.8rem);
-      letter-spacing: 0.12em;
-      line-height: 1.2;
-      margin-bottom: 1.4rem;
-    }
-    .dossier-p {
-      font-family: var(--font-serif);
-      font-size: clamp(0.92rem, 1.4vw, 1.05rem);
-      line-height: 1.8;
-      color: var(--cream-dim);
-      margin-bottom: 1.25rem;
-    }
-    .dossier-p strong {
-      color: var(--gold-bright);
-    }
-    .dossier-p em {
-      color: var(--doom-bright);
-      font-style: normal;
-    }
-    .dossier-media-col {
-      position: relative;
-    }
-    .dossier-poster-wrap {
-      border: 2px solid var(--gold-primary);
-      box-shadow: 0 20px 60px rgba(0,0,0,0.95), 0 0 45px var(--doom-glow);
-      overflow: hidden;
-      background: #020306;
-    }
-    .dossier-poster-wrap img {
-      width: 100%;
-      height: auto;
-      display: block;
-      transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .dossier-poster-wrap:hover img {
-      transform: scale(1.03);
-    }
-
-    /* ==========================================================================
-       4. FAQ & BRAND ARCHITECTURE ACCORDION
-       ========================================================================== */
-    .faq-section {
-      padding: 6rem 0;
-      background: var(--bg-charcoal);
-      border-top: 1px solid rgba(16, 185, 129, 0.25);
-    }
-    .faq-title-row {
-      text-align: center;
-      max-width: 760px;
-      margin: 0 auto 3.5rem;
-    }
-    .faq-heading {
-      font-family: var(--font-display);
-      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
-      letter-spacing: 0.12em;
-      margin-bottom: 0.8rem;
-    }
-    .faq-container {
-      max-width: 860px;
-      margin: 0 auto;
-    }
-    .faq-item {
-      border: 1px solid rgba(212, 175, 55, 0.2);
-      background: var(--bg-card);
-      margin-bottom: 1.2rem;
-      transition: border-color var(--transition);
-    }
-    .faq-item:hover {
-      border-color: var(--doom-bright);
-    }
-    .faq-question {
-      width: 100%;
-      text-align: left;
-      padding: 1.3rem 1.6rem;
-      background: transparent;
-      border: none;
-      color: var(--cream);
-      font-family: var(--font-serif);
-      font-size: 1.1rem;
-      letter-spacing: 0.04em;
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-    }
-    .faq-toggle-icon {
-      font-family: var(--font-mono);
-      color: var(--doom-bright);
-      font-size: 1.2rem;
-      transition: transform 0.3s ease;
-    }
-    .faq-item.open .faq-toggle-icon {
-      transform: rotate(45deg);
-    }
-    .faq-answer {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1), padding 0.3s ease;
-      padding: 0 1.6rem;
-      color: var(--cream-dim);
-      font-family: var(--font-serif);
-      font-size: 0.95rem;
-      line-height: 1.7;
-    }
-    .faq-item.open .faq-answer {
-      max-height: 300px;
-      padding: 0 1.6rem 1.4rem;
-    }
-
-    /* ==========================================================================
-       5. FOOTER
+       3. FOOTER
        ========================================================================== */
     .site-footer {
       background: #020306;
       border-top: 1px solid rgba(212, 175, 55, 0.3);
-      padding: 4.5rem 0 3rem;
+      padding: 5rem 0 3.5rem;
       position: relative;
     }
     .footer-content {
@@ -1076,8 +911,8 @@ html = """<!DOCTYPE html>
       gap: 1.6rem;
     }
     .footer-logo {
-      width: 70px;
-      height: 70px;
+      width: 76px;
+      height: 76px;
       border-radius: 50%;
       border: 1px solid var(--doom-emerald);
       overflow: hidden;
@@ -1095,7 +930,7 @@ html = """<!DOCTYPE html>
     }
     .footer-legal {
       font-family: var(--font-mono);
-      font-size: 0.72rem;
+      font-size: 0.74rem;
       letter-spacing: 0.15em;
       color: var(--cream-dim);
       max-width: 680px;
@@ -1110,7 +945,7 @@ html = """<!DOCTYPE html>
     }
 
     /* ==========================================================================
-       6. SLIDE-OUT CART DRAWER & MODAL
+       4. SLIDE-OUT CART DRAWER & MODAL
        ========================================================================== */
     .cart-drawer-overlay {
       position: fixed;
@@ -1237,10 +1072,6 @@ html = """<!DOCTYPE html>
 
     /* Responsive adjustments */
     @media (max-width: 900px) {
-      .dossier-grid {
-        grid-template-columns: 1fr;
-        gap: 2.5rem;
-      }
       .hero-section {
         padding-top: 3.8rem;
         padding-bottom: 1.5rem;
@@ -1324,7 +1155,7 @@ html = """<!DOCTYPE html>
   </section>
 
   <!-- ==========================================================================
-       2. ACTIVE DROPS SHOWCASE (The Merch Store)
+       2. ACTIVE DROPS SHOWCASE (The Merch Storefront)
        ========================================================================== -->
   <section class="showcase-section" id="drops">
     <!-- Dynamic Three.js Particle Field Canvas -->
@@ -1334,9 +1165,7 @@ html = """<!DOCTYPE html>
       <div class="showcase-title-row">
         <div class="showcase-badge">COMMEMORATIVE COMMERCE • STRICTLY LIMITED RUN</div>
         <h2 class="showcase-heading collide-gradient-text">THE OFFICIAL DUNESDAY DROPS</h2>
-        <p class="showcase-subheading">
-          Dual-universe archival apparel commemorating Dune: Part Three meets Avengers: Doomsday. 300 GSM heavyweight combed cotton, custom screenprinted in North America.
-        </p>
+
       </div>
 
       <!-- Currency Switcher Bar -->
@@ -1519,92 +1348,7 @@ html = """<!DOCTYPE html>
   </section>
 
   <!-- ==========================================================================
-       3. COMMEMORATIVE STORY & CLASH ARCHIVE (Editorial Dossier)
-       ========================================================================== -->
-  <section class="dossier-section" id="dossier">
-    <div class="container">
-      <div class="dossier-grid">
-        <div class="dossier-text-col">
-          <div class="showcase-badge">THE CULTURAL PHENOMENON</div>
-          <h2 class="collide-gradient-text">TWO WORLDS COLLIDE ON DECEMBER 18, 2026</h2>
-          <p class="dossier-p">
-            On December 18, 2026, cinema witnesses a cosmic convergence. Warner Bros.' <strong>Dune: Part Three (Dune Messiah)</strong>, helmed by Denis Villeneuve, and Marvel Studios' <em>Avengers: Doomsday</em> arrive in theaters on the exact same date.
-          </p>
-          <p class="dossier-p">
-            Dubbed <strong>DUNESDAY</strong> by film enthusiasts worldwide, this dual release echoes legendary cinematic box-office standoffs, elevating two sci-fi and comic book titans onto one shared pedestal.
-          </p>
-          <p class="dossier-p">
-            <strong>Dunesday.ca</strong> creates strictly limited commemorative apparel engineered for purists of both worlds. Every garment is crafted from custom-milled 300 GSM cotton, honoring Denis Villeneuve’s desert epic and the Latverian reign of Doctor Doom.
-          </p>
-        </div>
-        <div class="dossier-media-col">
-          <div class="dossier-poster-wrap deco-frame">
-            <picture>
-              <source srcset="assets/poster-four-panel.webp" type="image/webp">
-              <img src="assets/poster-four-panel.png" alt="Dunesday Commemorative Artwork Poster" loading="lazy">
-            </picture>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       4. FAQ & BRAND ARCHITECTURE ACCORDION
-       ========================================================================== -->
-  <section class="faq-section" id="faq">
-    <div class="container">
-      <div class="faq-title-row">
-        <div class="showcase-badge">FREQUENTLY ASKED QUESTIONS</div>
-        <h2 class="faq-heading collide-gradient-text">THE DUNESDAY ARCHIVE PROTOCOL</h2>
-      </div>
-
-      <div class="faq-container">
-        <div class="faq-item deco-frame open">
-          <button class="faq-question" onclick="toggleFaq(this)">
-            <span>What is Dunesday?</span>
-            <span class="faq-toggle-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            Dunesday celebrates December 18, 2026 — the historic simultaneous release of Dune: Part Three and Marvel Studios' Avengers: Doomsday. Dunesday.ca serves as the exclusive commemorative apparel atelier offering 300 GSM heavyweight graphic pieces marking the date.
-          </div>
-        </div>
-
-        <div class="faq-item deco-frame">
-          <button class="faq-question" onclick="toggleFaq(this)">
-            <span>What garment specifications and materials are used?</span>
-            <span class="faq-toggle-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            Every Dunesday shirt features ultra-heavyweight 300 GSM combed cotton or heavyweight French Terry, pre-shrunk with reinforced collar bands and printed using long-lasting archival inks designed for longevity.
-          </div>
-        </div>
-
-        <div class="faq-item deco-frame">
-          <button class="faq-question" onclick="toggleFaq(this)">
-            <span>What are the shipping rates and delivery schedules?</span>
-            <span class="faq-toggle-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            We provide free shipping across Canada and the United States on all orders exceeding $50. All packages are insured and dispatched with door-to-door tracking.
-          </div>
-        </div>
-
-        <div class="faq-item deco-frame">
-          <button class="faq-question" onclick="toggleFaq(this)">
-            <span>How does the currency converter work?</span>
-            <span class="faq-toggle-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            Our store supports native checkout in both Canadian Dollars (CAD) and United States Dollars (USD). Simply click the currency toggle at the top of the collection to switch prices instantly.
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       5. FOOTER
+       3. FOOTER
        ========================================================================== -->
   <footer class="site-footer" role="contentinfo">
     <div class="container footer-content">
@@ -1613,10 +1357,10 @@ html = """<!DOCTYPE html>
       </div>
       <div class="footer-title collide-gradient-text">DUNESDAY • 12.18.26</div>
       <p class="footer-legal">
-        Dunesday.ca is an independent celebratory tribute atelier owned by Bokhari & Co. and Shinobi Media. All commemorative apparel is designed as limited fan homages to the cinematic releases of December 18, 2026.
+        Dunesday.ca is an independent celebratory tribute atelier owned by Black Luminosity and Shinobi Media. All commemorative apparel is designed as limited fan homages to the cinematic releases of December 18, 2026.
       </p>
       <div class="footer-copy">
-        © 2026 DUNESDAY ATELIER • ALL RIGHTS RESERVED • BOKHARI & CO.
+        © 2026 DUNESDAY ATELIER • ALL RIGHTS RESERVED • BLACK LUMINOSITY
       </div>
     </div>
   </footer>
@@ -1748,11 +1492,6 @@ html = """<!DOCTYPE html>
       updateCartDrawer();
     }
 
-    function toggleFaq(btn) {
-      const item = btn.parentElement;
-      item.classList.toggle('open');
-    }
-
     // Sticky Banner on Scroll
     window.addEventListener('scroll', () => {
       const banner = document.getElementById('sticky-banner');
@@ -1782,7 +1521,7 @@ html = """<!DOCTYPE html>
           - Twin Ceremonial Pedestal Braziers with Volumetric Emerald Fire
           - Dynamic Green Flickering Point Lights
           - Undulating Emerald Velvet Banners
-          - 900+ Ambient Drifting Spice & Emerald Stardust Motes
+          - 950+ Ambient Drifting Spice & Emerald Stardust Motes
           - Cinematic Smooth Camera Dampening + Responsive Mouse/Touch Parallax
        ========================================================================== */
     (function initDoomsdayThroneRoom() {
