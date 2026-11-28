@@ -1,0 +1,2538 @@
+import os
+
+html = """<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  
+  <!-- ==========================================================================
+       SEO OPTIMIZATION: DUNESDAY (DUNE PART 3 × AVENGERS DOOMSDAY MERCH STORE)
+       ========================================================================== -->
+  <title>DUNESDAY — December 18, 2026 | Dune: Part Three × Avengers: Doomsday Commemorative Merch Store</title>
+  <meta name="description" content="Dunesday.ca is the official commemorative merchandise store celebrating the historic December 18, 2026 dual box-office release of Dune: Part Three and Marvel Studios' Avengers: Doomsday. Exclusive limited drops of luxury 300 GSM graphic streetwear.">
+  <meta name="keywords" content="dunesday, dunesday.ca, dunesday merch, dune part 3, dune messiah, avengers doomsday, december 18 2026, two worlds collide, box office clash, luxury graphic tees, limited drops, movie merchandise, 300 gsm combed cotton, doctor doom throne room, castle doom, arrakis multiverse">
+  <meta name="author" content="Shinobi Media, Bokhari & Co., Dunesday">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://dunesday.ca/">
+
+  <!-- Geo & Regional Targeting (Canada & US North America) -->
+  <meta name="geo.region" content="CA;US">
+  <meta name="geo.placename" content="North America">
+  <meta name="ICBM" content="45.4215, -75.6972">
+  <meta name="author" content="Dunesday Atelier">
+  <meta name="publisher" content="Bokhari & Co.">
+
+  <!-- Open Graph / Facebook / Discord -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dunesday.ca/">
+  <meta property="og:title" content="DUNESDAY — Two Worlds Collide | Dec 18, 2026 Commemorative Drops">
+  <meta property="og:description" content="Official merch store celebrating the simultaneous release of Dune: Part Three and Avengers: Doomsday on December 18, 2026. Limited-edition 300 GSM luxury graphic tees. Free shipping in North America over $50.">
+  <meta property="og:image" content="https://dunesday.ca/assets/logo-dunesday.jpg">
+  <meta property="og:site_name" content="Dunesday">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://dunesday.ca/">
+  <meta name="twitter:title" content="DUNESDAY — Two Worlds Collide | Dec 18, 2026">
+  <meta name="twitter:description" content="Dune: Part Three meets Avengers: Doomsday. Limited-run commemorative merch drops. Complimentary North American shipping over $50.">
+  <meta name="twitter:image" content="https://dunesday.ca/assets/logo-dunesday.jpg">
+
+  <meta name="theme-color" content="#040508">
+
+  <!-- ==========================================================================
+       STRUCTURED DATA: JSON-LD for Schema.org (Google Search, AEO, ChatGPT, Perplexity)
+       ========================================================================== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://dunesday.ca/#website",
+        "url": "https://dunesday.ca/",
+        "name": "Dunesday",
+        "description": "Two Worlds Collide — Official commemorative merchandise store celebrating the simultaneous release of Dune: Part Three and Avengers: Doomsday on December 18, 2026.",
+        "publisher": {
+          "@id": "https://dunesday.ca/#organization"
+        },
+        "inLanguage": "en-CA"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://dunesday.ca/#organization",
+        "name": "Dunesday Atelier",
+        "url": "https://dunesday.ca/",
+        "logo": "https://dunesday.ca/assets/logo-dunesday.jpg",
+        "description": "Commemorative pop-culture apparel house celebrating the iconic December 18, 2026 box-office convergence of Dune 3 and Avengers Doomsday.",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Bokhari & Co."
+        },
+        "creator": {
+          "@type": "Organization",
+          "name": "Shinobi Media"
+        },
+        "areaServed": [
+          { "@type": "Country", "name": "Canada" },
+          { "@type": "Country", "name": "United States" }
+        ]
+      },
+      {
+        "@type": "ClothingStore",
+        "@id": "https://dunesday.ca/#store",
+        "name": "Dunesday Commemorative Store",
+        "url": "https://dunesday.ca/",
+        "currenciesAccepted": "CAD, USD",
+        "paymentAccepted": "Shopify Pay, Credit Card, Apple Pay, Google Pay",
+        "priceRange": "$$$",
+        "parentOrganization": {
+          "@id": "https://dunesday.ca/#organization"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Dunesday December 18, 2026 Limited Drops",
+          "itemListElement": [
+            {
+              "@type": "Product",
+              "@id": "https://dunesday.ca/#product-p1",
+              "name": "The Dual Clash Four-Panel Heavyweight Tee",
+              "image": "https://dunesday.ca/assets/poster-four-panel.png",
+              "description": "Four-panel cinematic panoramic composition celebrating Dune: Part Three and Avengers: Doomsday colliding on December 18, 2026. 300 GSM luxury combed cotton with screenprinted archival pigments.",
+              "brand": { "@type": "Brand", "name": "Dunesday" },
+              "offers": [
+                {
+                  "@type": "Offer",
+                  "priceCurrency": "CAD",
+                  "price": "42.00",
+                  "priceValidUntil": "2027-12-31",
+                  "url": "https://dunesday.ca/#drops",
+                  "availability": "https://schema.org/InStock",
+                  "itemCondition": "https://schema.org/NewCondition",
+                  "areaServed": "CA"
+                },
+                {
+                  "@type": "Offer",
+                  "priceCurrency": "USD",
+                  "price": "31.00",
+                  "priceValidUntil": "2027-12-31",
+                  "url": "https://dunesday.ca/#drops",
+                  "availability": "https://schema.org/InStock",
+                  "itemCondition": "https://schema.org/NewCondition",
+                  "areaServed": "US"
+                }
+              ]
+            },
+            {
+              "@type": "Product",
+              "@id": "https://dunesday.ca/#product-p2",
+              "name": "Heroes Across the Sands Collector Tee",
+              "image": "https://dunesday.ca/assets/heroes-across-sands.png",
+              "description": "Paul Atreides and Doctor Doom facing off across the Arrakis spice dunes under a fractured multiversal aurora. 300 GSM heavyweight French Terry blend.",
+              "brand": { "@type": "Brand", "name": "Dunesday" },
+              "offers": [
+                {
+                  "@type": "Offer",
+                  "priceCurrency": "CAD",
+                  "price": "46.00",
+                  "priceValidUntil": "2027-12-31",
+                  "url": "https://dunesday.ca/#drops",
+                  "availability": "https://schema.org/InStock",
+                  "itemCondition": "https://schema.org/NewCondition",
+                  "areaServed": "CA"
+                },
+                {
+                  "@type": "Offer",
+                  "priceCurrency": "USD",
+                  "price": "34.00",
+                  "priceValidUntil": "2027-12-31",
+                  "url": "https://dunesday.ca/#drops",
+                  "availability": "https://schema.org/InStock",
+                  "itemCondition": "https://schema.org/NewCondition",
+                  "areaServed": "US"
+                }
+              ]
+            },
+            {
+              "@type": "Product",
+              "@id": "https://dunesday.ca/#product-p3",
+              "name": "Dunesday Commemorative Duo Graphic Tee",
+              "image": "https://dunesday.ca/assets/duneday-2.png",
+              "description": "The official Dunesday December 18 2026 typography emblem over Arrakis spice storm and Doom's Latverian energy grid. 300 GSM luxury combed cotton.",
+              "brand": { "@type": "Brand", "name": "Dunesday" },
+              "offers": [
+                {
+                  "@type": "Offer",
+                  "priceCurrency": "CAD",
+                  "price": "42.00",
+                  "priceValidUntil": "2027-12-31",
+                  "url": "https://dunesday.ca/#drops",
+                  "availability": "https://schema.org/InStock",
+                  "itemCondition": "https://schema.org/NewCondition",
+                  "areaServed": "CA"
+                },
+                {
+                  "@type": "Offer",
+                  "priceCurrency": "USD",
+                  "price": "31.00",
+                  "priceValidUntil": "2027-12-31",
+                  "url": "https://dunesday.ca/#drops",
+                  "availability": "https://schema.org/InStock",
+                  "itemCondition": "https://schema.org/NewCondition",
+                  "areaServed": "US"
+                }
+              ]
+            },
+            {
+              "@type": "Product",
+              "@id": "https://dunesday.ca/#product-p4",
+              "name": "Avengers × Dune Incursion Oversized Tee",
+              "image": "https://dunesday.ca/assets/avengers-x-dune.png",
+              "description": "Doctor Doom standing atop the broken dunes with Shai-Hulud rising through multiversal lightning. 300 GSM heavyweight luxury drop-shoulder cut.",
+              "brand": { "@type": "Brand", "name": "Dunesday" },
+              "offers": [
+                {
+                  "@type": "Offer",
+                  "priceCurrency": "CAD",
+                  "price": "48.00",
+                  "priceValidUntil": "2027-12-31",
+                  "url": "https://dunesday.ca/#drops",
+                  "availability": "https://schema.org/InStock",
+                  "itemCondition": "https://schema.org/NewCondition",
+                  "areaServed": "CA"
+                },
+                {
+                  "@type": "Offer",
+                  "priceCurrency": "USD",
+                  "price": "36.00",
+                  "priceValidUntil": "2027-12-31",
+                  "url": "https://dunesday.ca/#drops",
+                  "availability": "https://schema.org/InStock",
+                  "itemCondition": "https://schema.org/NewCondition",
+                  "areaServed": "US"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://dunesday.ca/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Dunesday?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dunesday refers to December 18, 2026, the historic day when Denis Villeneuve's Dune: Part Three (Dune Messiah) and Marvel Studios' Avengers: Doomsday premiere in cinemas worldwide simultaneously. Dunesday.ca is the official commemorative merchandise store offering limited-run luxury streetwear inspired by both legendary cinematic universes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What garment quality and materials are used for Dunesday merch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every Dunesday piece is crafted from heavyweight 300 GSM combed cotton with reinforced double-needle stitching, enzyme-washed for ultra-soft hand feel, and screenprinted with high-density archival pigments that resist fading."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are Dunesday's shipping policies for Canada and the US?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We provide complimentary free expedited shipping across North America (both Canada and the United States) on all orders over $50 CAD / $50 USD. Orders ship insured with real-time tracking from our North American distribution hubs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does currency conversion work on Dunesday.ca?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dunesday.ca features instant multi-currency support (CAD $ and USD $). Canadian customers check out in Canadian Dollars with domestic shipping, while US customers check out in US Dollars with domestic tracking."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Typography: Cinzel Decorative, Cinzel, Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <style>
+    /* ==========================================================================
+       DESIGN TOKENS: DUNE PART 3 × AVENGERS DOOMSDAY (DUNESDAY PALETTE)
+       ========================================================================== */
+    :root {
+      /* Inky Obsidian & Deep Castle Doom Carbon */
+      --bg-black: #040508;
+      --bg-charcoal: #080b11;
+      --bg-slate: #0e131d;
+      --bg-card: rgba(11, 15, 23, 0.94);
+
+      /* Doctor Doom / Latverian Emerald Luminescence */
+      --doom-emerald: #059669;
+      --doom-bright: #10b981;
+      --doom-deep: #022c22;
+      --doom-glow: rgba(16, 185, 129, 0.45);
+      --doom-border: rgba(16, 185, 129, 0.35);
+
+      /* Arrakis Desert Spice & Antique Royal Gold */
+      --spice-amber: #d97706;
+      --spice-gold: #f59e0b;
+      --gold-primary: #d4af37;
+      --gold-bright: #f5d77f;
+      --gold-dim: #927228;
+      --gold-glow: rgba(245, 158, 11, 0.35);
+
+      /* Prescience Blue & Multiversal Rift */
+      --spice-blue: #00e5ff;
+      --spice-blue-glow: rgba(0, 229, 255, 0.4);
+
+      /* Typography & Off-White Silk */
+      --cream: #f4efe4;
+      --cream-dim: #9b9589;
+
+      /* Gradients */
+      --gold-gradient: linear-gradient(135deg, #fceda6 0%, #d4af37 50%, #907020 100%);
+      --doom-gradient: linear-gradient(135deg, #6ee7b7 0%, #10b981 50%, #047857 100%);
+      --collide-gradient: linear-gradient(135deg, #f5d77f 0%, #10b981 50%, #00e5ff 100%);
+
+      --border-gold: 1px solid rgba(212, 175, 55, 0.35);
+      --border-doom: 1px solid rgba(16, 185, 129, 0.4);
+
+      --font-display: 'Cinzel Decorative', serif;
+      --font-serif: 'Cinzel', Georgia, serif;
+      --font-mono: 'Space Mono', monospace;
+
+      --transition: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg-black);
+      color: var(--cream);
+      font-family: var(--font-serif);
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body {
+      background: radial-gradient(circle at 50% 0%, #03251e 0%, var(--bg-black) 65%);
+      position: relative;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Film Grain Simulation */
+    .film-grain {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0.038;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-black);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #132b24;
+      border: 1px solid var(--doom-emerald);
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--doom-emerald);
+    }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Decorative Frames */
+    .deco-frame {
+      position: relative;
+    }
+    .deco-frame::before,
+    .deco-frame::after {
+      content: '';
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      border: 1px solid var(--gold-bright);
+      pointer-events: none;
+    }
+    .deco-frame::before { top: -2px; left: -2px; border-right: none; border-bottom: none; }
+    .deco-frame::after { bottom: -2px; right: -2px; border-left: none; border-top: none; }
+
+    .gold-gradient-text {
+      background: var(--gold-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+
+    .doom-gradient-text {
+      background: var(--doom-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+
+    .collide-gradient-text {
+      background: var(--collide-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+
+    /* ==========================================================================
+       TOP GLOBAL STICKY ANNOUNCEMENT BAR
+       ========================================================================== */
+    .global-announcement-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 10000;
+      background: rgba(4, 7, 10, 0.96);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 0.38rem 1rem;
+      text-align: center;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.8), 0 0 15px rgba(16, 185, 129, 0.15);
+    }
+    .global-announcement-bar .banner-inner {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+    .global-announcement-bar .banner-diamond {
+      color: var(--doom-bright);
+      font-size: 0.65rem;
+      text-shadow: 0 0 8px var(--doom-glow);
+    }
+    .global-announcement-bar .banner-text {
+      font-family: var(--font-mono);
+      font-size: clamp(0.62rem, 1.25vw, 0.74rem);
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      font-weight: 600;
+    }
+
+    /* Product Sticky Banner */
+    .product-sticky-banner {
+      position: fixed;
+      top: 28px;
+      left: 0;
+      width: 100%;
+      z-index: 9998;
+      background: rgba(6, 9, 14, 0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--gold-primary);
+      box-shadow: 0 4px 25px rgba(0, 0, 0, 0.92), 0 0 15px rgba(212, 175, 55, 0.25);
+      padding: 0.42rem 1rem;
+      text-align: center;
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease;
+    }
+    .product-sticky-banner.is-visible {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .product-sticky-banner .banner-inner {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.8rem;
+    }
+    .product-sticky-banner .banner-diamond {
+      color: var(--doom-bright);
+      font-size: 0.68rem;
+      text-shadow: 0 0 8px var(--doom-glow);
+    }
+    .product-sticky-banner .banner-text {
+      font-family: var(--font-mono);
+      font-size: clamp(0.65rem, 1.35vw, 0.78rem);
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       1. HERO SECTION: UNOBSTRUCTED HIGH-FIDELITY 3D DOOMSDAY THRONE ROOM
+       ========================================================================== */
+    .hero-section {
+      position: relative;
+      height: 100vh;
+      height: 100dvh;
+      min-height: 700px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      overflow: hidden;
+      padding: 3.2rem 1.25rem 2rem;
+      touch-action: pan-y;
+    }
+
+    #hero-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+    }
+
+    .hero-vignette {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background: radial-gradient(circle at 50% 50%, rgba(4, 5, 8, 0.0) 0%, rgba(4, 5, 8, 0.4) 65%, var(--bg-black) 98%),
+                  linear-gradient(180deg, rgba(16, 185, 129, 0.12) 0%, transparent 35%, rgba(4, 5, 8, 0.85) 90%, var(--bg-black) 100%);
+    }
+
+    /* Top: Clean Emblem + Title + Tagline Badge */
+    .hero-top-bar {
+      position: relative;
+      z-index: 3;
+      text-align: center;
+      margin-top: 0.5rem;
+    }
+
+    .hero-logo-patch {
+      width: 240px;
+      max-width: 65vw;
+      margin: 0 auto 1.1rem;
+      border: 2px solid var(--gold-primary);
+      box-shadow: 0 0 35px rgba(16, 185, 129, 0.4), 0 0 50px rgba(212, 175, 55, 0.35);
+      overflow: hidden;
+      background: #000;
+      transition: transform var(--transition), box-shadow var(--transition);
+      cursor: pointer;
+    }
+    .hero-logo-patch:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 45px var(--doom-bright), 0 0 65px var(--gold-bright);
+    }
+    .hero-logo-patch img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .hero-tagline-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.45rem 1.6rem;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      background: rgba(8, 11, 17, 0.82);
+      box-shadow: 0 0 30px rgba(16, 185, 129, 0.25);
+    }
+    .hero-tagline {
+      font-family: var(--font-mono);
+      font-size: clamp(0.72rem, 1.3vw, 0.9rem);
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+    }
+    .hero-tagline-pill {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      background: var(--doom-deep);
+      color: var(--doom-bright);
+      border: 1px solid var(--doom-emerald);
+      padding: 0.12rem 0.55rem;
+      letter-spacing: 0.18em;
+    }
+
+    /* Bottom: Sub-line & Scroll CTA (Center is 100% Unobstructed) */
+    .hero-bottom-bar {
+      position: relative;
+      z-index: 3;
+      text-align: center;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero-sub {
+      font-family: var(--font-serif);
+      font-size: clamp(0.85rem, 1.5vw, 1.15rem);
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--cream-dim);
+      margin-bottom: 1.1rem;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.9);
+    }
+
+    .hero-scroll-btn {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--cream-dim);
+      text-decoration: none;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      padding: 0.65rem 1.8rem;
+      background: rgba(9, 12, 18, 0.78);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      transition: all var(--transition);
+      box-shadow: 0 0 25px rgba(0,0,0,0.8);
+    }
+    .hero-scroll-btn:hover {
+      color: var(--gold-bright);
+      border-color: var(--doom-bright);
+      transform: translateY(-3px);
+      box-shadow: 0 0 35px var(--doom-glow);
+    }
+    .scroll-arrow {
+      color: var(--doom-bright);
+      animation: floatArrow 1.8s ease-in-out infinite;
+    }
+
+    @keyframes floatArrow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(5px); }
+    }
+    @keyframes blinkDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.2; }
+    }
+
+    /* ==========================================================================
+       2. ACTIVE DROPS SHOWCASE (The Merch Storefront)
+       ========================================================================== */
+    .showcase-section {
+      position: relative;
+      padding: 6.5rem 0 5.5rem;
+      background: linear-gradient(180deg, var(--bg-black) 0%, var(--bg-charcoal) 25%, var(--bg-slate) 70%, var(--bg-black) 100%);
+      border-top: 1px solid rgba(16, 185, 129, 0.3);
+      overflow: hidden;
+    }
+
+    #drops-bg-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.4;
+    }
+
+    .showcase-container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .showcase-title-row {
+      text-align: center;
+      max-width: 820px;
+      margin: 0 auto 3.5rem;
+    }
+    .showcase-badge {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--doom-bright);
+      border: 1px solid var(--doom-border);
+      background: rgba(5, 150, 105, 0.1);
+      padding: 0.35rem 1.25rem;
+      margin-bottom: 1.2rem;
+    }
+    .showcase-heading {
+      font-family: var(--font-display);
+      font-size: clamp(1.9rem, 4.2vw, 3.4rem);
+      letter-spacing: 0.12em;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+    .showcase-subheading {
+      font-family: var(--font-serif);
+      font-size: clamp(0.92rem, 1.5vw, 1.15rem);
+      line-height: 1.7;
+      color: var(--cream-dim);
+      letter-spacing: 0.03em;
+    }
+
+    /* Currency Switcher Bar */
+    .store-controls-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+      padding: 0.9rem 1.4rem;
+      background: rgba(8, 12, 19, 0.85);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+    }
+    .controls-label {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--cream-dim);
+    }
+    .currency-switch-group {
+      display: inline-flex;
+      gap: 0.4rem;
+      background: #05070a;
+      padding: 0.25rem;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+    .currency-btn {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      padding: 0.45rem 1.1rem;
+      background: transparent;
+      border: none;
+      color: var(--cream-dim);
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+    .currency-btn.active {
+      background: var(--doom-emerald);
+      color: #fff;
+      box-shadow: 0 0 15px var(--doom-glow);
+    }
+
+    /* Drops Grid */
+    .drops-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 2.2rem;
+    }
+
+    /* Product Card */
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      box-shadow: 0 15px 45px rgba(0,0,0,0.85);
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+      position: relative;
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--doom-bright);
+      box-shadow: 0 20px 55px rgba(0,0,0,0.95), 0 0 35px var(--doom-glow);
+    }
+
+    /* View Switcher Tabs inside Card (Mockup / Art Print / Zoom) */
+    .card-view-tabs {
+      display: flex;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+      background: #06090e;
+    }
+    .card-view-tab {
+      flex: 1;
+      padding: 0.6rem 0.4rem;
+      background: transparent;
+      border: none;
+      color: var(--cream-dim);
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: all var(--transition);
+    }
+    .card-view-tab.active {
+      color: var(--gold-bright);
+      border-bottom-color: var(--doom-bright);
+      background: rgba(16, 185, 129, 0.08);
+    }
+
+    /* Card Media Box */
+    .card-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: #030407;
+      overflow: hidden;
+    }
+    .card-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 0.3s ease, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-img.active {
+      opacity: 1;
+    }
+    .product-card:hover .card-img.active {
+      transform: scale(1.04);
+    }
+
+    .card-badge-box {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .card-badge {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.65rem;
+      background: rgba(4, 7, 10, 0.88);
+      border: 1px solid var(--doom-emerald);
+      color: var(--doom-bright);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.8);
+    }
+    .card-badge.gold {
+      border-color: var(--gold-primary);
+      color: var(--gold-bright);
+    }
+
+    /* Card Details */
+    .card-body {
+      padding: 1.6rem 1.4rem 1.4rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    .card-edition {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--doom-bright);
+      margin-bottom: 0.5rem;
+    }
+    .card-title {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      letter-spacing: 0.05em;
+      line-height: 1.3;
+      margin-bottom: 0.75rem;
+      color: var(--cream);
+    }
+    .card-desc {
+      font-family: var(--font-serif);
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: var(--cream-dim);
+      margin-bottom: 1.2rem;
+      flex-grow: 1;
+    }
+    .card-specs {
+      display: flex;
+      gap: 0.8rem;
+      margin-bottom: 1.4rem;
+      padding-top: 0.8rem;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    .spec-item {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.12em;
+      color: var(--gold-bright);
+    }
+
+    /* Card Action Footer */
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.9rem;
+      margin-top: auto;
+    }
+    .card-price-box {
+      display: flex;
+      flex-direction: column;
+    }
+    .price-label {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.2em;
+      color: var(--cream-dim);
+      text-transform: uppercase;
+    }
+    .card-price {
+      font-family: var(--font-mono);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--gold-bright);
+    }
+
+    .btn-buy {
+      flex: 1;
+      padding: 0.8rem 1rem;
+      background: var(--doom-deep);
+      border: 1px solid var(--doom-emerald);
+      color: #fff;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all var(--transition);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      box-shadow: 0 0 15px rgba(16, 185, 129, 0.2);
+    }
+    .btn-buy:hover {
+      background: var(--doom-bright);
+      color: #000;
+      font-weight: 700;
+      box-shadow: 0 0 25px var(--doom-glow);
+    }
+
+    /* ==========================================================================
+       3. COMMEMORATIVE STORY & CLASH ARCHIVE (Editorial Dossier)
+       ========================================================================== */
+    .dossier-section {
+      position: relative;
+      padding: 6.5rem 0;
+      background: var(--bg-black);
+      border-top: 1px solid rgba(212, 175, 55, 0.25);
+    }
+    .dossier-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+    .dossier-text-col h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 3.6vw, 2.8rem);
+      letter-spacing: 0.12em;
+      line-height: 1.2;
+      margin-bottom: 1.4rem;
+    }
+    .dossier-p {
+      font-family: var(--font-serif);
+      font-size: clamp(0.92rem, 1.4vw, 1.05rem);
+      line-height: 1.8;
+      color: var(--cream-dim);
+      margin-bottom: 1.25rem;
+    }
+    .dossier-p strong {
+      color: var(--gold-bright);
+    }
+    .dossier-p em {
+      color: var(--doom-bright);
+      font-style: normal;
+    }
+    .dossier-media-col {
+      position: relative;
+    }
+    .dossier-poster-wrap {
+      border: 2px solid var(--gold-primary);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.95), 0 0 45px var(--doom-glow);
+      overflow: hidden;
+      background: #020306;
+    }
+    .dossier-poster-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .dossier-poster-wrap:hover img {
+      transform: scale(1.03);
+    }
+
+    /* ==========================================================================
+       4. FAQ & BRAND ARCHITECTURE ACCORDION
+       ========================================================================== */
+    .faq-section {
+      padding: 6rem 0;
+      background: var(--bg-charcoal);
+      border-top: 1px solid rgba(16, 185, 129, 0.25);
+    }
+    .faq-title-row {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 3.5rem;
+    }
+    .faq-heading {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      letter-spacing: 0.12em;
+      margin-bottom: 0.8rem;
+    }
+    .faq-container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .faq-item {
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      background: var(--bg-card);
+      margin-bottom: 1.2rem;
+      transition: border-color var(--transition);
+    }
+    .faq-item:hover {
+      border-color: var(--doom-bright);
+    }
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      padding: 1.3rem 1.6rem;
+      background: transparent;
+      border: none;
+      color: var(--cream);
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .faq-toggle-icon {
+      font-family: var(--font-mono);
+      color: var(--doom-bright);
+      font-size: 1.2rem;
+      transition: transform 0.3s ease;
+    }
+    .faq-item.open .faq-toggle-icon {
+      transform: rotate(45deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1), padding 0.3s ease;
+      padding: 0 1.6rem;
+      color: var(--cream-dim);
+      font-family: var(--font-serif);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+    .faq-item.open .faq-answer {
+      max-height: 300px;
+      padding: 0 1.6rem 1.4rem;
+    }
+
+    /* ==========================================================================
+       5. FOOTER
+       ========================================================================== */
+    .site-footer {
+      background: #020306;
+      border-top: 1px solid rgba(212, 175, 55, 0.3);
+      padding: 4.5rem 0 3rem;
+      position: relative;
+    }
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1.6rem;
+    }
+    .footer-logo {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      border: 1px solid var(--doom-emerald);
+      overflow: hidden;
+      box-shadow: 0 0 25px var(--doom-glow);
+    }
+    .footer-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .footer-title {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      letter-spacing: 0.22em;
+    }
+    .footer-legal {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      color: var(--cream-dim);
+      max-width: 680px;
+      line-height: 1.7;
+    }
+    .footer-copy {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      color: #64748b;
+      margin-top: 1rem;
+    }
+
+    /* ==========================================================================
+       6. SLIDE-OUT CART DRAWER & MODAL
+       ========================================================================== */
+    .cart-drawer-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.75);
+      backdrop-filter: blur(8px);
+      z-index: 100000;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s ease;
+    }
+    .cart-drawer-overlay.is-active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 420px;
+      max-width: 90vw;
+      height: 100vh;
+      background: #070a10;
+      border-left: 1px solid var(--gold-primary);
+      box-shadow: -10px 0 50px rgba(0,0,0,0.9);
+      z-index: 100001;
+      transform: translateX(100%);
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+    }
+    .cart-drawer.is-active {
+      transform: translateX(0);
+    }
+    .cart-header {
+      padding: 1.4rem;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .cart-title {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      letter-spacing: 0.15em;
+      color: var(--gold-bright);
+    }
+    .cart-close-btn {
+      background: transparent;
+      border: none;
+      color: var(--cream-dim);
+      font-family: var(--font-mono);
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: color var(--transition);
+    }
+    .cart-close-btn:hover {
+      color: #fff;
+    }
+    .cart-items-wrap {
+      flex: 1;
+      overflow-y: auto;
+      padding: 1.4rem;
+    }
+    .cart-item {
+      display: flex;
+      gap: 1rem;
+      padding-bottom: 1.2rem;
+      margin-bottom: 1.2rem;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .cart-item-thumb {
+      width: 72px;
+      height: 72px;
+      object-fit: cover;
+      border: 1px solid var(--gold-primary);
+    }
+    .cart-item-info {
+      flex: 1;
+    }
+    .cart-item-name {
+      font-family: var(--font-serif);
+      font-size: 0.92rem;
+      color: var(--cream);
+      margin-bottom: 0.3rem;
+    }
+    .cart-item-price {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: var(--gold-bright);
+    }
+    .cart-footer {
+      padding: 1.4rem;
+      border-top: 1px solid rgba(212, 175, 55, 0.25);
+      background: #05070c;
+    }
+    .cart-subtotal-row {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+      color: var(--cream);
+    }
+    .btn-checkout {
+      width: 100%;
+      padding: 0.9rem;
+      background: var(--doom-bright);
+      border: none;
+      color: #000;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      letter-spacing: 0.2em;
+      font-weight: 700;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all var(--transition);
+      box-shadow: 0 0 25px var(--doom-glow);
+    }
+    .btn-checkout:hover {
+      background: #fff;
+      box-shadow: 0 0 35px #fff;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 900px) {
+      .dossier-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+      .hero-section {
+        padding-top: 3.8rem;
+        padding-bottom: 1.5rem;
+      }
+      .hero-logo-patch {
+        width: 190px;
+        margin-bottom: 0.8rem;
+      }
+    }
+    @media (max-width: 600px) {
+      .drops-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-tagline-box {
+        flex-direction: column;
+        gap: 0.4rem;
+        padding: 0.4rem 1rem;
+      }
+      .card-specs {
+        flex-direction: column;
+        gap: 0.3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Film Grain Overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Global Announcement Bar -->
+  <header class="global-announcement-bar" role="banner">
+    <div class="banner-inner">
+      <span class="banner-diamond" aria-hidden="true">✦</span>
+      <span class="banner-text">DUNESDAY • DECEMBER 18, 2026 • 2 WORLDS COLLIDE • COMPLIMENTARY SHIPPING OVER $50</span>
+      <span class="banner-diamond" aria-hidden="true">✦</span>
+    </div>
+  </header>
+
+  <!-- Product Sticky Banner (appears on scroll into drops) -->
+  <aside class="product-sticky-banner" id="sticky-banner" aria-label="Quick Navigation">
+    <div class="banner-inner">
+      <span class="banner-diamond" aria-hidden="true">✦</span>
+      <span class="banner-text">DUNESDAY • DECEMBER 18, 2026 • 2 WORLDS COLLIDE • FREE NORTH AMERICAN SHIPPING ON ORDERS $50+</span>
+      <span class="banner-diamond" aria-hidden="true">✦</span>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       1. HERO SECTION: 3D DOOMSDAY THRONE ROOM (MAIN FEATURE - UNOBSTRUCTED)
+       ========================================================================== -->
+  <section class="hero-section" id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-vignette" aria-hidden="true"></div>
+
+    <!-- Top: Official Emblem & Tagline Badge -->
+    <div class="hero-top-bar">
+      <div class="hero-logo-patch deco-frame" title="DUNESDAY.CA Official Emblem">
+        <picture>
+          <source srcset="assets/logo-dunesday.webp" type="image/webp">
+          <img src="assets/logo-dunesday.jpg" alt="DUNESDAY Official Emblem">
+        </picture>
+      </div>
+
+      <div class="hero-tagline-box deco-frame">
+        <span class="hero-tagline">TWO WORLDS COLLIDE</span>
+        <span class="hero-tagline-pill">DECEMBER 18, 2026</span>
+      </div>
+    </div>
+
+    <!-- Center is 100% Unobstructed to showcase the 3D Doomsday Throne Room -->
+
+    <!-- Bottom: Sub-line & Scroll CTA -->
+    <div class="hero-bottom-bar">
+      <p class="hero-sub">COMMEMORATIVE DROPS • DEC 18, 2026</p>
+      <a href="#drops" class="hero-scroll-btn deco-frame" aria-label="Scroll to Commemorative Drops">
+        <span>ENTER THE MERCH VAULT</span>
+        <span class="scroll-arrow">▼</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       2. ACTIVE DROPS SHOWCASE (The Merch Store)
+       ========================================================================== -->
+  <section class="showcase-section" id="drops">
+    <!-- Dynamic Three.js Particle Field Canvas -->
+    <canvas id="drops-bg-canvas"></canvas>
+
+    <div class="container showcase-container">
+      <div class="showcase-title-row">
+        <div class="showcase-badge">COMMEMORATIVE COMMERCE • STRICTLY LIMITED RUN</div>
+        <h2 class="showcase-heading collide-gradient-text">THE OFFICIAL DUNESDAY DROPS</h2>
+        <p class="showcase-subheading">
+          Dual-universe archival apparel commemorating Dune: Part Three meets Avengers: Doomsday. 300 GSM heavyweight combed cotton, custom screenprinted in North America.
+        </p>
+      </div>
+
+      <!-- Currency Switcher Bar -->
+      <div class="store-controls-bar deco-frame">
+        <div class="controls-label">
+          <span style="color: var(--doom-bright); margin-right: 0.5rem;">✦</span>
+          <span>CURRENCY SELECTOR:</span>
+        </div>
+        <div class="currency-switch-group">
+          <button class="currency-btn active" id="btn-cad" onclick="switchCurrency('CAD')">CAD ($)</button>
+          <button class="currency-btn" id="btn-usd" onclick="switchCurrency('USD')">USD ($)</button>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="drops-grid">
+
+        <!-- Product 1 -->
+        <article class="product-card deco-frame" data-id="p1" data-cad="42.00" data-usd="31.00">
+          <div class="card-view-tabs">
+            <button class="card-view-tab active" onclick="switchView('p1', 'mockup')">TEE MOCKUP</button>
+            <button class="card-view-tab" onclick="switchView('p1', 'art')">POSTER ART</button>
+            <button class="card-view-tab" onclick="switchView('p1', 'detail')">CINEMATIC ZOOM</button>
+          </div>
+          <div class="card-media">
+            <div class="card-badge-box">
+              <span class="card-badge gold">DROP 01 • COLLISION</span>
+              <span class="card-badge">300 GSM COTTON</span>
+            </div>
+            <img class="card-img active" id="p1-mockup" src="assets/mockup-p1.webp" alt="The Dual Clash Four-Panel Heavyweight Tee Mockup">
+            <img class="card-img" id="p1-art" src="assets/art-p1.webp" alt="The Dual Clash Four-Panel Poster Art">
+            <img class="card-img" id="p1-detail" src="assets/detail-p1.webp" alt="The Dual Clash Four-Panel Detail Zoom">
+          </div>
+          <div class="card-body">
+            <div class="card-edition">LIMITED EDITION • 1 OF 500</div>
+            <h3 class="card-title">The Dual Clash Four-Panel Heavyweight Tee</h3>
+            <p class="card-desc">
+              Four-panel widescreen panoramic composition capturing the simultaneous collision of Dune: Part Three and Avengers: Doomsday on December 18, 2026.
+            </p>
+            <div class="card-specs">
+              <span class="spec-item">300 GSM HEAVYWEIGHT</span>
+              <span class="spec-item">ARCHIVAL SCREENPRINT</span>
+              <span class="spec-item">PRE-SHRUNK</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price-box">
+                <span class="price-label">PRICE</span>
+                <span class="card-price" id="p1-price">$42.00 CAD</span>
+              </div>
+              <button class="btn-buy" onclick="addToCart('The Dual Clash Four-Panel Heavyweight Tee', 'p1')">
+                <span>ADD TO CART</span>
+                <span>→</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card deco-frame" data-id="p2" data-cad="46.00" data-usd="34.00">
+          <div class="card-view-tabs">
+            <button class="card-view-tab active" onclick="switchView('p2', 'mockup')">TEE MOCKUP</button>
+            <button class="card-view-tab" onclick="switchView('p2', 'art')">POSTER ART</button>
+            <button class="card-view-tab" onclick="switchView('p2', 'detail')">CINEMATIC ZOOM</button>
+          </div>
+          <div class="card-media">
+            <div class="card-badge-box">
+              <span class="card-badge gold">DROP 02 • SANDS</span>
+              <span class="card-badge">300 GSM TERRY</span>
+            </div>
+            <img class="card-img active" id="p2-mockup" src="assets/mockup-p2.webp" alt="Heroes Across the Sands Collector Tee Mockup">
+            <img class="card-img" id="p2-art" src="assets/art-p2.webp" alt="Heroes Across the Sands Poster Art">
+            <img class="card-img" id="p2-detail" src="assets/detail-p2.webp" alt="Heroes Across the Sands Detail Zoom">
+          </div>
+          <div class="card-body">
+            <div class="card-edition">LIMITED EDITION • 1 OF 350</div>
+            <h3 class="card-title">Heroes Across the Sands Collector Tee</h3>
+            <p class="card-desc">
+              Paul Atreides and Doctor Doom facing off across the Arrakis spice dunes beneath a fractured multiversal aurora.
+            </p>
+            <div class="card-specs">
+              <span class="spec-item">300 GSM HEAVYWEIGHT</span>
+              <span class="spec-item">FRENCH TERRY</span>
+              <span class="spec-item">EMERALD ACCENTS</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price-box">
+                <span class="price-label">PRICE</span>
+                <span class="card-price" id="p2-price">$46.00 CAD</span>
+              </div>
+              <button class="btn-buy" onclick="addToCart('Heroes Across the Sands Collector Tee', 'p2')">
+                <span>ADD TO CART</span>
+                <span>→</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card deco-frame" data-id="p3" data-cad="42.00" data-usd="31.00">
+          <div class="card-view-tabs">
+            <button class="card-view-tab active" onclick="switchView('p3', 'mockup')">TEE MOCKUP</button>
+            <button class="card-view-tab" onclick="switchView('p3', 'art')">POSTER ART</button>
+            <button class="card-view-tab" onclick="switchView('p3', 'detail')">CINEMATIC ZOOM</button>
+          </div>
+          <div class="card-media">
+            <div class="card-badge-box">
+              <span class="card-badge gold">DROP 03 • TYPOGRAPHY</span>
+              <span class="card-badge">300 GSM COTTON</span>
+            </div>
+            <img class="card-img active" id="p3-mockup" src="assets/mockup-p3.webp" alt="Dunesday Commemorative Duo Graphic Tee Mockup">
+            <img class="card-img" id="p3-art" src="assets/art-p3.webp" alt="Dunesday Commemorative Duo Poster Art">
+            <img class="card-img" id="p3-detail" src="assets/detail-p3.webp" alt="Dunesday Commemorative Duo Detail Zoom">
+          </div>
+          <div class="card-body">
+            <div class="card-edition">LIMITED EDITION • 1 OF 400</div>
+            <h3 class="card-title">Dunesday Commemorative Duo Graphic Tee</h3>
+            <p class="card-desc">
+              The official Dunesday December 18 2026 typography emblem rendered over an atmospheric Arrakis spice storm and Latverian energy grid.
+            </p>
+            <div class="card-specs">
+              <span class="spec-item">300 GSM COMBED COTTON</span>
+              <span class="spec-item">METALLIC FOIL PRINT</span>
+              <span class="spec-item">RIBBED COLLAR</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price-box">
+                <span class="price-label">PRICE</span>
+                <span class="card-price" id="p3-price">$42.00 CAD</span>
+              </div>
+              <button class="btn-buy" onclick="addToCart('Dunesday Commemorative Duo Graphic Tee', 'p3')">
+                <span>ADD TO CART</span>
+                <span>→</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card deco-frame" data-id="p4" data-cad="48.00" data-usd="36.00">
+          <div class="card-view-tabs">
+            <button class="card-view-tab active" onclick="switchView('p4', 'mockup')">TEE MOCKUP</button>
+            <button class="card-view-tab" onclick="switchView('p4', 'art')">POSTER ART</button>
+            <button class="card-view-tab" onclick="switchView('p4', 'detail')">CINEMATIC ZOOM</button>
+          </div>
+          <div class="card-media">
+            <div class="card-badge-box">
+              <span class="card-badge gold">DROP 04 • INCURSION</span>
+              <span class="card-badge">OVERSIZED 300 GSM</span>
+            </div>
+            <img class="card-img active" id="p4-mockup" src="assets/mockup-p4.webp" alt="Avengers × Dune Incursion Oversized Tee Mockup">
+            <img class="card-img" id="p4-art" src="assets/art-p4.webp" alt="Avengers × Dune Incursion Poster Art">
+            <img class="card-img" id="p4-detail" src="assets/detail-p4.webp" alt="Avengers × Dune Incursion Detail Zoom">
+          </div>
+          <div class="card-body">
+            <div class="card-edition">LIMITED EDITION • 1 OF 300</div>
+            <h3 class="card-title">Avengers × Dune Incursion Oversized Tee</h3>
+            <p class="card-desc">
+              Doctor Doom standing atop the broken dunes of Arrakis with Shai-Hulud breaching the deep sand under multiversal emerald lightning.
+            </p>
+            <div class="card-specs">
+              <span class="spec-item">300 GSM HEAVYWEIGHT</span>
+              <span class="spec-item">DROP-SHOULDER CUT</span>
+              <span class="spec-item">HIGH-DENSITY PRINT</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price-box">
+                <span class="price-label">PRICE</span>
+                <span class="card-price" id="p4-price">$48.00 CAD</span>
+              </div>
+              <button class="btn-buy" onclick="addToCart('Avengers × Dune Incursion Oversized Tee', 'p4')">
+                <span>ADD TO CART</span>
+                <span>→</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3. COMMEMORATIVE STORY & CLASH ARCHIVE (Editorial Dossier)
+       ========================================================================== -->
+  <section class="dossier-section" id="dossier">
+    <div class="container">
+      <div class="dossier-grid">
+        <div class="dossier-text-col">
+          <div class="showcase-badge">THE CULTURAL PHENOMENON</div>
+          <h2 class="collide-gradient-text">TWO WORLDS COLLIDE ON DECEMBER 18, 2026</h2>
+          <p class="dossier-p">
+            On December 18, 2026, cinema witnesses a cosmic convergence. Warner Bros.' <strong>Dune: Part Three (Dune Messiah)</strong>, helmed by Denis Villeneuve, and Marvel Studios' <em>Avengers: Doomsday</em> arrive in theaters on the exact same date.
+          </p>
+          <p class="dossier-p">
+            Dubbed <strong>DUNESDAY</strong> by film enthusiasts worldwide, this dual release echoes legendary cinematic box-office standoffs, elevating two sci-fi and comic book titans onto one shared pedestal.
+          </p>
+          <p class="dossier-p">
+            <strong>Dunesday.ca</strong> creates strictly limited commemorative apparel engineered for purists of both worlds. Every garment is crafted from custom-milled 300 GSM cotton, honoring Denis Villeneuve’s desert epic and the Latverian reign of Doctor Doom.
+          </p>
+        </div>
+        <div class="dossier-media-col">
+          <div class="dossier-poster-wrap deco-frame">
+            <picture>
+              <source srcset="assets/poster-four-panel.webp" type="image/webp">
+              <img src="assets/poster-four-panel.png" alt="Dunesday Commemorative Artwork Poster" loading="lazy">
+            </picture>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. FAQ & BRAND ARCHITECTURE ACCORDION
+       ========================================================================== -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="faq-title-row">
+        <div class="showcase-badge">FREQUENTLY ASKED QUESTIONS</div>
+        <h2 class="faq-heading collide-gradient-text">THE DUNESDAY ARCHIVE PROTOCOL</h2>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-item deco-frame open">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>What is Dunesday?</span>
+            <span class="faq-toggle-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Dunesday celebrates December 18, 2026 — the historic simultaneous release of Dune: Part Three and Marvel Studios' Avengers: Doomsday. Dunesday.ca serves as the exclusive commemorative apparel atelier offering 300 GSM heavyweight graphic pieces marking the date.
+          </div>
+        </div>
+
+        <div class="faq-item deco-frame">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>What garment specifications and materials are used?</span>
+            <span class="faq-toggle-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Every Dunesday shirt features ultra-heavyweight 300 GSM combed cotton or heavyweight French Terry, pre-shrunk with reinforced collar bands and printed using long-lasting archival inks designed for longevity.
+          </div>
+        </div>
+
+        <div class="faq-item deco-frame">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>What are the shipping rates and delivery schedules?</span>
+            <span class="faq-toggle-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            We provide free shipping across Canada and the United States on all orders exceeding $50. All packages are insured and dispatched with door-to-door tracking.
+          </div>
+        </div>
+
+        <div class="faq-item deco-frame">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How does the currency converter work?</span>
+            <span class="faq-toggle-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Our store supports native checkout in both Canadian Dollars (CAD) and United States Dollars (USD). Simply click the currency toggle at the top of the collection to switch prices instantly.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. FOOTER
+       ========================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-content">
+      <div class="footer-logo">
+        <img src="assets/logo-dunesday.jpg" alt="Dunesday Atelier Seal">
+      </div>
+      <div class="footer-title collide-gradient-text">DUNESDAY • 12.18.26</div>
+      <p class="footer-legal">
+        Dunesday.ca is an independent celebratory tribute atelier owned by Bokhari & Co. and Shinobi Media. All commemorative apparel is designed as limited fan homages to the cinematic releases of December 18, 2026.
+      </p>
+      <div class="footer-copy">
+        © 2026 DUNESDAY ATELIER • ALL RIGHTS RESERVED • BOKHARI & CO.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="cart-drawer-overlay" id="cart-overlay" onclick="toggleCart(false)"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart">
+    <div class="cart-header">
+      <div class="cart-title">ARCHIVE VAULT (CART)</div>
+      <button class="cart-close-btn" onclick="toggleCart(false)" aria-label="Close Cart">✕</button>
+    </div>
+    <div class="cart-items-wrap" id="cart-items">
+      <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--cream-dim); text-align: center; margin-top: 2rem;">
+        Your archive vault is currently empty.
+      </p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-subtotal-row">
+        <span>SUBTOTAL:</span>
+        <span id="cart-subtotal">$0.00 CAD</span>
+      </div>
+      <button class="btn-checkout" onclick="alert('Proceeding to encrypted secure checkout.')">PROCEED TO CHECKOUT</button>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       JAVASCRIPT: INTERACTIVE THREE.JS SCENES & STORE COMMERCE LOGIC
+       ========================================================================== -->
+  <script>
+    /* ==========================================================================
+       1. STORE COMMERCE: MULTI-CURRENCY, VIEW SWITCHER & CART
+       ========================================================================== */
+    let currentCurrency = 'CAD';
+    const cart = [];
+
+    function switchCurrency(curr) {
+      currentCurrency = curr;
+      document.getElementById('btn-cad').classList.toggle('active', curr === 'CAD');
+      document.getElementById('btn-usd').classList.toggle('active', curr === 'USD');
+
+      document.querySelectorAll('.product-card').forEach(card => {
+        const id = card.getAttribute('data-id');
+        const cad = parseFloat(card.getAttribute('data-cad'));
+        const usd = parseFloat(card.getAttribute('data-usd'));
+        const priceEl = document.getElementById(id + '-price');
+        if (priceEl) {
+          priceEl.textContent = curr === 'CAD' ? '$' + cad.toFixed(2) + ' CAD' : '$' + usd.toFixed(2) + ' USD';
+        }
+      });
+      updateCartDrawer();
+    }
+
+    function switchView(productId, viewName) {
+      const card = document.querySelector('.product-card[data-id="' + productId + '"]');
+      if (!card) return;
+
+      card.querySelectorAll('.card-view-tab').forEach(tab => {
+        const isTarget = tab.textContent.toLowerCase().includes(viewName);
+        tab.classList.toggle('active', isTarget);
+      });
+
+      card.querySelectorAll('.card-img').forEach(img => {
+        img.classList.remove('active');
+      });
+
+      const activeImg = document.getElementById(productId + '-' + viewName);
+      if (activeImg) {
+        activeImg.classList.add('active');
+      }
+    }
+
+    function addToCart(title, id) {
+      const card = document.querySelector('.product-card[data-id="' + id + '"]');
+      const cad = parseFloat(card.getAttribute('data-cad'));
+      const usd = parseFloat(card.getAttribute('data-usd'));
+
+      cart.push({
+        id: id,
+        title: title,
+        cad: cad,
+        usd: usd,
+        img: 'assets/mockup-' + id + '.webp'
+      });
+
+      updateCartDrawer();
+      toggleCart(true);
+    }
+
+    function toggleCart(open) {
+      const overlay = document.getElementById('cart-overlay');
+      const drawer = document.getElementById('cart-drawer');
+      overlay.classList.toggle('is-active', open);
+      drawer.classList.toggle('is-active', open);
+    }
+
+    function updateCartDrawer() {
+      const itemsContainer = document.getElementById('cart-items');
+      const subtotalEl = document.getElementById('cart-subtotal');
+      if (!itemsContainer || !subtotalEl) return;
+
+      if (cart.length === 0) {
+        itemsContainer.innerHTML = '<p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--cream-dim); text-align: center; margin-top: 2rem;">Your archive vault is currently empty.</p>';
+        subtotalEl.textContent = currentCurrency === 'CAD' ? '$0.00 CAD' : '$0.00 USD';
+        return;
+      }
+
+      let total = 0;
+      let html = '';
+
+      cart.forEach((item, index) => {
+        const price = currentCurrency === 'CAD' ? item.cad : item.usd;
+        total += price;
+        html += '<div class="cart-item">' +
+          '<img class="cart-item-thumb" src="' + item.img + '" alt="' + item.title + '">' +
+          '<div class="cart-item-info">' +
+            '<div class="cart-item-name">' + item.title + '</div>' +
+            '<div class="cart-item-price">' + (currentCurrency === 'CAD' ? '$' + price.toFixed(2) + ' CAD' : '$' + price.toFixed(2) + ' USD') + '</div>' +
+          '</div>' +
+          '<button onclick="removeFromCart(' + index + ')" style="background:none;border:none;color:#ef4444;cursor:pointer;font-family:var(--font-mono);font-size:0.75rem;">REMOVE</button>' +
+        '</div>';
+      });
+
+      itemsContainer.innerHTML = html;
+      subtotalEl.textContent = currentCurrency === 'CAD' ? '$' + total.toFixed(2) + ' CAD' : '$' + total.toFixed(2) + ' USD';
+    }
+
+    function removeFromCart(index) {
+      cart.splice(index, 1);
+      updateCartDrawer();
+    }
+
+    function toggleFaq(btn) {
+      const item = btn.parentElement;
+      item.classList.toggle('open');
+    }
+
+    // Sticky Banner on Scroll
+    window.addEventListener('scroll', () => {
+      const banner = document.getElementById('sticky-banner');
+      const dropsSec = document.getElementById('drops');
+      if (!banner || !dropsSec) return;
+
+      const rect = dropsSec.getBoundingClientRect();
+      if (rect.top <= 60 && rect.bottom >= 100) {
+        banner.classList.add('is-visible');
+      } else {
+        banner.classList.remove('is-visible');
+      }
+    }, { passive: true });
+
+    /* ==========================================================================
+       2. HERO 3D SCENE: DOOMSDAY THRONE ROOM (MAIN FEATURE)
+          MATCHING EXACT HIGH-FIDELITY DETAIL LEVEL OF BLACKLUMINOSITY.COM
+          - Volumetric Sweeping Searchlights (God Rays)
+          - Procedural Obsidian Marble Floor with Gold Inlay Grid
+          - 6 Pairs of Towering Fluted Gothic Pillars & Ribbed Arches
+          - Monolithic Titanium & Emerald Velvet Throne
+          - Sculpted Doctor Doom Titanium Mask with Glowing Emerald Scan Eyes
+          - Massive Gothic Arched Window Framing the Multiversal Incursion:
+            * Rotating Accretion Disks (Emerald + Spice Gold)
+            * Pulsing Tesseract Core
+            * Twin Glowing Arrakis Suns
+          - Twin Ceremonial Pedestal Braziers with Volumetric Emerald Fire
+          - Dynamic Green Flickering Point Lights
+          - Undulating Emerald Velvet Banners
+          - 900+ Ambient Drifting Spice & Emerald Stardust Motes
+          - Cinematic Smooth Camera Dampening + Responsive Mouse/Touch Parallax
+       ========================================================================== */
+    (function initDoomsdayThroneRoom() {
+      const canvas = document.getElementById('hero-canvas');
+      if (!canvas || typeof THREE === 'undefined') return;
+
+      const scene = new THREE.Scene();
+      // Castle Doom Atmospheric Fog: Inky obsidian with emerald undertones
+      scene.fog = new THREE.FogExp2(0x040608, 0.024);
+
+      const camera = new THREE.PerspectiveCamera(46, window.innerWidth / window.innerHeight, 0.1, 140);
+      
+      let baseCamY = 2.4;
+      let baseCamZ = 12.8;
+
+      const renderer = new THREE.WebGLRenderer({
+        canvas: canvas,
+        antialias: true,
+        alpha: true,
+        powerPreference: 'high-performance'
+      });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+      function updateLayout() {
+        const aspect = window.innerWidth / window.innerHeight;
+        camera.aspect = aspect;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+
+        // Responsive framing for mobile portrait, tablet & widescreen desktop
+        if (aspect < 0.75) {
+          baseCamZ = 18.0;
+          baseCamY = 3.2;
+        } else if (aspect < 1.1) {
+          baseCamZ = 14.8;
+          baseCamY = 2.7;
+        } else {
+          baseCamZ = 12.2;
+          baseCamY = 2.2;
+        }
+        camera.position.set(0, baseCamY, baseCamZ);
+      }
+      updateLayout();
+      window.addEventListener('resize', updateLayout);
+
+      // --- LIGHTING SETUP (Castle Doom / Multiversal Convergence) ---
+      const ambientLight = new THREE.AmbientLight(0x0a1612, 1.4);
+      scene.add(ambientLight);
+
+      // Distant pale cold directional light from the multiversal rift
+      const dirLight = new THREE.DirectionalLight(0xe2fbf5, 1.2);
+      dirLight.position.set(-8, 18, 14);
+      scene.add(dirLight);
+
+      // Emerald throne underglow
+      const throneUnderglow = new THREE.PointLight(0x10b981, 3.5, 30);
+      throneUnderglow.position.set(0, -1.8, -9.5);
+      scene.add(throneUnderglow);
+
+      // Warm Arrakis spice amber top light
+      const spiceTopLight = new THREE.PointLight(0xf59e0b, 2.0, 36);
+      spiceTopLight.position.set(0, 14, -4);
+      scene.add(spiceTopLight);
+
+      // --- PROCEDURAL TEXTURES ---
+      // 1. Procedural Obsidian Marble Floor Tile Texture with Gold Inlay Grid
+      function createObsidianTileTexture() {
+        const texCanvas = document.createElement('canvas');
+        texCanvas.width = 1024;
+        texCanvas.height = 1024;
+        const ctx = texCanvas.getContext('2d');
+
+        // Dark obsidian base
+        ctx.fillStyle = '#06080d';
+        ctx.fillRect(0, 0, 1024, 1024);
+
+        const tileSize = 128;
+        for (let x = 0; x < 1024; x += tileSize) {
+          for (let y = 0; y < 1024; y += tileSize) {
+            // Subtle marble noise shade
+            const shade = 8 + Math.floor(Math.random() * 8);
+            ctx.fillStyle = 'rgb(' + shade + ',' + (shade + 3) + ',' + (shade + 6) + ')';
+            ctx.fillRect(x + 2, y + 2, tileSize - 4, tileSize - 4);
+
+            // Fine gold corner accents
+            ctx.fillStyle = '#94762d';
+            ctx.fillRect(x + 4, y + 4, 6, 6);
+            ctx.fillRect(x + tileSize - 10, y + 4, 6, 6);
+            ctx.fillRect(x + 4, y + tileSize - 10, 6, 6);
+            ctx.fillRect(x + tileSize - 10, y + tileSize - 10, 6, 6);
+
+            // Subtle emerald runic diamond in center of alternating tiles
+            if ((x / tileSize + y / tileSize) % 2 === 0) {
+              ctx.strokeStyle = 'rgba(16, 185, 129, 0.4)';
+              ctx.lineWidth = 1.5;
+              ctx.beginPath();
+              ctx.moveTo(x + tileSize / 2, y + 20);
+              ctx.lineTo(x + tileSize - 20, y + tileSize / 2);
+              ctx.lineTo(x + tileSize / 2, y + tileSize - 20);
+              ctx.lineTo(x + 20, y + tileSize / 2);
+              ctx.closePath();
+              ctx.stroke();
+            }
+          }
+        }
+
+        // Gold inlay border grid lines
+        ctx.strokeStyle = '#d4af37';
+        ctx.lineWidth = 2;
+        for (let x = 0; x <= 1024; x += tileSize) {
+          ctx.beginPath();
+          ctx.moveTo(x, 0);
+          ctx.lineTo(x, 1024);
+          ctx.stroke();
+        }
+        for (let y = 0; y <= 1024; y += tileSize) {
+          ctx.beginPath();
+          ctx.moveTo(0, y);
+          ctx.lineTo(1024, y);
+          ctx.stroke();
+        }
+
+        const texture = new THREE.CanvasTexture(texCanvas);
+        texture.wrapS = THREE.RepeatWrapping;
+        texture.wrapT = THREE.RepeatWrapping;
+        texture.repeat.set(6, 8);
+        return texture;
+      }
+
+      const floorTexture = createObsidianTileTexture();
+
+      // --- MATERIALS ---
+      const floorMat = new THREE.MeshStandardMaterial({
+        map: floorTexture,
+        roughness: 0.15,
+        metalness: 0.85
+      });
+
+      const pillarMat = new THREE.MeshStandardMaterial({
+        color: 0x0a0e16,
+        roughness: 0.65,
+        metalness: 0.35
+      });
+
+      const throneMetalMat = new THREE.MeshStandardMaterial({
+        color: 0x141b25,
+        roughness: 0.28,
+        metalness: 0.85
+      });
+
+      const goldTrimMat = new THREE.MeshStandardMaterial({
+        color: 0xd4af37,
+        roughness: 0.25,
+        metalness: 0.9,
+        emissive: 0x3d2b06,
+        emissiveIntensity: 0.35
+      });
+
+      const emeraldVelvetMat = new THREE.MeshStandardMaterial({
+        color: 0x064e3b,
+        roughness: 0.45,
+        metalness: 0.3,
+        emissive: 0x042f24,
+        emissiveIntensity: 0.45
+      });
+
+      const doomGlowMat = new THREE.MeshBasicMaterial({
+        color: 0x10b981
+      });
+
+      // --- 1. POLISHED OBSIDIAN TILE FLOOR ---
+      const floorGeo = new THREE.PlaneGeometry(36, 48, 1, 1);
+      floorGeo.rotateX(-Math.PI / 2);
+      const floorMesh = new THREE.Mesh(floorGeo, floorMat);
+      floorMesh.position.y = -2.8;
+      scene.add(floorMesh);
+
+      // Central Imperial Emerald Aisle Runner
+      const aisleGeo = new THREE.PlaneGeometry(5.2, 48);
+      aisleGeo.rotateX(-Math.PI / 2);
+      const aisleMat = new THREE.MeshStandardMaterial({
+        color: 0x022c22,
+        roughness: 0.8,
+        metalness: 0.15
+      });
+      const aisleMesh = new THREE.Mesh(aisleGeo, aisleMat);
+      aisleMesh.position.set(0, -2.78, 0);
+      scene.add(aisleMesh);
+
+      // Polished gold borders along the aisle
+      const borderGeo = new THREE.BoxGeometry(0.14, 0.04, 48);
+      const borderL = new THREE.Mesh(borderGeo, goldTrimMat);
+      borderL.position.set(-2.6, -2.76, 0);
+      scene.add(borderL);
+      const borderR = new THREE.Mesh(borderGeo, goldTrimMat);
+      borderR.position.set(2.6, -2.76, 0);
+      scene.add(borderR);
+
+      // --- 2. COLONNADE: 6 PAIRS OF TOWERING FLUTED GOTHIC PILLARS & ARCHES ---
+      const colonnadeGroup = new THREE.Group();
+      scene.add(colonnadeGroup);
+
+      const pillarHeight = 17;
+      const pillarRadius = 0.58;
+      const pillarCountPerSide = 6;
+      const pillarSpacing = 4.2;
+      const sideDistance = 5.4;
+
+      function createPillar(x, z) {
+        const pGroup = new THREE.Group();
+        pGroup.position.set(x, -2.8, z);
+
+        // Stepped base plinth
+        const baseGeo1 = new THREE.BoxGeometry(1.6, 0.45, 1.6);
+        const baseMesh1 = new THREE.Mesh(baseGeo1, pillarMat);
+        baseMesh1.position.y = 0.225;
+        pGroup.add(baseMesh1);
+
+        const baseGeo2 = new THREE.CylinderGeometry(0.85, 0.95, 0.35, 8);
+        const baseMesh2 = new THREE.Mesh(baseGeo2, pillarMat);
+        baseMesh2.position.y = 0.6;
+        pGroup.add(baseMesh2);
+
+        // Gold collar ring
+        const collarGeo = new THREE.CylinderGeometry(0.72, 0.72, 0.15, 16);
+        const collarMesh = new THREE.Mesh(collarGeo, goldTrimMat);
+        collarMesh.position.y = 0.85;
+        pGroup.add(collarMesh);
+
+        // Fluted column shaft
+        const shaftGeo = new THREE.CylinderGeometry(pillarRadius * 0.9, pillarRadius, pillarHeight, 16);
+        const shaftMesh = new THREE.Mesh(shaftGeo, pillarMat);
+        shaftMesh.position.y = pillarHeight / 2 + 0.9;
+        pGroup.add(shaftMesh);
+
+        // Gold upper collar
+        const topCollarGeo = new THREE.CylinderGeometry(0.72, 0.72, 0.15, 16);
+        const topCollar = new THREE.Mesh(topCollarGeo, goldTrimMat);
+        topCollar.position.y = pillarHeight + 0.85;
+        pGroup.add(topCollar);
+
+        // Capital header block
+        const capGeo = new THREE.BoxGeometry(1.7, 0.9, 1.7);
+        const capMesh = new THREE.Mesh(capGeo, pillarMat);
+        capMesh.position.y = pillarHeight + 1.35;
+        pGroup.add(capMesh);
+
+        return pGroup;
+      }
+
+      for (let i = 0; i < pillarCountPerSide; i++) {
+        const zPos = -i * pillarSpacing + 5;
+        colonnadeGroup.add(createPillar(-sideDistance, zPos));
+        colonnadeGroup.add(createPillar(sideDistance, zPos));
+
+        // Ribbed Gothic Arch spanning across the ceiling
+        const archGeo = new THREE.TorusGeometry(sideDistance, 0.22, 8, 24, Math.PI);
+        const archMesh = new THREE.Mesh(archGeo, pillarMat);
+        archMesh.position.set(0, 11.8, zPos);
+        colonnadeGroup.add(archMesh);
+      }
+
+      // --- 3. SWEEPING VOLUMETRIC THEATRICAL SEARCHLIGHTS (BLACKLUMINOSITY SIGNATURE) ---
+      const searchlightsGroup = new THREE.Group();
+      scene.add(searchlightsGroup);
+
+      function createVolumetricBeam(colorHex, x, y, z, coneRadius, coneHeight, opacity) {
+        const beamGeo = new THREE.ConeGeometry(coneRadius, coneHeight, 20, 1, true);
+        beamGeo.translate(0, coneHeight / 2, 0);
+        const beamMat = new THREE.MeshBasicMaterial({
+          color: colorHex,
+          transparent: true,
+          opacity: opacity,
+          blending: THREE.AdditiveBlending,
+          side: THREE.DoubleSide,
+          depthWrite: false
+        });
+        const mesh = new THREE.Mesh(beamGeo, beamMat);
+        mesh.position.set(x, y, z);
+        searchlightsGroup.add(mesh);
+        return mesh;
+      }
+
+      // 4 sweeping theatrical beams traversing the throne room
+      const beamEmeraldL = createVolumetricBeam(0x10b981, -4.5, -2.5, -10.0, 3.2, 36, 0.28); // Latverian Emerald
+      const beamEmeraldR = createVolumetricBeam(0x059669, 4.5, -2.5, -10.0, 3.2, 36, 0.28);  // Latverian Emerald
+      const beamGoldL = createVolumetricBeam(0xf6c867, -7.0, -2.5, 0.0, 3.8, 40, 0.22);     // Arrakis Spice Gold
+      const beamGoldR = createVolumetricBeam(0xf59e0b, 7.0, -2.5, 0.0, 3.8, 40, 0.22);      // Arrakis Spice Amber
+
+      // --- 4. DOCTOR DOOM'S MONOLITHIC TITANIUM & EMERALD THRONE ---
+      const throneGroup = new THREE.Group();
+      throneGroup.position.set(0, -2.8, -11.0);
+      scene.add(throneGroup);
+
+      // Multi-Tiered Elevated Royal Dais (3 Stepped Levels)
+      const step1 = new THREE.Mesh(new THREE.BoxGeometry(7.6, 0.35, 5.8), pillarMat);
+      step1.position.set(0, 0.175, 0.6);
+      throneGroup.add(step1);
+
+      const step2 = new THREE.Mesh(new THREE.BoxGeometry(6.0, 0.35, 4.6), pillarMat);
+      step2.position.set(0, 0.525, 0.2);
+      throneGroup.add(step2);
+
+      const step3 = new THREE.Mesh(new THREE.BoxGeometry(4.6, 0.35, 3.6), throneMetalMat);
+      step3.position.set(0, 0.875, -0.2);
+      throneGroup.add(step3);
+
+      // Gold step nosing trims
+      const stepTrim = new THREE.Mesh(new THREE.BoxGeometry(4.65, 0.08, 0.1), goldTrimMat);
+      stepTrim.position.set(0, 1.05, 1.6);
+      throneGroup.add(stepTrim);
+
+      // Throne Base Seat Structure
+      const seatBase = new THREE.Mesh(new THREE.BoxGeometry(2.5, 0.95, 1.9), throneMetalMat);
+      seatBase.position.set(0, 1.55, -0.4);
+      throneGroup.add(seatBase);
+
+      // Emerald Velvet Cushion
+      const cushion = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.22, 1.6), emeraldVelvetMat);
+      cushion.position.set(0, 2.05, -0.4);
+      throneGroup.add(cushion);
+
+      // Armrests (Titanium with Gold Caps & Gargoyle Terminals)
+      const armL = new THREE.Mesh(new THREE.BoxGeometry(0.38, 0.65, 1.9), throneMetalMat);
+      armL.position.set(-1.3, 2.15, -0.4);
+      throneGroup.add(armL);
+      const armR = new THREE.Mesh(new THREE.BoxGeometry(0.38, 0.65, 1.9), throneMetalMat);
+      armR.position.set(1.3, 2.15, -0.4);
+      throneGroup.add(armR);
+
+      const armCapL = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.18, 0.42), goldTrimMat);
+      armCapL.position.set(-1.3, 2.52, 0.45);
+      throneGroup.add(armCapL);
+      const armCapR = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.18, 0.42), goldTrimMat);
+      armCapR.position.set(1.3, 2.52, 0.45);
+      throneGroup.add(armCapR);
+
+      // Massive Towering Faceted Backrest
+      const backrest = new THREE.Mesh(new THREE.BoxGeometry(2.4, 4.8, 0.38), throneMetalMat);
+      backrest.position.set(0, 4.25, -1.25);
+      throneGroup.add(backrest);
+
+      const backCushion = new THREE.Mesh(new THREE.BoxGeometry(1.9, 4.0, 0.16), emeraldVelvetMat);
+      backCushion.position.set(0, 4.15, -1.05);
+      throneGroup.add(backCushion);
+
+      // Crown Crest of the Throne (Faceted Stepped Spires)
+      const crestCenter = new THREE.Mesh(new THREE.ConeGeometry(0.65, 1.7, 4), goldTrimMat);
+      crestCenter.position.set(0, 7.15, -1.25);
+      crestCenter.rotation.y = Math.PI / 4;
+      throneGroup.add(crestCenter);
+
+      const crestL = new THREE.Mesh(new THREE.ConeGeometry(0.45, 1.2, 4), goldTrimMat);
+      crestL.position.set(-0.9, 6.85, -1.25);
+      crestL.rotation.y = Math.PI / 4;
+      throneGroup.add(crestL);
+
+      const crestR = new THREE.Mesh(new THREE.ConeGeometry(0.45, 1.2, 4), goldTrimMat);
+      crestR.position.set(0.9, 6.85, -1.25);
+      crestR.rotation.y = Math.PI / 4;
+      throneGroup.add(crestR);
+
+      // Sculpted Doctor Doom Mask Insignia on Backrest
+      const maskGroup = new THREE.Group();
+      maskGroup.position.set(0, 4.8, -0.92);
+      throneGroup.add(maskGroup);
+
+      const maskFace = new THREE.Mesh(new THREE.OctahedronGeometry(0.48, 1), throneMetalMat);
+      maskFace.scale.set(1.0, 1.35, 0.42);
+      maskGroup.add(maskFace);
+
+      // Glowing Eyes of Doom (Latverian Emerald Luminescence)
+      const eyeL = new THREE.Mesh(new THREE.PlaneGeometry(0.14, 0.055), doomGlowMat);
+      eyeL.position.set(-0.17, 0.09, 0.23);
+      maskGroup.add(eyeL);
+      const eyeR = new THREE.Mesh(new THREE.PlaneGeometry(0.14, 0.055), doomGlowMat);
+      eyeR.position.set(0.17, 0.09, 0.23);
+      maskGroup.add(eyeR);
+
+      // Rotating Runic Halo Energy Ring above the Throne
+      const haloRing = new THREE.Mesh(
+        new THREE.TorusGeometry(1.6, 0.04, 8, 32),
+        new THREE.MeshBasicMaterial({ color: 0x10b981, wireframe: true, transparent: true, opacity: 0.75 })
+      );
+      haloRing.position.set(0, 7.5, -1.25);
+      haloRing.rotation.x = Math.PI / 3;
+      throneGroup.add(haloRing);
+
+      // --- 5. TWIN CEREMONIAL PEDESTAL BRAZIERS (Volumetric Green Fire) ---
+      const brazierLeft = new THREE.Group();
+      brazierLeft.position.set(-3.4, -1.8, -8.8);
+      scene.add(brazierLeft);
+
+      const brazierRight = new THREE.Group();
+      brazierRight.position.set(3.4, -1.8, -8.8);
+      scene.add(brazierRight);
+
+      function buildBrazier(group) {
+        const ped = new THREE.Mesh(new THREE.CylinderGeometry(0.38, 0.52, 1.3, 8), pillarMat);
+        group.add(ped);
+
+        const basin = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 0.42, 0.6, 12), goldTrimMat);
+        basin.position.y = 0.75;
+        group.add(basin);
+
+        // Volumetric Fire Core (Stepped Cones)
+        const fireCore = new THREE.Mesh(new THREE.ConeGeometry(0.45, 1.1, 8), doomGlowMat);
+        fireCore.position.y = 1.3;
+        group.add(fireCore);
+
+        return fireCore;
+      }
+
+      const fireCoreL = buildBrazier(brazierLeft);
+      const fireCoreR = buildBrazier(brazierRight);
+
+      // Dynamic Green Flickering Point Lights
+      const fireLightL = new THREE.PointLight(0x10b981, 4.8, 20);
+      fireLightL.position.set(-3.4, -0.4, -8.8);
+      scene.add(fireLightL);
+
+      const fireLightR = new THREE.PointLight(0x10b981, 4.8, 20);
+      fireLightR.position.set(3.4, -0.4, -8.8);
+      scene.add(fireLightR);
+
+      // --- 6. COLOSSAL GOTHIC ARCH WINDOW FRAMING THE MULTIVERSAL INCURSION ---
+      const windowGroup = new THREE.Group();
+      windowGroup.position.set(0, 4.8, -15.5);
+      scene.add(windowGroup);
+
+      // Giant Arch Stone Frame
+      const winOuterGeo = new THREE.TorusGeometry(6.2, 0.5, 12, 32, Math.PI);
+      const winArch = new THREE.Mesh(winOuterGeo, pillarMat);
+      windowGroup.add(winArch);
+
+      // Tracery Spokes
+      for (let s = 0; s < 5; s++) {
+        const spokeAngle = (s / 4) * Math.PI;
+        const spoke = new THREE.Mesh(new THREE.BoxGeometry(0.12, 6.2, 0.2), pillarMat);
+        spoke.position.y = Math.sin(spokeAngle) * 3.1;
+        spoke.position.x = Math.cos(spokeAngle) * 3.1;
+        spoke.rotation.z = spokeAngle - Math.PI / 2;
+        windowGroup.add(spoke);
+      }
+
+      // Outer Cosmic Sky Canvas / Nebula Disc behind the arch
+      const cosmosDisc = new THREE.Mesh(
+        new THREE.CircleGeometry(9.0, 32),
+        new THREE.MeshBasicMaterial({ color: 0x031812, transparent: true, opacity: 0.9 })
+      );
+      cosmosDisc.position.z = -1.4;
+      windowGroup.add(cosmosDisc);
+
+      // Multiversal Incursion Rings spinning beyond Castle Doom
+      const riftRing1 = new THREE.Mesh(
+        new THREE.TorusGeometry(4.4, 0.12, 16, 48),
+        new THREE.MeshBasicMaterial({ color: 0x10b981, wireframe: true, transparent: true, opacity: 0.85 })
+      );
+      riftRing1.position.z = -1.0;
+      windowGroup.add(riftRing1);
+
+      const riftRing2 = new THREE.Mesh(
+        new THREE.TorusGeometry(3.4, 0.08, 16, 48),
+        new THREE.MeshBasicMaterial({ color: 0xf6c867, wireframe: true, transparent: true, opacity: 0.7 })
+      );
+      riftRing2.position.z = -0.9;
+      riftRing2.rotation.x = Math.PI / 4;
+      windowGroup.add(riftRing2);
+
+      const riftCore = new THREE.Mesh(
+        new THREE.OctahedronGeometry(1.0, 0),
+        new THREE.MeshBasicMaterial({ color: 0x00e5ff, wireframe: true })
+      );
+      riftCore.position.z = -0.8;
+      windowGroup.add(riftCore);
+
+      // Twin Arrakis Suns glowing in the cosmic distance
+      const sunFarAmber = new THREE.Mesh(
+        new THREE.SphereGeometry(1.3, 16, 16),
+        new THREE.MeshBasicMaterial({ color: 0xf59e0b })
+      );
+      sunFarAmber.position.set(3.6, 2.4, -2.0);
+      windowGroup.add(sunFarAmber);
+
+      const sunFarGold = new THREE.Mesh(
+        new THREE.SphereGeometry(0.8, 16, 16),
+        new THREE.MeshBasicMaterial({ color: 0xfef08a })
+      );
+      sunFarGold.position.set(-3.5, 2.0, -2.1);
+      windowGroup.add(sunFarGold);
+
+      // --- 7. UNDULATING EMERALD VELVET TAPESTRY BANNERS ---
+      const bannerCount = 4;
+      const bannerMeshes = [];
+      const bannerGeo = new THREE.PlaneGeometry(1.5, 7.0, 8, 24);
+
+      const bannerMat = new THREE.MeshStandardMaterial({
+        color: 0x064e3b,
+        roughness: 0.55,
+        metalness: 0.25,
+        side: THREE.DoubleSide
+      });
+
+      for (let b = 0; b < bannerCount; b++) {
+        const side = b % 2 === 0 ? -1 : 1;
+        const zIdx = Math.floor(b / 2);
+        const zPos = -zIdx * 5.2 - 1.5;
+
+        const banner = new THREE.Mesh(bannerGeo.clone(), bannerMat);
+        banner.position.set(side * 5.2, 4.2, zPos);
+        banner.rotation.y = side * 0.15;
+        scene.add(banner);
+        bannerMeshes.push(banner);
+
+        // Gold crossbar mounting
+        const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 1.8), goldTrimMat);
+        bar.rotation.z = Math.PI / 2;
+        bar.position.set(side * 5.2, 7.7, zPos);
+        scene.add(bar);
+      }
+
+      // --- 8. AMBIENT DRIFTING SPICE & EMERALD STARDUST PARTICLES ---
+      const dustCount = 950;
+      const dustGeo = new THREE.BufferGeometry();
+      const dPositions = new Float32Array(dustCount * 3);
+      const dColors = new Float32Array(dustCount * 3);
+      const dSpeeds = new Float32Array(dustCount);
+
+      const colEmerald = new THREE.Color(0x10b981);
+      const colGold = new THREE.Color(0xf6c867);
+      const colSpice = new THREE.Color(0x00e5ff);
+
+      for (let i = 0; i < dustCount; i++) {
+        dPositions[i * 3] = (Math.random() - 0.5) * 18;
+        dPositions[i * 3 + 1] = Math.random() * 14 - 2.5;
+        dPositions[i * 3 + 2] = (Math.random() - 0.5) * 28;
+
+        const rand = Math.random();
+        let c = colEmerald;
+        if (rand > 0.6) c = colGold;
+        else if (rand > 0.45) c = colSpice;
+
+        dColors[i * 3] = c.r;
+        dColors[i * 3 + 1] = c.g;
+        dColors[i * 3 + 2] = c.b;
+
+        dSpeeds[i] = 0.008 + Math.random() * 0.016;
+      }
+
+      dustGeo.setAttribute('position', new THREE.BufferAttribute(dPositions, 3));
+      dustGeo.setAttribute('color', new THREE.BufferAttribute(dColors, 3));
+
+      const dustMat = new THREE.PointsMaterial({
+        size: 0.15,
+        vertexColors: true,
+        transparent: true,
+        opacity: 0.85,
+        blending: THREE.AdditiveBlending
+      });
+      const dustSystem = new THREE.Points(dustGeo, dustMat);
+      scene.add(dustSystem);
+
+      // --- 9. INTERACTIVE PARALLAX & MOBILE CONTROLS ---
+      let mouseX = 0, mouseY = 0;
+      let targetCamX = 0, targetCamY = baseCamY;
+
+      window.addEventListener('mousemove', (e) => {
+        const normX = (e.clientX / window.innerWidth) * 2 - 1;
+        const normY = -(e.clientY / window.innerHeight) * 2 + 1;
+        mouseX = normX;
+        mouseY = normY;
+        targetCamX = normX * 1.8;
+        targetCamY = baseCamY + normY * 0.85;
+      }, { passive: true });
+
+      // Mobile Touch Drag Support
+      let touchStartX = 0, touchStartY = 0;
+      window.addEventListener('touchstart', (e) => {
+        if (e.touches.length > 0) {
+          touchStartX = e.touches[0].clientX;
+          touchStartY = e.touches[0].clientY;
+        }
+      }, { passive: true });
+
+      window.addEventListener('touchmove', (e) => {
+        if (e.touches.length > 0) {
+          const deltaX = (e.touches[0].clientX - touchStartX) / window.innerWidth;
+          const deltaY = (e.touches[0].clientY - touchStartY) / window.innerHeight;
+          targetCamX = deltaX * 3.0;
+          targetCamY = baseCamY - deltaY * 1.6;
+        }
+      }, { passive: true });
+
+      const clock = new THREE.Clock();
+
+      // --- MAIN ANIMATION LOOP (EXACT BLACKLUMINOSITY CHOREOGRAPHY) ---
+      function animate() {
+        requestAnimationFrame(animate);
+        const t = clock.getElapsedTime();
+
+        // 1. Continuous Harmonic Cinematic Camera Pan
+        const autoPanX = Math.sin(t * 0.12) * 1.6;
+        const autoPanY = Math.cos(t * 0.16) * 0.45;
+        const autoPanZ = Math.sin(t * 0.09) * 0.8;
+
+        camera.position.x += ((targetCamX + autoPanX) - camera.position.x) * 0.05;
+        camera.position.y += ((targetCamY + autoPanY) - camera.position.y) * 0.05;
+        camera.position.z += ((baseCamZ + autoPanZ) - camera.position.z) * 0.05;
+        camera.lookAt(Math.sin(t * 0.08) * 0.5, 2.5, -11.0);
+
+        // 2. Sweeping Theatrical Searchlights (Crossing the throne room)
+        beamEmeraldL.rotation.z = Math.sin(t * 0.32) * 0.38 + 0.18;
+        beamEmeraldL.rotation.x = Math.cos(t * 0.22) * 0.28;
+
+        beamEmeraldR.rotation.z = -Math.sin(t * 0.34 + 1.2) * 0.38 - 0.18;
+        beamEmeraldR.rotation.x = Math.sin(t * 0.24) * 0.28;
+
+        beamGoldL.rotation.z = Math.sin(t * 0.20 + 2.0) * 0.42;
+        beamGoldL.rotation.x = -Math.cos(t * 0.28) * 0.25;
+
+        beamGoldR.rotation.z = -Math.sin(t * 0.26 + 0.7) * 0.35 - 0.22;
+        beamGoldR.rotation.x = Math.sin(t * 0.18) * 0.22;
+
+        // 3. Flickering Ceremonial Braziers
+        const flameNoiseL = Math.sin(t * 9.0) * 0.55 + Math.cos(t * 14.0) * 0.3;
+        const flameNoiseR = Math.cos(t * 8.5) * 0.55 + Math.sin(t * 13.0) * 0.3;
+
+        fireLightL.intensity = 4.6 + flameNoiseL;
+        fireLightR.intensity = 4.6 + flameNoiseR;
+
+        fireCoreL.scale.set(1.0 + flameNoiseL * 0.15, 1.0 + flameNoiseL * 0.25, 1.0 + flameNoiseL * 0.15);
+        fireCoreR.scale.set(1.0 + flameNoiseR * 0.15, 1.0 + flameNoiseR * 0.25, 1.0 + flameNoiseR * 0.15);
+
+        // 4. Undulating Silk Banners
+        bannerMeshes.forEach((mesh, idx) => {
+          const pos = mesh.geometry.attributes.position;
+          for (let p = 0; p < pos.count; p++) {
+            const y = pos.getY(p);
+            const influence = Math.max(0, (3.5 - y) / 7.0);
+            const wave = Math.sin(t * 2.6 + y * 1.1 + idx) * 0.2 * influence;
+            pos.setZ(p, wave);
+          }
+          pos.needsUpdate = true;
+        });
+
+        // 5. Multiversal Rift Rings & Core Spinning
+        riftRing1.rotation.z += 0.009;
+        riftRing2.rotation.x += 0.013;
+        riftCore.rotation.x += 0.022;
+        riftCore.rotation.y += 0.028;
+        riftCore.scale.setScalar(1.0 + Math.sin(t * 2.5) * 0.14);
+
+        haloRing.rotation.z += 0.01;
+
+        // Doom Mask Eyes Pulses
+        const eyeGlow = 0.8 + Math.sin(t * 3.5) * 0.2;
+        eyeL.scale.set(1.0, eyeGlow, 1.0);
+        eyeR.scale.set(1.0, eyeGlow, 1.0);
+
+        // 6. Ambient Stardust Motes Drifting
+        const dArray = dustGeo.attributes.position.array;
+        for (let i = 0; i < dustCount; i++) {
+          dArray[i * 3 + 1] += Math.sin(t + i) * 0.004;
+          dArray[i * 3 + 2] += dSpeeds[i];
+
+          if (dArray[i * 3 + 2] > 12) {
+            dArray[i * 3 + 2] = -14;
+            dArray[i * 3] = (Math.random() - 0.5) * 18;
+            dArray[i * 3 + 1] = Math.random() * 14 - 2.5;
+          }
+        }
+        dustGeo.attributes.position.needsUpdate = true;
+
+        renderer.render(scene, camera);
+      }
+      animate();
+    })();
+
+    /* ==========================================================================
+       3. DYNAMIC THREE.JS MERCH SHOWCASE BACKGROUND CANVAS
+       ========================================================================== */
+    (function initDropsBgScene() {
+      const canvas = document.getElementById('drops-bg-canvas');
+      if (!canvas || typeof THREE === 'undefined') return;
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 100);
+      camera.position.z = 20;
+
+      const renderer = new THREE.WebGLRenderer({
+        canvas: canvas,
+        antialias: false,
+        alpha: true
+      });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
+      renderer.setSize(canvas.clientWidth, canvas.clientHeight);
+
+      window.addEventListener('resize', () => {
+        camera.aspect = canvas.clientWidth / canvas.clientHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(canvas.clientWidth, canvas.clientHeight);
+      });
+
+      const count = 450;
+      const geo = new THREE.BufferGeometry();
+      const pos = new Float32Array(count * 3);
+      const cols = new Float32Array(count * 3);
+
+      const cGold = new THREE.Color(0xf5d77f);
+      const cDoom = new THREE.Color(0x10b981);
+
+      for (let i = 0; i < count; i++) {
+        pos[i * 3] = (Math.random() - 0.5) * 45;
+        pos[i * 3 + 1] = (Math.random() - 0.5) * 45;
+        pos[i * 3 + 2] = (Math.random() - 0.5) * 20;
+
+        const c = Math.random() > 0.5 ? cGold : cDoom;
+        cols[i * 3] = c.r;
+        cols[i * 3 + 1] = c.g;
+        cols[i * 3 + 2] = c.b;
+      }
+
+      geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+      geo.setAttribute('color', new THREE.BufferAttribute(cols, 3));
+
+      const mat = new THREE.PointsMaterial({
+        size: 0.22,
+        vertexColors: true,
+        transparent: true,
+        opacity: 0.45,
+        blending: THREE.AdditiveBlending
+      });
+      const points = new THREE.Points(geo, mat);
+      scene.add(points);
+
+      function loop() {
+        requestAnimationFrame(loop);
+        points.rotation.y += 0.0012;
+        points.rotation.x += 0.0006;
+        renderer.render(scene, camera);
+      }
+      loop();
+    })();
+  </script>
+</body>
+</html>
+"""
+
+target_path = '/Users/ibraheembokhari/.gemini/antigravity/scratch/dunes-day/index.html'
+with open(target_path, 'w', encoding='utf-8') as f:
+    f.write(html)
+
+print(f"Successfully generated {target_path} ({len(html)} bytes)")
