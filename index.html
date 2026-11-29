@@ -1159,65 +1159,114 @@
 
     /* Responsive adjustments */
     @media (max-width: 900px) {
+      .hero-section {
+        padding-top: 2.2rem !important;
+        padding-bottom: 1.2rem !important;
+        padding-left: 0.5rem !important;
+        padding-right: 0.5rem !important;
+        overflow-x: hidden !important;
+      }
+      .hero-bottom-bar {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-bottom: 0.5rem !important;
+        box-sizing: border-box !important;
+      }
+      .hero-sub {
+        font-size: 0.64rem !important;
+        letter-spacing: 0.12em !important;
+        margin-bottom: 0.45rem !important;
+        white-space: nowrap !important;
+        text-align: center !important;
+      }
       .hero-mini-drops-wrap {
-        max-width: 100vw;
-        overflow-x: auto;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
-        padding: 0.3rem 0.65rem;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 auto 0.65rem !important;
+        padding: 0 !important;
+        box-sizing: border-box !important;
+        overflow: hidden !important;
       }
       .hero-mini-drops-wrap::-webkit-scrollbar {
-        display: none;
+        display: none !important;
       }
       .hero-mini-drops {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 0.45rem !important;
+        width: 100% !important;
+        max-width: 360px !important;
+        margin: 0 auto !important;
         justify-content: center !important;
-        gap: 0.7rem;
-        flex-wrap: nowrap !important;
-        width: 100%;
-        padding: 0;
+        padding: 0 !important;
+        box-sizing: border-box !important;
       }
       /* ENFORCE: On Mobile, strictly only the first 2 products are visible (even if 10+ are input) */
       .hero-mini-drops .mini-drop-card:nth-child(n+3) {
         display: none !important;
       }
       .mini-drop-card {
-        padding: 0.42rem 0.75rem 0.42rem 0.45rem;
-        gap: 0.65rem;
+        display: flex !important;
+        align-items: center !important;
+        gap: 0.4rem !important;
+        padding: 0.35rem 0.45rem 0.35rem 0.35rem !important;
+        min-width: 0 !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        overflow: hidden !important;
       }
-      /* Scaled by +60% from 38px to 60px */
       .mini-drop-thumb {
-        width: 60px;
-        height: 60px;
+        width: 46px !important;
+        height: 46px !important;
+        min-width: 46px !important;
+        flex-shrink: 0 !important;
       }
-      .mini-drop-title {
-        font-size: 0.78rem;
+      .mini-drop-info {
+        flex: 1 1 0% !important;
+        min-width: 0 !important;
+        overflow: hidden !important;
       }
       .mini-drop-tag {
-        font-size: 0.58rem;
+        font-size: 0.52rem !important;
+        letter-spacing: 0.1em !important;
+        line-height: 1 !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+        display: block !important;
+      }
+      .mini-drop-title {
+        font-size: 0.62rem !important;
+        line-height: 1.15 !important;
+        white-space: normal !important;
+        display: -webkit-box !important;
+        -webkit-line-clamp: 2 !important;
+        -webkit-box-orient: vertical !important;
+        overflow: hidden !important;
+        margin: 0.06rem 0 !important;
+        word-break: break-word !important;
       }
       .mini-drop-price {
-        font-size: 0.74rem;
+        font-size: 0.66rem !important;
+        line-height: 1 !important;
+        white-space: nowrap !important;
+        display: block !important;
       }
       .mini-drop-add {
-        width: 26px;
-        height: 26px;
-        font-size: 0.95rem;
-      }
-      .hero-sub {
-        font-size: 0.75rem;
-        margin-bottom: 0.65rem;
+        width: 24px !important;
+        height: 24px !important;
+        min-width: 24px !important;
+        font-size: 0.9rem !important;
+        margin-left: 0.1rem !important;
+        flex-shrink: 0 !important;
       }
       .hero-scroll-btn {
-        padding: 0.5rem 1.4rem;
-        font-size: 0.66rem;
-      }
-      .hero-section {
-        padding-top: 3.8rem;
-        padding-bottom: 1.5rem;
+        padding: 0.45rem 1.2rem !important;
+        font-size: 0.65rem !important;
       }
       .hero-logo-patch {
-        width: 66px;
-        margin-bottom: 0.45rem;
+        width: 66px !important;
+        margin-bottom: 0.4rem !important;
       }
     }
     @media (max-width: 600px) {
