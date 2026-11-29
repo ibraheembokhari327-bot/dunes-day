@@ -1727,7 +1727,14 @@
               '<span class="mini-drop-title">' + title.split(' ').slice(0, 3).join(' ') + '</span>' +
               '<span class="mini-drop-price" id="mini-' + id + '-price">' + (currentCurrency === 'CAD' ? '$' + cad.toFixed(2) + ' CAD' : '$' + usd.toFixed(2) + ' USD') + '</span>' +
             '</div>' +
-            '<button class="mini-drop-add" onclick="event.stopPropagation(); addToCart('' + title.replace(/'/g, "'") + '', '' + id + '')" title="Add to Cart" aria-label="Add to Cart">+</button>';
+            '<button class="mini-drop-add" title="Add to Cart" aria-label="Add to Cart">+</button>';
+          const addBtn = miniCard.querySelector('.mini-drop-add');
+          if (addBtn) {
+            addBtn.addEventListener('click', (e) => {
+              e.stopPropagation();
+              addToCart(title, id);
+            });
+          }
           miniDrops.appendChild(miniCard);
         }
       });
