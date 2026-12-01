@@ -789,11 +789,25 @@ html = """<!DOCTYPE html>
       box-shadow: 0 0 15px var(--doom-glow);
     }
 
-    /* Drops Grid */
-    .drops-grid {
+    /* Drops Grid & Shopify Product Cards */
+    .drops-grid, .shopify-drops-container {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 2.2rem;
+      width: 100%;
+    }
+    .shopify-product-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      box-shadow: 0 15px 45px rgba(0, 0, 0, 0.85);
+      padding: 1.25rem;
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+      position: relative;
+    }
+    .shopify-product-card:hover, .shopify-product-card.highlight-pulse {
+      transform: translateY(-6px);
+      border-color: var(--doom-bright);
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.95), 0 0 35px var(--doom-glow);
     }
 
     /* Product Card */
@@ -809,7 +823,7 @@ html = """<!DOCTYPE html>
     .product-card:hover {
       transform: translateY(-6px);
       border-color: var(--doom-bright);
-      box-shadow: 0 20px 55px rgba(0,0,0,0.95), 0 0 35px var(--doom-glow);
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.95), 0 0 35px var(--doom-glow);
     }
 
     /* View Switcher Tabs inside Card (Mockup / Art Print / Zoom) */
@@ -1334,55 +1348,55 @@ html = """<!DOCTYPE html>
       <div class="hero-mini-drops-wrap" aria-label="Featured Commemorative Drops Preview">
         <div class="hero-mini-drops">
           <!-- Drop 01 -->
-          <div class="mini-drop-card deco-frame" onclick="quickViewDrop('p1')">
+          <div class="mini-drop-card deco-frame" onclick="quickViewDrop('15558955860277')">
             <div class="mini-drop-thumb">
-              <img src="assets/mockup-p1.webp" alt="The Dual Clash Four-Panel Heavyweight Tee" loading="eager">
+              <img src="assets/mockup-15558955860277.jpg" alt="The Rift of the Sands — Dunesday Commemorative Tee" loading="eager">
             </div>
             <div class="mini-drop-info">
               <span class="mini-drop-tag">DROP 01</span>
-              <span class="mini-drop-title">Four-Panel Clash</span>
-              <span class="mini-drop-price" id="mini-p1-price">$42.00 CAD</span>
+              <span class="mini-drop-title">Rift of Sands Tee</span>
+              <span class="mini-drop-price" id="mini-15558955860277-price">$34.67 CAD</span>
             </div>
-            <button class="mini-drop-add" onclick="event.stopPropagation(); addToCart('The Dual Clash Four-Panel Heavyweight Tee', 'p1')" title="Add Drop 01 to Cart" aria-label="Add Drop 01 to Cart">+</button>
+            <button class="mini-drop-add" onclick="event.stopPropagation(); quickAddShopifyProduct('15558955860277')" title="Add Drop 01 to Cart" aria-label="Add Drop 01 to Cart">+</button>
           </div>
 
           <!-- Drop 02 -->
-          <div class="mini-drop-card deco-frame" onclick="quickViewDrop('p2')">
+          <div class="mini-drop-card deco-frame" onclick="quickViewDrop('15558948946229')">
             <div class="mini-drop-thumb">
-              <img src="assets/mockup-p2.webp" alt="Heroes Across the Sands Collector Tee" loading="eager">
+              <img src="assets/mockup-15558948946229.jpg" alt="The Eclipse of the Sands — Dunesday Commemorative Hoodie" loading="eager">
             </div>
             <div class="mini-drop-info">
               <span class="mini-drop-tag">DROP 02</span>
-              <span class="mini-drop-title">Heroes Across Sands</span>
-              <span class="mini-drop-price" id="mini-p2-price">$46.00 CAD</span>
+              <span class="mini-drop-title">Eclipse Hoodie</span>
+              <span class="mini-drop-price" id="mini-15558948946229-price">$49.63 CAD</span>
             </div>
-            <button class="mini-drop-add" onclick="event.stopPropagation(); addToCart('Heroes Across the Sands Collector Tee', 'p2')" title="Add Drop 02 to Cart" aria-label="Add Drop 02 to Cart">+</button>
+            <button class="mini-drop-add" onclick="event.stopPropagation(); quickAddShopifyProduct('15558948946229')" title="Add Drop 02 to Cart" aria-label="Add Drop 02 to Cart">+</button>
           </div>
 
           <!-- Drop 03 -->
-          <div class="mini-drop-card deco-frame" onclick="quickViewDrop('p3')">
+          <div class="mini-drop-card deco-frame" onclick="quickViewDrop('15558939541813')">
             <div class="mini-drop-thumb">
-              <img src="assets/mockup-p3.webp" alt="Dunesday Commemorative Duo Graphic Tee" loading="eager">
+              <img src="assets/mockup-15558939541813.jpg" alt="The Monarch of the Sands — Dunesday Commemorative Tee" loading="eager">
             </div>
             <div class="mini-drop-info">
               <span class="mini-drop-tag">DROP 03</span>
-              <span class="mini-drop-title">Commemorative Duo</span>
-              <span class="mini-drop-price" id="mini-p3-price">$42.00 CAD</span>
+              <span class="mini-drop-title">Monarch Tee</span>
+              <span class="mini-drop-price" id="mini-15558939541813-price">$34.67 CAD</span>
             </div>
-            <button class="mini-drop-add" onclick="event.stopPropagation(); addToCart('Dunesday Commemorative Duo Graphic Tee', 'p3')" title="Add Drop 03 to Cart" aria-label="Add Drop 03 to Cart">+</button>
+            <button class="mini-drop-add" onclick="event.stopPropagation(); quickAddShopifyProduct('15558939541813')" title="Add Drop 03 to Cart" aria-label="Add Drop 03 to Cart">+</button>
           </div>
 
           <!-- Drop 04 -->
-          <div class="mini-drop-card deco-frame" onclick="quickViewDrop('p4')">
+          <div class="mini-drop-card deco-frame" onclick="quickViewDrop('15558961529141')">
             <div class="mini-drop-thumb">
-              <img src="assets/mockup-p4.webp" alt="Avengers × Dune Incursion Oversized Tee" loading="eager">
+              <img src="assets/mockup-15558961529141.jpg" alt="The Citadel of the Sands — Dunesday Commemorative Hoodie" loading="eager">
             </div>
             <div class="mini-drop-info">
               <span class="mini-drop-tag">DROP 04</span>
-              <span class="mini-drop-title">Incursion Oversized</span>
-              <span class="mini-drop-price" id="mini-p4-price">$48.00 CAD</span>
+              <span class="mini-drop-title">Citadel Hoodie</span>
+              <span class="mini-drop-price" id="mini-15558961529141-price">$49.82 CAD</span>
             </div>
-            <button class="mini-drop-add" onclick="event.stopPropagation(); addToCart('Avengers × Dune Incursion Oversized Tee', 'p4')" title="Add Drop 04 to Cart" aria-label="Add Drop 04 to Cart">+</button>
+            <button class="mini-drop-add" onclick="event.stopPropagation(); quickAddShopifyProduct('15558961529141')" title="Add Drop 04 to Cart" aria-label="Add Drop 04 to Cart">+</button>
           </div>
         </div>
       </div>
@@ -1420,170 +1434,27 @@ html = """<!DOCTYPE html>
         </div>
       </div>
 
-      <!-- Products Grid -->
-      <div class="drops-grid">
+      <!-- Real Shopify Products Grid -->
+      <div class="shopify-drops-container">
+        <!-- Drop 01: The Rift of the Sands Tee -->
+        <div class="shopify-product-card deco-frame" data-shopify-id="15558955860277">
+          <div id='product-component-1796076275081'></div>
+        </div>
 
-        <!-- Product 1 -->
-        <article class="product-card deco-frame" data-id="p1" data-cad="42.00" data-usd="31.00">
-          <div class="card-view-tabs">
-            <button class="card-view-tab active" onclick="switchView('p1', 'mockup')">TEE MOCKUP</button>
-            <button class="card-view-tab" onclick="switchView('p1', 'art')">POSTER ART</button>
-            <button class="card-view-tab" onclick="switchView('p1', 'detail')">CINEMATIC ZOOM</button>
-          </div>
-          <div class="card-media">
-            <div class="card-badge-box">
-              <span class="card-badge gold">DROP 01 • COLLISION</span>
-              <span class="card-badge">300 GSM COTTON</span>
-            </div>
-            <img class="card-img active" id="p1-mockup" src="assets/mockup-p1.webp" alt="The Dual Clash Four-Panel Heavyweight Tee Mockup">
-            <img class="card-img" id="p1-art" src="assets/art-p1.webp" alt="The Dual Clash Four-Panel Poster Art">
-            <img class="card-img" id="p1-detail" src="assets/detail-p1.webp" alt="The Dual Clash Four-Panel Detail Zoom">
-          </div>
-          <div class="card-body">
-            <div class="card-edition">LIMITED EDITION • 1 OF 500</div>
-            <h3 class="card-title">The Dual Clash Four-Panel Heavyweight Tee</h3>
-            <p class="card-desc">
-              Four-panel widescreen panoramic composition capturing the simultaneous collision of Dune: Part Three and Avengers: Doomsday on December 18, 2026.
-            </p>
-            <div class="card-specs">
-              <span class="spec-item">300 GSM HEAVYWEIGHT</span>
-              <span class="spec-item">ARCHIVAL SCREENPRINT</span>
-              <span class="spec-item">PRE-SHRUNK</span>
-            </div>
-            <div class="card-footer">
-              <div class="card-price-box">
-                <span class="price-label">PRICE</span>
-                <span class="card-price" id="p1-price">$42.00 CAD</span>
-              </div>
-              <button class="btn-buy" onclick="addToCart('The Dual Clash Four-Panel Heavyweight Tee', 'p1')">
-                <span>ADD TO CART</span>
-                <span>→</span>
-              </button>
-            </div>
-          </div>
-        </article>
+        <!-- Drop 02: The Eclipse of the Sands Hoodie -->
+        <div class="shopify-product-card deco-frame" data-shopify-id="15558948946229">
+          <div id='product-component-1796077391450'></div>
+        </div>
 
-        <!-- Product 2 -->
-        <article class="product-card deco-frame" data-id="p2" data-cad="46.00" data-usd="34.00">
-          <div class="card-view-tabs">
-            <button class="card-view-tab active" onclick="switchView('p2', 'mockup')">TEE MOCKUP</button>
-            <button class="card-view-tab" onclick="switchView('p2', 'art')">POSTER ART</button>
-            <button class="card-view-tab" onclick="switchView('p2', 'detail')">CINEMATIC ZOOM</button>
-          </div>
-          <div class="card-media">
-            <div class="card-badge-box">
-              <span class="card-badge gold">DROP 02 • SANDS</span>
-              <span class="card-badge">300 GSM TERRY</span>
-            </div>
-            <img class="card-img active" id="p2-mockup" src="assets/mockup-p2.webp" alt="Heroes Across the Sands Collector Tee Mockup">
-            <img class="card-img" id="p2-art" src="assets/art-p2.webp" alt="Heroes Across the Sands Poster Art">
-            <img class="card-img" id="p2-detail" src="assets/detail-p2.webp" alt="Heroes Across the Sands Detail Zoom">
-          </div>
-          <div class="card-body">
-            <div class="card-edition">LIMITED EDITION • 1 OF 350</div>
-            <h3 class="card-title">Heroes Across the Sands Collector Tee</h3>
-            <p class="card-desc">
-              Paul Atreides and Doctor Doom facing off across the Arrakis spice dunes beneath a fractured multiversal aurora.
-            </p>
-            <div class="card-specs">
-              <span class="spec-item">300 GSM HEAVYWEIGHT</span>
-              <span class="spec-item">FRENCH TERRY</span>
-              <span class="spec-item">EMERALD ACCENTS</span>
-            </div>
-            <div class="card-footer">
-              <div class="card-price-box">
-                <span class="price-label">PRICE</span>
-                <span class="card-price" id="p2-price">$46.00 CAD</span>
-              </div>
-              <button class="btn-buy" onclick="addToCart('Heroes Across the Sands Collector Tee', 'p2')">
-                <span>ADD TO CART</span>
-                <span>→</span>
-              </button>
-            </div>
-          </div>
-        </article>
+        <!-- Drop 03: The Monarch of the Sands Tee -->
+        <div class="shopify-product-card deco-frame" data-shopify-id="15558939541813">
+          <div id='product-component-1796077428658'></div>
+        </div>
 
-        <!-- Product 3 -->
-        <article class="product-card deco-frame" data-id="p3" data-cad="42.00" data-usd="31.00">
-          <div class="card-view-tabs">
-            <button class="card-view-tab active" onclick="switchView('p3', 'mockup')">TEE MOCKUP</button>
-            <button class="card-view-tab" onclick="switchView('p3', 'art')">POSTER ART</button>
-            <button class="card-view-tab" onclick="switchView('p3', 'detail')">CINEMATIC ZOOM</button>
-          </div>
-          <div class="card-media">
-            <div class="card-badge-box">
-              <span class="card-badge gold">DROP 03 • TYPOGRAPHY</span>
-              <span class="card-badge">300 GSM COTTON</span>
-            </div>
-            <img class="card-img active" id="p3-mockup" src="assets/mockup-p3.webp" alt="Dunesday Commemorative Duo Graphic Tee Mockup">
-            <img class="card-img" id="p3-art" src="assets/art-p3.webp" alt="Dunesday Commemorative Duo Poster Art">
-            <img class="card-img" id="p3-detail" src="assets/detail-p3.webp" alt="Dunesday Commemorative Duo Detail Zoom">
-          </div>
-          <div class="card-body">
-            <div class="card-edition">LIMITED EDITION • 1 OF 400</div>
-            <h3 class="card-title">Dunesday Commemorative Duo Graphic Tee</h3>
-            <p class="card-desc">
-              The official Dunesday December 18 2026 typography emblem rendered over an atmospheric Arrakis spice storm and Latverian energy grid.
-            </p>
-            <div class="card-specs">
-              <span class="spec-item">300 GSM COMBED COTTON</span>
-              <span class="spec-item">METALLIC FOIL PRINT</span>
-              <span class="spec-item">RIBBED COLLAR</span>
-            </div>
-            <div class="card-footer">
-              <div class="card-price-box">
-                <span class="price-label">PRICE</span>
-                <span class="card-price" id="p3-price">$42.00 CAD</span>
-              </div>
-              <button class="btn-buy" onclick="addToCart('Dunesday Commemorative Duo Graphic Tee', 'p3')">
-                <span>ADD TO CART</span>
-                <span>→</span>
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Product 4 -->
-        <article class="product-card deco-frame" data-id="p4" data-cad="48.00" data-usd="36.00">
-          <div class="card-view-tabs">
-            <button class="card-view-tab active" onclick="switchView('p4', 'mockup')">TEE MOCKUP</button>
-            <button class="card-view-tab" onclick="switchView('p4', 'art')">POSTER ART</button>
-            <button class="card-view-tab" onclick="switchView('p4', 'detail')">CINEMATIC ZOOM</button>
-          </div>
-          <div class="card-media">
-            <div class="card-badge-box">
-              <span class="card-badge gold">DROP 04 • INCURSION</span>
-              <span class="card-badge">OVERSIZED 300 GSM</span>
-            </div>
-            <img class="card-img active" id="p4-mockup" src="assets/mockup-p4.webp" alt="Avengers × Dune Incursion Oversized Tee Mockup">
-            <img class="card-img" id="p4-art" src="assets/art-p4.webp" alt="Avengers × Dune Incursion Poster Art">
-            <img class="card-img" id="p4-detail" src="assets/detail-p4.webp" alt="Avengers × Dune Incursion Detail Zoom">
-          </div>
-          <div class="card-body">
-            <div class="card-edition">LIMITED EDITION • 1 OF 300</div>
-            <h3 class="card-title">Avengers × Dune Incursion Oversized Tee</h3>
-            <p class="card-desc">
-              Doctor Doom standing atop the broken dunes of Arrakis with Shai-Hulud breaching the deep sand under multiversal emerald lightning.
-            </p>
-            <div class="card-specs">
-              <span class="spec-item">300 GSM HEAVYWEIGHT</span>
-              <span class="spec-item">DROP-SHOULDER CUT</span>
-              <span class="spec-item">HIGH-DENSITY PRINT</span>
-            </div>
-            <div class="card-footer">
-              <div class="card-price-box">
-                <span class="price-label">PRICE</span>
-                <span class="card-price" id="p4-price">$48.00 CAD</span>
-              </div>
-              <button class="btn-buy" onclick="addToCart('Avengers × Dune Incursion Oversized Tee', 'p4')">
-                <span>ADD TO CART</span>
-                <span>→</span>
-              </button>
-            </div>
-          </div>
-        </article>
-
-      </div>
+        <!-- Drop 04: The Citadel of the Sands Hoodie -->
+        <div class="shopify-product-card deco-frame" data-shopify-id="15558961529141">
+          <div id='product-component-1796077451510'></div>
+        </div>      </div>
     </div>
   </section>
 
@@ -1634,163 +1505,397 @@ html = """<!DOCTYPE html>
        1. STORE COMMERCE: MULTI-CURRENCY, VIEW SWITCHER & CART
        ========================================================================== */
     let currentCurrency = 'CAD';
-    const cart = [];
 
     function switchCurrency(curr) {
       currentCurrency = curr;
       document.getElementById('btn-cad').classList.toggle('active', curr === 'CAD');
       document.getElementById('btn-usd').classList.toggle('active', curr === 'USD');
 
-      document.querySelectorAll('.product-card').forEach(card => {
-        const id = card.getAttribute('data-id');
-        const cad = parseFloat(card.getAttribute('data-cad'));
-        const usd = parseFloat(card.getAttribute('data-usd'));
-        const priceEl = document.getElementById(id + '-price');
-        if (priceEl) {
-          priceEl.textContent = curr === 'CAD' ? '$' + cad.toFixed(2) + ' CAD' : '$' + usd.toFixed(2) + ' USD';
+      const prices = {
+        '15558955860277': { cad: '.67 CAD', usd: '.40 USD' },
+        '15558948946229': { cad: '.63 CAD', usd: '.50 USD' },
+        '15558939541813': { cad: '.67 CAD', usd: '.40 USD' },
+        '15558961529141': { cad: '.82 CAD', usd: '.60 USD' }
+      };
+
+      for (const [id, p] of Object.entries(prices)) {
+        const el = document.getElementById('mini-' + id + '-price');
+        if (el) el.textContent = curr === 'CAD' ? p.cad : p.usd;
+      }
+
+      if (window.dunesdayShopifyUI && window.dunesdayShopifyUI.components) {
+        const moneyFmt = curr === 'CAD' ? '%24%7B%7Bamount%7D%7D%20CAD' : '%24%7B%7Bamount%7D%7D%20USD';
+        if (window.dunesdayShopifyUI.components.product) {
+          window.dunesdayShopifyUI.components.product.forEach(comp => comp.updateConfig({ moneyFormat: moneyFmt }));
         }
-        const miniPriceEl = document.getElementById('mini-' + id + '-price');
-        if (miniPriceEl) {
-          miniPriceEl.textContent = curr === 'CAD' ? '$' + cad.toFixed(2) + ' CAD' : '$' + usd.toFixed(2) + ' USD';
+        if (window.dunesdayShopifyUI.components.cart && window.dunesdayShopifyUI.components.cart[0]) {
+          window.dunesdayShopifyUI.components.cart[0].updateConfig({ moneyFormat: moneyFmt });
         }
-      });
-      updateCartDrawer();
-    }
-
-    function switchView(productId, viewName) {
-      const card = document.querySelector('.product-card[data-id="' + productId + '"]');
-      if (!card) return;
-
-      card.querySelectorAll('.card-view-tab').forEach(tab => {
-        const isTarget = tab.textContent.toLowerCase().includes(viewName);
-        tab.classList.toggle('active', isTarget);
-      });
-
-      card.querySelectorAll('.card-img').forEach(img => {
-        img.classList.remove('active');
-      });
-
-      const activeImg = document.getElementById(productId + '-' + viewName);
-      if (activeImg) {
-        activeImg.classList.add('active');
       }
     }
 
     function quickViewDrop(id) {
-      const card = document.querySelector('.product-card[data-id="' + id + '"]');
+      const card = document.querySelector('.shopify-product-card[data-shopify-id="' + id + '"]');
       if (card) {
         card.scrollIntoView({ behavior: 'smooth', block: 'center' });
         card.classList.add('highlight-pulse');
         setTimeout(() => card.classList.remove('highlight-pulse'), 1800);
+      } else {
+        const drops = document.getElementById('drops');
+        if (drops) drops.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     }
 
-    function addToCart(title, id) {
-      const card = document.querySelector('.product-card[data-id="' + id + '"]');
-      const cad = parseFloat(card.getAttribute('data-cad'));
-      const usd = parseFloat(card.getAttribute('data-usd'));
-
-      cart.push({
-        id: id,
-        title: title,
-        cad: cad,
-        usd: usd,
-        img: 'assets/mockup-' + id + '.webp'
-      });
-
-      updateCartDrawer();
-      toggleCart(true);
+    function quickAddShopifyProduct(id) {
+      try {
+        if (window.dunesdayShopifyUI && window.dunesdayShopifyUI.components && window.dunesdayShopifyUI.components.product) {
+          const comp = window.dunesdayShopifyUI.components.product.find(c => String(c.id) === String(id));
+          if (comp) {
+            comp.addVariantToCart(comp.selectedVariant, 1);
+            return;
+          }
+        }
+      } catch (e) {}
+      quickViewDrop(id);
     }
 
     function toggleCart(open) {
-      const overlay = document.getElementById('cart-overlay');
-      const drawer = document.getElementById('cart-drawer');
-      overlay.classList.toggle('is-active', open);
-      drawer.classList.toggle('is-active', open);
+      try {
+        if (window.dunesdayShopifyUI && window.dunesdayShopifyUI.components && window.dunesdayShopifyUI.components.cart && window.dunesdayShopifyUI.components.cart[0]) {
+          const cartComp = window.dunesdayShopifyUI.components.cart[0];
+          if (open) {
+            cartComp.open();
+          } else {
+            cartComp.close();
+          }
+          return;
+        }
+      } catch (e) {}
     }
 
-    function updateCartDrawer() {
-      const itemsContainer = document.getElementById('cart-items');
-      const subtotalEl = document.getElementById('cart-subtotal');
-      if (!itemsContainer || !subtotalEl) return;
-
-      if (cart.length === 0) {
-        itemsContainer.innerHTML = '<p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--cream-dim); text-align: center; margin-top: 2rem;">Your archive vault is currently empty.</p>';
-        subtotalEl.textContent = currentCurrency === 'CAD' ? '$0.00 CAD' : '$0.00 USD';
-        return;
-      }
-
-      let total = 0;
-      let html = '';
-
-      cart.forEach((item, index) => {
-        const price = currentCurrency === 'CAD' ? item.cad : item.usd;
-        total += price;
-        html += '<div class="cart-item">' +
-          '<img class="cart-item-thumb" src="' + item.img + '" alt="' + item.title + '">' +
-          '<div class="cart-item-info">' +
-            '<div class="cart-item-name">' + item.title + '</div>' +
-            '<div class="cart-item-price">' + (currentCurrency === 'CAD' ? '$' + price.toFixed(2) + ' CAD' : '$' + price.toFixed(2) + ' USD') + '</div>' +
-          '</div>' +
-          '<button onclick="removeFromCart(' + index + ')" style="background:none;border:none;color:#ef4444;cursor:pointer;font-family:var(--font-mono);font-size:0.75rem;">REMOVE</button>' +
-        '</div>';
-      });
-
-      itemsContainer.innerHTML = html;
-      subtotalEl.textContent = currentCurrency === 'CAD' ? '$' + total.toFixed(2) + ' CAD' : '$' + total.toFixed(2) + ' USD';
+    /* Shopify Buy Button Modal Description Purifier:
+       Strips printful/factory specs (cotton, taped neck, blanks) and stray citation chips,
+       keeping only the rich commemorative lore and styling notes. */
+    function triggerPurifyModal() {
+      let attempts = 0;
+      const timer = setInterval(() => {
+        attempts++;
+        purifyModalDescription();
+        if (attempts > 25) clearInterval(timer);
+      }, 80);
     }
 
-    function removeFromCart(index) {
-      cart.splice(index, 1);
-      updateCartDrawer();
-    }
-
-    // Automatic synchronization: even if user adds 10+ products to the page,
-    // ensure top dock has the cards populated and strictly displays 4 on desktop / 2 on mobile.
-    function syncTopDropsFromGrid() {
-      const grid = document.querySelector('.drops-grid');
-      const miniDrops = document.querySelector('.hero-mini-drops');
-      if (!grid || !miniDrops) return;
-
-      const productCards = grid.querySelectorAll('.product-card');
-      if (!productCards.length) return;
-
-      // Ensure every product card in the grid has a corresponding mini card in the dock
-      productCards.forEach((card, idx) => {
-        const id = card.getAttribute('data-id');
-        let miniCard = miniDrops.querySelector('.mini-drop-card[onclick*="' + id + '"]');
-        if (!miniCard) {
-          const cad = parseFloat(card.getAttribute('data-cad')) || 0;
-          const usd = parseFloat(card.getAttribute('data-usd')) || 0;
-          const title = card.querySelector('.card-title') ? card.querySelector('.card-title').textContent.trim() : ('Drop 0' + (idx + 1));
-          const badge = card.querySelector('.card-edition') ? card.querySelector('.card-edition').textContent.trim() : ('DROP 0' + (idx + 1));
-          const imgEl = card.querySelector('.card-img.active') || card.querySelector('.card-img');
-          const imgSrc = imgEl ? imgEl.getAttribute('src') : ('assets/mockup-' + id + '.webp');
-
-          miniCard = document.createElement('div');
-          miniCard.className = 'mini-drop-card deco-frame';
-          miniCard.setAttribute('onclick', 'quickViewDrop("' + id + '")');
-          miniCard.innerHTML = '<div class="mini-drop-thumb">' +
-              '<img src="' + imgSrc + '" alt="' + title + '" loading="lazy">' +
-            '</div>' +
-            '<div class="mini-drop-info">' +
-              '<span class="mini-drop-tag">' + badge.split('•')[0].trim() + '</span>' +
-              '<span class="mini-drop-title">' + title.split(' ').slice(0, 3).join(' ') + '</span>' +
-              '<span class="mini-drop-price" id="mini-' + id + '-price">' + (currentCurrency === 'CAD' ? '$' + cad.toFixed(2) + ' CAD' : '$' + usd.toFixed(2) + ' USD') + '</span>' +
-            '</div>' +
-            '<button class="mini-drop-add" title="Add to Cart" aria-label="Add to Cart">+</button>';
-          const addBtn = miniCard.querySelector('.mini-drop-add');
-          if (addBtn) {
-            addBtn.addEventListener('click', (e) => {
-              e.stopPropagation();
-              addToCart(title, id);
+    function purifyModalDescription() {
+      const modalIframes = document.querySelectorAll('iframe[name*="modal"], .shopify-buy-frame--modal');
+      modalIframes.forEach(iframe => {
+        try {
+          const doc = iframe.contentDocument || iframe.contentWindow.document;
+          if (!doc) return;
+          const descEl = doc.querySelector('.shopify-buy__product-description');
+          if (descEl) {
+            descEl.querySelectorAll('.source-inline-chip-container').forEach(el => el.remove());
+            const forbidden = ['taped neck', 'cotton', 'blank product', 'fabric weight', 'double seam', 'dark color speckles'];
+            descEl.querySelectorAll('p, li').forEach(node => {
+              const text = node.textContent.toLowerCase();
+              if (forbidden.some(f => text.includes(f))) {
+                node.remove();
+              }
             });
           }
-          miniDrops.appendChild(miniCard);
-        }
+        } catch (e) {}
       });
     }
-    syncTopDropsFromGrid();
+
+    const modalObserver = new MutationObserver((mutations) => {
+      for (const m of mutations) {
+        for (const node of m.addedNodes) {
+          if (node.tagName === 'IFRAME' && ((node.name && node.name.includes('modal')) || (node.className && node.className.includes('modal')))) {
+            node.addEventListener('load', () => triggerPurifyModal());
+            triggerPurifyModal();
+          }
+        }
+      }
+    });
+    modalObserver.observe(document.body, { childList: true, subtree: true });
+
+    (function () {
+      var scriptURL = 'https://sdks.shopifycdn.com/buy-button/latest/buy-button-storefront.min.js';
+      if (window.ShopifyBuy && window.ShopifyBuy.UI) {
+        ShopifyBuyInit();
+      } else {
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = scriptURL;
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(script);
+        script.onload = ShopifyBuyInit;
+      }
+
+      function ShopifyBuyInit() {
+        var client = ShopifyBuy.buildClient({
+          domain: 'b2thf1-tc.myshopify.com',
+          storefrontAccessToken: 'e5063ccdcd19da58e0beace94f2662b8',
+        });
+        ShopifyBuy.UI.onReady(client).then(function (ui) {
+          window.dunesdayShopifyUI = ui;
+
+          var commonOptions = {
+            "product": {
+              "buttonDestination": "cart",
+              "contents": {
+                "img": true,
+                "imgWithCarousel": false,
+                "title": true,
+                "variantTitle": false,
+                "price": true,
+                "options": true,
+                "quantity": false,
+                "button": true,
+                "buttonWithQuantity": false,
+                "description": false
+              },
+              "templates": {
+                "button": '<div class="action-btn-group" style="display:flex; flex-direction:column; gap:10px; width:100%; margin-top:14px;"><button class="shopify-buy__btn" data-element="product.button" style="width:100%;">Add to cart</button><button type="button" class="btn-product-details" data-element="product.detailsBtn" style="width:100%; font-family:Cinzel,serif; font-size:12px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#f5d77f; background:transparent; border:1px solid rgba(212,175,55,0.5); padding:10px 18px; cursor:pointer; transition:all 0.2s ease;">✦ View Product Details</button></div>'
+              },
+              "DOMEvents": {
+                "click [data-element='product.detailsBtn']": function(evt) {
+                  this.openModal();
+                  triggerPurifyModal();
+                }
+              },
+              "styles": {
+                "product": {
+                  "max-width": "100%",
+                  "margin-left": "0px",
+                  "margin-bottom": "0px",
+                  "text-align": "center"
+                },
+                "img": {
+                  "border-radius": "0px",
+                  "border": "1px solid rgba(212, 175, 55, 0.2)",
+                  "box-shadow": "0 8px 30px rgba(0,0,0,0.8)"
+                },
+                "title": {
+                  "font-family": "Cinzel, serif",
+                  "font-size": "1.12rem",
+                  "font-weight": "700",
+                  "color": "#f2eee3",
+                  "letter-spacing": "0.08em",
+                  "text-transform": "uppercase",
+                  "margin-top": "16px",
+                  "margin-bottom": "8px",
+                  "line-height": "1.4"
+                },
+                "price": {
+                  "font-family": "Space Mono, monospace",
+                  "font-size": "1.25rem",
+                  "color": "#f5d77f",
+                  "font-weight": "700",
+                  "margin-bottom": "14px"
+                },
+                "options": {
+                  "margin-bottom": "14px"
+                },
+                "select": {
+                  "font-family": "Space Mono, monospace",
+                  "font-size": "12px",
+                  "letter-spacing": "0.1em",
+                  "text-transform": "uppercase",
+                  "color": "#f2eee3",
+                  "background-color": "#07080b",
+                  "border": "1px solid rgba(212, 175, 55, 0.4)",
+                  "border-radius": "0px",
+                  "padding": "10px 14px",
+                  ":focus": {
+                    "border-color": "#10b981",
+                    "outline": "none"
+                  }
+                },
+                "button": {
+                  "font-family": "Cinzel, serif",
+                  "font-weight": "700",
+                  "font-size": "13px",
+                  "letter-spacing": "0.18em",
+                  "text-transform": "uppercase",
+                  "color": "#050507",
+                  "background": "linear-gradient(135deg, #fceda6 0%, #d4af37 50%, #8f6c18 100%)",
+                  ":hover": {
+                    "background": "#f5d77f",
+                    "color": "#000",
+                    "box-shadow": "0 0 20px rgba(212, 175, 55, 0.6)"
+                  },
+                  ":focus": {
+                    "background": "#f5d77f"
+                  },
+                  "border-radius": "0px",
+                  "padding-top": "12px",
+                  "padding-bottom": "12px",
+                  "border": "1px solid #f5d77f"
+                }
+              },
+              "text": {
+                "button": "Add to cart"
+              }
+            },
+            "modalProduct": {
+              "contents": {
+                "img": true,
+                "imgWithCarousel": false,
+                "title": true,
+                "variantTitle": false,
+                "price": true,
+                "options": true,
+                "button": false,
+                "buttonWithQuantity": true,
+                "description": true
+              },
+              "styles": {
+                "product": {
+                  "@media (min-width: 601px)": {
+                    "max-width": "100%",
+                    "margin-left": "0px",
+                    "margin-bottom": "0px"
+                  },
+                  "background-color": "#0c0e12",
+                  "border": "1px solid #d4af37",
+                  "box-shadow": "0 25px 80px rgba(0, 0, 0, 0.95)"
+                },
+                "img": {
+                  "border-radius": "0px",
+                  "border": "1px solid rgba(212, 175, 55, 0.3)"
+                },
+                "title": {
+                  "font-family": "Cinzel, serif",
+                  "font-size": "1.35rem",
+                  "color": "#f2eee3",
+                  "letter-spacing": "0.08em",
+                  "text-transform": "uppercase"
+                },
+                "price": {
+                  "font-family": "Space Mono, monospace",
+                  "font-size": "1.3rem",
+                  "color": "#f5d77f",
+                  "font-weight": "700"
+                },
+                "description": {
+                  "font-family": "Space Mono, monospace",
+                  "color": "#c8c4bc",
+                  "font-size": "0.88rem",
+                  "line-height": "1.6"
+                },
+                "select": {
+                  "font-family": "Space Mono, monospace",
+                  "color": "#f2eee3",
+                  "background-color": "#07080b",
+                  "border": "1px solid rgba(212, 175, 55, 0.4)",
+                  "border-radius": "0px"
+                },
+                "quantityInput": {
+                  "font-family": "Space Mono, monospace",
+                  "color": "#f2eee3",
+                  "background-color": "#07080b",
+                  "border": "1px solid rgba(212, 175, 55, 0.4)",
+                  "border-radius": "0px"
+                },
+                "button": {
+                  "font-family": "Cinzel, serif",
+                  "font-weight": "bold",
+                  "font-size": "13px",
+                  "letter-spacing": "0.18em",
+                  "text-transform": "uppercase",
+                  "color": "#050507",
+                  "background": "linear-gradient(135deg, #fceda6 0%, #d4af37 50%, #8f6c18 100%)",
+                  ":hover": {
+                    "background": "#f5d77f",
+                    "color": "#000",
+                    "box-shadow": "0 0 20px rgba(212, 175, 55, 0.6)"
+                  },
+                  "border-radius": "0px",
+                  "padding-top": "12px",
+                  "padding-bottom": "12px",
+                  "border": "1px solid #f5d77f"
+                }
+              },
+              "text": {
+                "button": "Add to cart"
+              }
+            },
+            "cart": {
+              "styles": {
+                "button": {
+                  "font-family": "Cinzel, serif",
+                  "font-weight": "bold",
+                  "font-size": "14px",
+                  "letter-spacing": "0.18em",
+                  "text-transform": "uppercase",
+                  "color": "#050507",
+                  "background": "linear-gradient(135deg, #fceda6 0%, #d4af37 50%, #8f6c18 100%)",
+                  ":hover": {
+                    "background": "#f5d77f",
+                    "color": "#000",
+                    "box-shadow": "0 0 25px rgba(212, 175, 55, 0.6)"
+                  },
+                  "border-radius": "0px",
+                  "padding-top": "14px",
+                  "padding-bottom": "14px",
+                  "border": "1px solid #f5d77f"
+                },
+                "cart": {
+                  "background-color": "#0c0e12",
+                  "border-left": "1px solid #d4af37",
+                  "box-shadow": "-10px 0 50px rgba(0,0,0,0.9)"
+                },
+                "header": { "color": "#f2eee3" },
+                "footer": { "background-color": "#07080b", "border-top": "1px solid rgba(212, 175, 55, 0.2)" },
+                "title": { "color": "#f2eee3", "font-family": "Cinzel, serif", "letter-spacing": "0.12em" },
+                "subtotalText": { "color": "#f2eee3", "font-family": "Space Mono, monospace" },
+                "subtotal": { "color": "#f5d77f", "font-family": "Space Mono, monospace", "font-weight": "700" },
+                "notice": { "color": "#989389", "font-family": "Space Mono, monospace", "font-size": "11px" },
+                "item": {
+                  "color": "#f2eee3",
+                  "font-family": "Cinzel, serif"
+                }
+              },
+              "text": {
+                "title": "Merch Vault Cart",
+                "total": "Subtotal",
+                "button": "Checkout"
+              }
+            },
+            "toggle": {
+              "styles": {
+                "toggle": {
+                  "font-family": "Space Mono, monospace",
+                  "background-color": "#0c0e12",
+                  "border": "1px solid #d4af37",
+                  "box-shadow": "0 4px 20px rgba(212, 175, 55, 0.3)",
+                  ":hover": { "background-color": "#151922" }
+                },
+                "count": { "color": "#f5d77f", ":hover": { "color": "#fff" } },
+                "iconPath": { "fill": "#d4af37" }
+              }
+            }
+          };
+
+          var productList = [
+            { id: '15558955860277', node: document.getElementById('product-component-1796076275081') },
+            { id: '15558948946229', node: document.getElementById('product-component-1796077391450') },
+            { id: '15558939541813', node: document.getElementById('product-component-1796077428658') },
+            { id: '15558961529141', node: document.getElementById('product-component-1796077451510') }
+          ];
+
+          productList.forEach(function (prod) {
+            if (prod.node) {
+              ui.createComponent('product', {
+                id: prod.id,
+                node: prod.node,
+                moneyFormat: '%24%7B%7Bamount%7D%7D%20CAD',
+                options: commonOptions
+              });
+            }
+          });
+        });
+      }
+    })();
 
     // Sticky Banner on Scroll
     window.addEventListener('scroll', () => {
