@@ -808,6 +808,68 @@
       box-shadow: 0 20px 55px rgba(0, 0, 0, 0.95), 0 0 35px var(--doom-glow);
     }
 
+    /* Mockup Zoom Button + Lightbox */
+    .mockup-zoom-btn {
+      position: absolute;
+      top: calc(1.25rem + 10px);
+      left: calc(1.25rem + 10px);
+      z-index: 5;
+      width: 42px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(7, 8, 11, 0.85);
+      border: 1px solid #d4af37;
+      color: #f5d77f;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.6);
+    }
+    .mockup-zoom-btn:hover { background: #d4af37; color: #050507; box-shadow: 0 0 18px rgba(212,175,55,0.6); }
+    .mockup-zoom-btn svg { width: 20px; height: 20px; }
+    .zoom-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 2147483000;
+      background: rgba(3, 4, 7, 0.96);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      touch-action: none;
+    }
+    .zoom-lightbox.is-open { display: flex; }
+    .zoom-lightbox img {
+      max-width: 94vw;
+      max-height: 86vh;
+      object-fit: contain;
+      transform-origin: center center;
+      transition: transform 0.15s ease-out;
+      cursor: zoom-in;
+      user-select: none;
+      -webkit-user-drag: none;
+      border: 1px solid rgba(212,175,55,0.3);
+    }
+    .zoom-lightbox img.is-zoomed { cursor: grab; transition: none; }
+    .zoom-lb-close, .zoom-lb-ctrl {
+      position: absolute;
+      background: rgba(7, 8, 11, 0.9);
+      border: 1px solid #d4af37;
+      color: #f5d77f;
+      font-family: var(--font-mono);
+      cursor: pointer;
+      z-index: 2;
+    }
+    .zoom-lb-close { top: 18px; right: 18px; width: 46px; height: 46px; font-size: 22px; }
+    .zoom-lb-controls { position: absolute; bottom: 22px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; z-index: 2; }
+    .zoom-lb-controls .zoom-lb-ctrl { position: static; width: 46px; height: 46px; font-size: 20px; }
+    .zoom-lb-hint { position: absolute; top: 26px; left: 50%; transform: translateX(-50%); font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.2em; color: var(--cream-dim); text-transform: uppercase; white-space: nowrap; }
+    @media (max-width: 600px) {
+      .mockup-zoom-btn { width: 38px; height: 38px; }
+      .zoom-lb-hint { font-size: 0.58rem; top: 80px; }
+    }
+
     /* Product Card */
     .product-card {
       background: var(--bg-card);
@@ -1436,21 +1498,25 @@
       <div class="shopify-drops-container">
         <!-- Drop 01: The Rift of the Sands Tee -->
         <div class="shopify-product-card deco-frame" data-shopify-id="15558955860277">
+          <button type="button" class="mockup-zoom-btn" onclick="openMockupZoom('15558955860277')" title="Zoom in" aria-label="Zoom in on product mockup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
           <div id='product-component-1796076275081'></div>
         </div>
 
         <!-- Drop 02: The Eclipse of the Sands Hoodie -->
         <div class="shopify-product-card deco-frame" data-shopify-id="15558948946229">
+          <button type="button" class="mockup-zoom-btn" onclick="openMockupZoom('15558948946229')" title="Zoom in" aria-label="Zoom in on product mockup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
           <div id='product-component-1796077391450'></div>
         </div>
 
         <!-- Drop 03: The Monarch of the Sands Tee -->
         <div class="shopify-product-card deco-frame" data-shopify-id="15558939541813">
+          <button type="button" class="mockup-zoom-btn" onclick="openMockupZoom('15558939541813')" title="Zoom in" aria-label="Zoom in on product mockup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
           <div id='product-component-1796077428658'></div>
         </div>
 
         <!-- Drop 04: The Citadel of the Sands Hoodie -->
         <div class="shopify-product-card deco-frame" data-shopify-id="15558961529141">
+          <button type="button" class="mockup-zoom-btn" onclick="openMockupZoom('15558961529141')" title="Zoom in" aria-label="Zoom in on product mockup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
           <div id='product-component-1796077451510'></div>
         </div>      </div>
     </div>
@@ -1475,6 +1541,18 @@
   </footer>
 
   <!-- Slide-out Cart Drawer -->
+  <!-- Mockup Zoom Lightbox -->
+  <div class="zoom-lightbox" id="zoom-lightbox" role="dialog" aria-modal="true" aria-label="Product mockup zoom">
+    <span class="zoom-lb-hint">Tap / scroll / pinch to zoom • drag to pan</span>
+    <button type="button" class="zoom-lb-close" onclick="closeMockupZoom()" aria-label="Close zoom">✕</button>
+    <img id="zoom-lightbox-img" src="" alt="Product mockup close-up" draggable="false">
+    <div class="zoom-lb-controls">
+      <button type="button" class="zoom-lb-ctrl" onclick="zoomStep(-0.5)" aria-label="Zoom out">−</button>
+      <button type="button" class="zoom-lb-ctrl" onclick="zoomReset()" aria-label="Reset zoom">⟲</button>
+      <button type="button" class="zoom-lb-ctrl" onclick="zoomStep(0.5)" aria-label="Zoom in">+</button>
+    </div>
+  </div>
+
   <div class="cart-drawer-overlay" id="cart-overlay" onclick="toggleCart(false)"></div>
   <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart">
     <div class="cart-header">
@@ -1503,6 +1581,87 @@
        1. STORE COMMERCE: MULTI-CURRENCY, VIEW SWITCHER & CART
        ========================================================================== */
     let currentCurrency = 'CAD';
+
+    /* Mockup Zoom Lightbox: wheel, pinch, double-tap and drag-to-pan (desktop + mobile) */
+    const zoomState = { scale: 1, x: 0, y: 0 };
+    const zoomPointers = new Map();
+    let zoomPinchStart = null, zoomPanStart = null, zoomLastTap = 0, zoomMoved = false;
+    function zoomApply() {
+      const img = document.getElementById('zoom-lightbox-img');
+      if (zoomState.scale <= 1) { zoomState.scale = 1; zoomState.x = 0; zoomState.y = 0; }
+      zoomState.scale = Math.min(zoomState.scale, 5);
+      img.style.transform = 'translate(' + zoomState.x + 'px,' + zoomState.y + 'px) scale(' + zoomState.scale + ')';
+      img.classList.toggle('is-zoomed', zoomState.scale > 1);
+    }
+    function zoomStep(d) { zoomState.scale += d; zoomApply(); }
+    function zoomReset() { zoomState.scale = 1; zoomApply(); }
+    function openMockupZoom(id) {
+      const img = document.getElementById('zoom-lightbox-img');
+      img.src = 'assets/mockup-' + id + '.jpg';
+      zoomReset();
+      document.getElementById('zoom-lightbox').classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMockupZoom() {
+      document.getElementById('zoom-lightbox').classList.remove('is-open');
+      document.body.style.overflow = '';
+      zoomPointers.clear();
+    }
+    (function initZoomLightbox() {
+      const lb = document.getElementById('zoom-lightbox');
+      const img = document.getElementById('zoom-lightbox-img');
+      if (!lb || !img) return;
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('is-open')) closeMockupZoom(); });
+      lb.addEventListener('click', e => { if (e.target === lb) closeMockupZoom(); });
+      lb.addEventListener('wheel', e => {
+        e.preventDefault();
+        zoomState.scale += e.deltaY < 0 ? 0.25 : -0.25;
+        zoomApply();
+      }, { passive: false });
+      img.addEventListener('pointerdown', e => {
+        img.setPointerCapture(e.pointerId);
+        zoomPointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        zoomMoved = false;
+        if (zoomPointers.size === 2) {
+          const p = Array.from(zoomPointers.values());
+          zoomPinchStart = { d: Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y), s: zoomState.scale };
+        } else {
+          zoomPanStart = { x: e.clientX - zoomState.x, y: e.clientY - zoomState.y };
+        }
+      });
+      img.addEventListener('pointermove', e => {
+        if (!zoomPointers.has(e.pointerId)) return;
+        zoomPointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        if (zoomPointers.size === 2 && zoomPinchStart) {
+          const p = Array.from(zoomPointers.values());
+          const d = Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y);
+          zoomState.scale = zoomPinchStart.s * (d / zoomPinchStart.d);
+          zoomMoved = true;
+          zoomApply();
+        } else if (zoomPointers.size === 1 && zoomPanStart && zoomState.scale > 1) {
+          zoomState.x = e.clientX - zoomPanStart.x;
+          zoomState.y = e.clientY - zoomPanStart.y;
+          zoomMoved = true;
+          zoomApply();
+        }
+      });
+      const end = e => {
+        zoomPointers.delete(e.pointerId);
+        if (zoomPointers.size < 2) zoomPinchStart = null;
+        if (zoomPointers.size === 1) {
+          const p = Array.from(zoomPointers.values())[0];
+          zoomPanStart = { x: p.x - zoomState.x, y: p.y - zoomState.y };
+        }
+        if (zoomPointers.size === 0 && !zoomMoved && e.type === 'pointerup') {
+          const now = Date.now();
+          // Single click/tap toggles 2.5x zoom
+          if (now - zoomLastTap > 250) { zoomState.scale = zoomState.scale > 1 ? 1 : 2.5; zoomApply(); }
+          zoomLastTap = now;
+        }
+      };
+      img.addEventListener('pointerup', end);
+      img.addEventListener('pointercancel', end);
+    })();
 
     function switchCurrency(curr) {
       currentCurrency = curr;
